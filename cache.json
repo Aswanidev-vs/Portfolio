@@ -1,5 +1,5 @@
 {
-  "ts": 1796551978355,
+  "ts": 1796582650522,
   "user": {
     "login": "Aswanidev-vs",
     "name": "Aswanidev vs",
@@ -586,7 +586,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Portfolio",
       "homepage": "https://aswanidev-vs.github.io/Portfolio/",
-      "pushed_at": "2026-12-06T02:03:10Z",
+      "pushed_at": "2026-12-06T10:12:59Z",
       "created_at": "2025-09-03T16:31:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -1411,7 +1411,7 @@
       "description": "Mai is a fully offline, voice-driven AI assistant built in Go. It processes everything locally using optimized ONNX models, ensuring complete privacy and fast, customizable performance without any cloud dependency.",
       "html_url": "https://github.com/Aswanidev-vs/Mai",
       "homepage": "https://aswanidev-vs.github.io/Mai/",
-      "pushed_at": "2026-12-05T09:50:44Z",
+      "pushed_at": "2026-12-06T12:45:14Z",
       "created_at": "2026-04-25T16:27:51Z",
       "stargazers_count": 3,
       "forks_count": 0,
@@ -1424,38 +1424,45 @@
       "languages": {
         "edges": [
           {
-            "size": 1032616,
+            "size": 1343388,
             "node": {
               "name": "Go",
               "color": "#00ADD8"
             }
           },
           {
-            "size": 4716,
+            "size": 6027,
             "node": {
               "name": "Makefile",
               "color": "#427819"
             }
           },
           {
-            "size": 14001,
+            "size": 14364,
             "node": {
               "name": "CSS",
               "color": "#663399"
             }
           },
           {
-            "size": 10743,
+            "size": 9145,
             "node": {
               "name": "HTML",
               "color": "#e34c26"
             }
           },
           {
-            "size": 270712,
+            "size": 198975,
             "node": {
               "name": "JavaScript",
               "color": "#f1e05a"
+            }
+          },
+          {
+            "size": 3334,
+            "node": {
+              "name": "GLSL",
+              "color": "#5686a5"
             }
           }
         ]
@@ -2527,6 +2534,376 @@
     }
   ],
   "activity": [
+    {
+      "id": "29334871712",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1221010957,
+        "name": "Aswanidev-vs/Mai",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
+      },
+      "payload": {
+        "repository_id": 1221010957,
+        "push_id": 53393814069,
+        "ref": "refs/heads/v1",
+        "head": "e2612ff59843944a7611e9f9c39be5f5f80773d4",
+        "before": "c41eab231b52ad9ca1c89320d12542fbaaef4de4"
+      },
+      "public": true,
+      "created_at": "2026-12-06T12:00:52Z"
+    },
+    {
+      "id": "29331361968",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1221010957,
+        "name": "Aswanidev-vs/Mai",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
+      },
+      "payload": {
+        "repository_id": 1221010957,
+        "push_id": 53397609017,
+        "ref": "refs/heads/main",
+        "head": "f9b9e12b8a0ad96262f11d21630fce6e6cf93ce8",
+        "before": "eb4a9df4db0a49d294454fda4bdab6f11070fa41"
+      },
+      "public": true,
+      "created_at": "2026-12-06T12:45:16Z"
+    },
+    {
+      "id": "29321656034",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1456054748,
+        "name": "Aswanidev-vs/Gitakure",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure"
+      },
+      "payload": {
+        "repository_id": 1456054748,
+        "push_id": 53111910890,
+        "ref": "refs/heads/main",
+        "head": "f7a920dd3f579778186db52f5dd2586d661032ef",
+        "before": "d7ad7b0073f430b14c669370a1dce46c08a27eb8"
+      },
+      "public": true,
+      "created_at": "2026-12-04T08:22:33Z"
+    },
+    {
+      "id": "22442903997",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1221010957,
+        "name": "Aswanidev-vs/Mai",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 114,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/Mai/pulls/114",
+          "id": 5675208465,
+          "number": 114,
+          "head": {
+            "ref": "v1",
+            "sha": "36f0f5680c8e7cf3b01136ab53dc954f450ebcd3",
+            "repo": {
+              "id": 1221010957,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Mai",
+              "name": "Mai"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "eb4a9df4db0a49d294454fda4bdab6f11070fa41",
+            "repo": {
+              "id": 1221010957,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Mai",
+              "name": "Mai"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-06T12:45:15Z"
+    },
+    {
+      "id": "22441605726",
+      "type": "IssuesEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1221010957,
+        "name": "Aswanidev-vs/Mai",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
+      },
+      "payload": {
+        "action": "opened",
+        "issue": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/Mai/issues/115",
+          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Mai",
+          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Mai/issues/115/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Mai/issues/115/comments",
+          "events_url": "https://api.github.com/repos/Aswanidev-vs/Mai/issues/115/events",
+          "html_url": "https://github.com/Aswanidev-vs/Mai/issues/115",
+          "id": 6826728235,
+          "node_id": "I_kwDOSMcmDc8AAAABluebKw",
+          "number": 115,
+          "title": "there is a code reviewer bot named qodo-code-review it raise somes issues can you check those issues if those issues are real instead of false positive using gh to add those in the issues section",
+          "user": {
+            "login": "Aswanidev-vs",
+            "id": 178192591,
+            "node_id": "U_kgDOCp8Azw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Aswanidev-vs",
+            "html_url": "https://github.com/Aswanidev-vs",
+            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [],
+          "state": "open",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2026-12-06T12:20:16Z",
+          "updated_at": "2026-12-06T12:20:16Z",
+          "closed_at": null,
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": null,
+          "reactions": {
+            "url": "https://api.github.com/repos/Aswanidev-vs/Mai/issues/115/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Mai/issues/115/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null,
+          "pinned_comment": null
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-06T12:20:17Z"
+    },
+    {
+      "id": "22440755928",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1221010957,
+        "name": "Aswanidev-vs/Mai",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 114,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/Mai/pulls/114",
+          "id": 5675208465,
+          "number": 114,
+          "head": {
+            "ref": "v1",
+            "sha": "36f0f5680c8e7cf3b01136ab53dc954f450ebcd3",
+            "repo": {
+              "id": 1221010957,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Mai",
+              "name": "Mai"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "eb4a9df4db0a49d294454fda4bdab6f11070fa41",
+            "repo": {
+              "id": 1221010957,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Mai",
+              "name": "Mai"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-06T12:03:42Z"
+    },
+    {
+      "id": "29314581746",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1297710346,
+        "name": "Aswanidev-vs/Miku",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Miku"
+      },
+      "payload": {
+        "repository_id": 1297710346,
+        "push_id": 53267429277,
+        "ref": "refs/heads/main",
+        "head": "9b6f2ae759d50fbf94c08ed4ece30faf96be2836",
+        "before": "34f7639c2e4c418ccc7f75bf5be5acbf50ab0798"
+      },
+      "public": true,
+      "created_at": "2026-12-05T09:51:37Z"
+    },
+    {
+      "id": "29314554292",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1297710346,
+        "name": "Aswanidev-vs/Miku",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Miku"
+      },
+      "payload": {
+        "repository_id": 1297710346,
+        "push_id": 53267403937,
+        "ref": "refs/heads/main",
+        "head": "34f7639c2e4c418ccc7f75bf5be5acbf50ab0798",
+        "before": "e4525f7c8452a40ed25a2323634cecc8e6b04d17"
+      },
+      "public": true,
+      "created_at": "2026-12-05T09:51:17Z"
+    },
+    {
+      "id": "29314376242",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1221010957,
+        "name": "Aswanidev-vs/Mai",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
+      },
+      "payload": {
+        "repository_id": 1221010957,
+        "push_id": 53267231410,
+        "ref": "refs/heads/main",
+        "head": "662857c857991f2bb61df3312e3da50c73a74466",
+        "before": "f3e6ac78ccd8b1e0926c1ca0a79568e30350e9e6"
+      },
+      "public": true,
+      "created_at": "2026-12-05T09:49:06Z"
+    },
+    {
+      "id": "29310560949",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1128435012,
+        "name": "Aswanidev-vs/Remainwith",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
+      },
+      "payload": {
+        "repository_id": 1128435012,
+        "push_id": 53102047454,
+        "ref": "refs/heads/v3",
+        "head": "20da23f8a11f379b9cfa273b6c71ed892d0b0771",
+        "before": "f3d3150c0cacd15dbb97b089ca21652a9777eaa7"
+      },
+      "public": true,
+      "created_at": "2026-12-04T06:48:52Z"
+    },
     {
       "id": "22432956713",
       "type": "WatchEvent",
@@ -8366,976 +8743,6 @@
       },
       "public": true,
       "created_at": "2026-12-03T15:55:56Z"
-    },
-    {
-      "id": "22152350698",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "labeled",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/31",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/31/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/31/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/31/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/31",
-          "id": 6772611762,
-          "node_id": "I_kwDOQ0KNRM8AAAABk63asg",
-          "number": 31,
-          "title": "[Security/confirmed low] Logout does not revoke stateless JWT session tokens",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 9939012405,
-              "node_id": "LA_kwDOQ0KNRM8AAAACUGlLNQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/bug",
-              "name": "bug",
-              "color": "d73a4a",
-              "default": true,
-              "description": "Something isn't working",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:55:47Z",
-          "updated_at": "2026-12-04T15:09:49Z",
-          "closed_at": "2026-12-04T15:09:49Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `confirmed` | **Severity**: `low` | **Confidence**: `high`\r\n\r\n**Fingerprint**: `auth.logout.stateless-jwt-no-revocation:backend/internal/handlers/auth.go:Logout`\r\n\r\n## Description\r\nThe logout handler clears the auth_token cookie client-side but does not revoke or track issued JWTs server-side. Because tokens are stateless HS256 JWTs with 24-hour expiry and RequireAuth only validates signature and registered claims, any previously obtained valid token remains usable until expiration after logout.\r\n\r\n## Root cause\r\nLogout only expires the browser cookie and there is no server-side revocation, token version, or jti blacklist checked by ParseToken/RequireAuth.\r\n\r\n## Intended behavior\r\nLogout should prevent continued use of the logged-out session credential. For stateless JWTs, this requires a revocation mechanism (jti blacklist, session store, token version/user token epoch) or short-lived tokens with refresh-token revocation.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `backend/internal/handlers/auth.go:127` (Logout) — Authenticated or unauthenticated client calls POST /api/auth/logout; handler clears the auth_token cookie and returns success.\r\n- `propagation` `backend/internal/auth/jwt.go:35` (IssueToken) — IssueToken creates HS256 JWTs with user claims and ExpiresAt now+24h; no jti, session ID, or server-side session record is created.\r\n- `propagation` `backend/internal/auth/jwt.go:54` (ParseToken) — ParseToken verifies HMAC signature and registered claims validity only; it performs no revocation/blacklist/session-store lookup.\r\n- `sink` `backend/internal/middleware/auth.go:25` (RequireAuth) — RequireAuth accepts any unexpired, correctly signed cookie or Bearer token and authorizes the request after logout, because no revocation state is consulted.\r\n\r\n## Evidence\r\n\r\n- `backend/internal/handlers/auth.go:127` — Logout sets auth_token cookie to empty value with MaxAge -1 and returns {ok:true}; no server-side revocation state is written.\r\n- `backend/internal/auth/jwt.go:35` — IssueToken sets ExpiresAt to now+24h and IssuedAt; claims contain UserID/Email/Name only.\r\n- `backend/internal/auth/jwt.go:54` — ParseToken validates signature and claims via jwt.ParseWithClaims; no jti/revocation check.\r\n- `backend/internal/middleware/auth.go:28` — RequireAuth extracts cookie or Bearer token and calls auth.ParseToken; success grants access.\r\n- `backend/main.go:53` — POST /api/auth/logout is mounted as a public route that clears cookie; protected routes use RequireAuth.\r\n\r\n## Conditions\r\n\r\n- **authentication_level**: Attacker has obtained a valid auth_token JWT before logout (e.g., copied from a compromised client, log, or other token exposure).\r\n- **data_state**: The token remains unexpired (issued for 24h) and JWT_SECRET has not changed.\r\n\r\n## Observed result (source-deterministic / not runtime-executed)\r\n\r\nSource-deterministic observation only; no runtime execution performed. Source review shows Logout only clears the cookie (backend/internal/handlers/auth.go:127-138), IssueToken creates 24h stateless JWTs with no jti/session state (backend/internal/auth/jwt.go:35-52), and ParseToken/RequireAuth accept any unexpired signed token (backend/internal/auth/jwt.go:54-73, backend/internal/middleware/auth.go:25-51).\r\n\r\n## Remediation\r\n\r\nAdd server-side session invalidation for logout. For minimal change, include a jti claim and store revoked/valid session identifiers in D1/KV/DO with expiry; check revocation in RequireAuth. Alternatively implement short-lived access tokens plus revocable refresh tokens.\r\n\r\n**backend/internal/auth/jwt.go**\r\n```go\r\nAdd a jti claim (random ID) to issued tokens and persist session state (user_id, jti, expires_at, revoked_at) in D1; in ParseToken/RequireAuth, reject tokens whose jti is revoked or missing from active session store. On logout, mark the current token/session revoked.\r\n```\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/31/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/31/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "label": {
-          "id": 13329788764,
-          "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-          "name": "security",
-          "color": "D93F0B",
-          "default": false,
-          "description": "Security finding from audit",
-          "archived_at": null,
-          "archived_by": null
-        },
-        "labels": [
-          {
-            "id": 9939012405,
-            "node_id": "LA_kwDOQ0KNRM8AAAACUGlLNQ",
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/bug",
-            "name": "bug",
-            "color": "d73a4a",
-            "default": true,
-            "description": "Something isn't working",
-            "archived_at": null,
-            "archived_by": null
-          },
-          {
-            "id": 13329788764,
-            "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-            "name": "security",
-            "color": "D93F0B",
-            "default": false,
-            "description": "Security finding from audit",
-            "archived_at": null,
-            "archived_by": null
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-03T15:55:49Z"
-    },
-    {
-      "id": "22152349909",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "labeled",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/31",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/31/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/31/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/31/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/31",
-          "id": 6772611762,
-          "node_id": "I_kwDOQ0KNRM8AAAABk63asg",
-          "number": 31,
-          "title": "[Security/confirmed low] Logout does not revoke stateless JWT session tokens",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 9939012405,
-              "node_id": "LA_kwDOQ0KNRM8AAAACUGlLNQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/bug",
-              "name": "bug",
-              "color": "d73a4a",
-              "default": true,
-              "description": "Something isn't working",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:55:47Z",
-          "updated_at": "2026-12-04T15:09:49Z",
-          "closed_at": "2026-12-04T15:09:49Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `confirmed` | **Severity**: `low` | **Confidence**: `high`\r\n\r\n**Fingerprint**: `auth.logout.stateless-jwt-no-revocation:backend/internal/handlers/auth.go:Logout`\r\n\r\n## Description\r\nThe logout handler clears the auth_token cookie client-side but does not revoke or track issued JWTs server-side. Because tokens are stateless HS256 JWTs with 24-hour expiry and RequireAuth only validates signature and registered claims, any previously obtained valid token remains usable until expiration after logout.\r\n\r\n## Root cause\r\nLogout only expires the browser cookie and there is no server-side revocation, token version, or jti blacklist checked by ParseToken/RequireAuth.\r\n\r\n## Intended behavior\r\nLogout should prevent continued use of the logged-out session credential. For stateless JWTs, this requires a revocation mechanism (jti blacklist, session store, token version/user token epoch) or short-lived tokens with refresh-token revocation.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `backend/internal/handlers/auth.go:127` (Logout) — Authenticated or unauthenticated client calls POST /api/auth/logout; handler clears the auth_token cookie and returns success.\r\n- `propagation` `backend/internal/auth/jwt.go:35` (IssueToken) — IssueToken creates HS256 JWTs with user claims and ExpiresAt now+24h; no jti, session ID, or server-side session record is created.\r\n- `propagation` `backend/internal/auth/jwt.go:54` (ParseToken) — ParseToken verifies HMAC signature and registered claims validity only; it performs no revocation/blacklist/session-store lookup.\r\n- `sink` `backend/internal/middleware/auth.go:25` (RequireAuth) — RequireAuth accepts any unexpired, correctly signed cookie or Bearer token and authorizes the request after logout, because no revocation state is consulted.\r\n\r\n## Evidence\r\n\r\n- `backend/internal/handlers/auth.go:127` — Logout sets auth_token cookie to empty value with MaxAge -1 and returns {ok:true}; no server-side revocation state is written.\r\n- `backend/internal/auth/jwt.go:35` — IssueToken sets ExpiresAt to now+24h and IssuedAt; claims contain UserID/Email/Name only.\r\n- `backend/internal/auth/jwt.go:54` — ParseToken validates signature and claims via jwt.ParseWithClaims; no jti/revocation check.\r\n- `backend/internal/middleware/auth.go:28` — RequireAuth extracts cookie or Bearer token and calls auth.ParseToken; success grants access.\r\n- `backend/main.go:53` — POST /api/auth/logout is mounted as a public route that clears cookie; protected routes use RequireAuth.\r\n\r\n## Conditions\r\n\r\n- **authentication_level**: Attacker has obtained a valid auth_token JWT before logout (e.g., copied from a compromised client, log, or other token exposure).\r\n- **data_state**: The token remains unexpired (issued for 24h) and JWT_SECRET has not changed.\r\n\r\n## Observed result (source-deterministic / not runtime-executed)\r\n\r\nSource-deterministic observation only; no runtime execution performed. Source review shows Logout only clears the cookie (backend/internal/handlers/auth.go:127-138), IssueToken creates 24h stateless JWTs with no jti/session state (backend/internal/auth/jwt.go:35-52), and ParseToken/RequireAuth accept any unexpired signed token (backend/internal/auth/jwt.go:54-73, backend/internal/middleware/auth.go:25-51).\r\n\r\n## Remediation\r\n\r\nAdd server-side session invalidation for logout. For minimal change, include a jti claim and store revoked/valid session identifiers in D1/KV/DO with expiry; check revocation in RequireAuth. Alternatively implement short-lived access tokens plus revocable refresh tokens.\r\n\r\n**backend/internal/auth/jwt.go**\r\n```go\r\nAdd a jti claim (random ID) to issued tokens and persist session state (user_id, jti, expires_at, revoked_at) in D1; in ParseToken/RequireAuth, reject tokens whose jti is revoked or missing from active session store. On logout, mark the current token/session revoked.\r\n```\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/31/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/31/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "label": {
-          "id": 13329788764,
-          "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-          "name": "security",
-          "color": "D93F0B",
-          "default": false,
-          "description": "Security finding from audit",
-          "archived_at": null,
-          "archived_by": null
-        },
-        "labels": [
-          {
-            "id": 9939012405,
-            "node_id": "LA_kwDOQ0KNRM8AAAACUGlLNQ",
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/bug",
-            "name": "bug",
-            "color": "d73a4a",
-            "default": true,
-            "description": "Something isn't working",
-            "archived_at": null,
-            "archived_by": null
-          },
-          {
-            "id": 13329788764,
-            "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-            "name": "security",
-            "color": "D93F0B",
-            "default": false,
-            "description": "Security finding from audit",
-            "archived_at": null,
-            "archived_by": null
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-03T15:55:49Z"
-    },
-    {
-      "id": "22152348753",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/31",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/31/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/31/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/31/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/31",
-          "id": 6772611762,
-          "node_id": "I_kwDOQ0KNRM8AAAABk63asg",
-          "number": 31,
-          "title": "[Security/confirmed low] Logout does not revoke stateless JWT session tokens",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 9939012405,
-              "node_id": "LA_kwDOQ0KNRM8AAAACUGlLNQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/bug",
-              "name": "bug",
-              "color": "d73a4a",
-              "default": true,
-              "description": "Something isn't working",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:55:47Z",
-          "updated_at": "2026-12-04T15:09:49Z",
-          "closed_at": "2026-12-04T15:09:49Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `confirmed` | **Severity**: `low` | **Confidence**: `high`\r\n\r\n**Fingerprint**: `auth.logout.stateless-jwt-no-revocation:backend/internal/handlers/auth.go:Logout`\r\n\r\n## Description\r\nThe logout handler clears the auth_token cookie client-side but does not revoke or track issued JWTs server-side. Because tokens are stateless HS256 JWTs with 24-hour expiry and RequireAuth only validates signature and registered claims, any previously obtained valid token remains usable until expiration after logout.\r\n\r\n## Root cause\r\nLogout only expires the browser cookie and there is no server-side revocation, token version, or jti blacklist checked by ParseToken/RequireAuth.\r\n\r\n## Intended behavior\r\nLogout should prevent continued use of the logged-out session credential. For stateless JWTs, this requires a revocation mechanism (jti blacklist, session store, token version/user token epoch) or short-lived tokens with refresh-token revocation.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `backend/internal/handlers/auth.go:127` (Logout) — Authenticated or unauthenticated client calls POST /api/auth/logout; handler clears the auth_token cookie and returns success.\r\n- `propagation` `backend/internal/auth/jwt.go:35` (IssueToken) — IssueToken creates HS256 JWTs with user claims and ExpiresAt now+24h; no jti, session ID, or server-side session record is created.\r\n- `propagation` `backend/internal/auth/jwt.go:54` (ParseToken) — ParseToken verifies HMAC signature and registered claims validity only; it performs no revocation/blacklist/session-store lookup.\r\n- `sink` `backend/internal/middleware/auth.go:25` (RequireAuth) — RequireAuth accepts any unexpired, correctly signed cookie or Bearer token and authorizes the request after logout, because no revocation state is consulted.\r\n\r\n## Evidence\r\n\r\n- `backend/internal/handlers/auth.go:127` — Logout sets auth_token cookie to empty value with MaxAge -1 and returns {ok:true}; no server-side revocation state is written.\r\n- `backend/internal/auth/jwt.go:35` — IssueToken sets ExpiresAt to now+24h and IssuedAt; claims contain UserID/Email/Name only.\r\n- `backend/internal/auth/jwt.go:54` — ParseToken validates signature and claims via jwt.ParseWithClaims; no jti/revocation check.\r\n- `backend/internal/middleware/auth.go:28` — RequireAuth extracts cookie or Bearer token and calls auth.ParseToken; success grants access.\r\n- `backend/main.go:53` — POST /api/auth/logout is mounted as a public route that clears cookie; protected routes use RequireAuth.\r\n\r\n## Conditions\r\n\r\n- **authentication_level**: Attacker has obtained a valid auth_token JWT before logout (e.g., copied from a compromised client, log, or other token exposure).\r\n- **data_state**: The token remains unexpired (issued for 24h) and JWT_SECRET has not changed.\r\n\r\n## Observed result (source-deterministic / not runtime-executed)\r\n\r\nSource-deterministic observation only; no runtime execution performed. Source review shows Logout only clears the cookie (backend/internal/handlers/auth.go:127-138), IssueToken creates 24h stateless JWTs with no jti/session state (backend/internal/auth/jwt.go:35-52), and ParseToken/RequireAuth accept any unexpired signed token (backend/internal/auth/jwt.go:54-73, backend/internal/middleware/auth.go:25-51).\r\n\r\n## Remediation\r\n\r\nAdd server-side session invalidation for logout. For minimal change, include a jti claim and store revoked/valid session identifiers in D1/KV/DO with expiry; check revocation in RequireAuth. Alternatively implement short-lived access tokens plus revocable refresh tokens.\r\n\r\n**backend/internal/auth/jwt.go**\r\n```go\r\nAdd a jti claim (random ID) to issued tokens and persist session state (user_id, jti, expires_at, revoked_at) in D1; in ParseToken/RequireAuth, reject tokens whose jti is revoked or missing from active session store. On logout, mark the current token/session revoked.\r\n```\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/31/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/31/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-03T15:55:48Z"
-    },
-    {
-      "id": "22152344702",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "labeled",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/30",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/30/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/30/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/30/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/30",
-          "id": 6772611098,
-          "node_id": "I_kwDOQ0KNRM8AAAABk63YGg",
-          "number": 30,
-          "title": "[Security/confirmed low] Auth handlers leak internal error details in HTTP responses",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 9939012405,
-              "node_id": "LA_kwDOQ0KNRM8AAAACUGlLNQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/bug",
-              "name": "bug",
-              "color": "d73a4a",
-              "default": true,
-              "description": "Something isn't working",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:55:45Z",
-          "updated_at": "2026-12-04T15:09:47Z",
-          "closed_at": "2026-12-04T15:09:47Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `confirmed` | **Severity**: `low` | **Confidence**: `high`\r\n\r\n**Fingerprint**: `auth.handlers.internal-error-detail-exposure`\r\n\r\n## Description\r\nSignup and login handlers return raw internal error strings to clients on some failure paths, exposing database/configuration details across the API response boundary.\r\n\r\n## Root cause\r\nAuth handlers concatenate err.Error()/msg into JSON error responses for non-unique user creation failures and token issuance failures instead of returning generic client-facing messages.\r\n\r\n## Intended behavior\r\nAuthentication failures that are not actionable by the client should return generic error messages; detailed internal errors should be logged server-side only.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `backend/internal/handlers/auth.go:24` (Signup) — Public signup endpoint processes untrusted registration input and performs DB insert/token issuance.\r\n- `propagation` `backend/internal/handlers/auth.go:57` (Signup) — On non-unique DB insert failure, handler appends raw msg (err.Error()) to response.\r\n- `propagation` `backend/internal/handlers/auth.go:63` (Signup) — On token issuance failure, handler appends raw err.Error() to response.\r\n- `sink` `backend/internal/handlers/auth.go:96` (Login) — On token issuance failure during login, handler returns 'token issue failed: '+err.Error() to the caller via handlers.Error JSON serialization.\r\n\r\n## Evidence\r\n\r\n- `backend/internal/handlers/auth.go:57` — Signup returns Error(w, 500, \"could not create user: \"+msg) for non-unique DB errors.\r\n- `backend/internal/handlers/auth.go:63` — Signup returns Error(w, 500, \"token issue failed: \"+err.Error()).\r\n- `backend/internal/handlers/auth.go:96` — Login returns Error(w, 500, \"token issue failed: \"+err.Error()).\r\n- `backend/internal/handlers/response.go:18` — handlers.Error serializes provided message as JSON error body sent to client.\r\n- `backend/main.go:51` — Signup/login are public routes reachable by unauthenticated callers.\r\n\r\n## Conditions\r\n\r\n- **authentication_level**: Signup and login are reachable by unauthenticated callers; token issue failure paths occur during authentication flows.\r\n- **data_state**: A DB insert failure (non-unique path excluded by separate branch) or JWT signing/configuration error must occur to trigger the error-detail response.\r\n\r\n## Observed result (source-deterministic / not runtime-executed)\r\n\r\nSource-deterministic observation only; no runtime execution performed. Source review shows auth handlers concatenate raw internal error strings into responses (backend/internal/handlers/auth.go:57,63,96) and handlers.Error serializes them to clients (backend/internal/handlers/response.go:18-20).\r\n\r\n## Remediation\r\n\r\nReturn generic client-facing error messages for internal failures and log detailed errors server-side through structured observability.\r\n\r\n**backend/internal/handlers/auth.go**\r\n```go\r\nReplace `Error(w, http.StatusInternalServerError, \"could not create user: \"+msg)` with a generic message like `Error(w, http.StatusInternalServerError, \"could not create user\")`; replace token issue error responses with `Error(w, http.StatusInternalServerError, \"authentication failed\")` or similar generic message and log err server-side only.\r\n```\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/30/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/30/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "label": {
-          "id": 13329788764,
-          "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-          "name": "security",
-          "color": "D93F0B",
-          "default": false,
-          "description": "Security finding from audit",
-          "archived_at": null,
-          "archived_by": null
-        },
-        "labels": [
-          {
-            "id": 9939012405,
-            "node_id": "LA_kwDOQ0KNRM8AAAACUGlLNQ",
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/bug",
-            "name": "bug",
-            "color": "d73a4a",
-            "default": true,
-            "description": "Something isn't working",
-            "archived_at": null,
-            "archived_by": null
-          },
-          {
-            "id": 13329788764,
-            "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-            "name": "security",
-            "color": "D93F0B",
-            "default": false,
-            "description": "Security finding from audit",
-            "archived_at": null,
-            "archived_by": null
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-03T15:55:47Z"
-    },
-    {
-      "id": "22152344265",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "labeled",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/30",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/30/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/30/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/30/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/30",
-          "id": 6772611098,
-          "node_id": "I_kwDOQ0KNRM8AAAABk63YGg",
-          "number": 30,
-          "title": "[Security/confirmed low] Auth handlers leak internal error details in HTTP responses",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 9939012405,
-              "node_id": "LA_kwDOQ0KNRM8AAAACUGlLNQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/bug",
-              "name": "bug",
-              "color": "d73a4a",
-              "default": true,
-              "description": "Something isn't working",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:55:45Z",
-          "updated_at": "2026-12-04T15:09:47Z",
-          "closed_at": "2026-12-04T15:09:47Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `confirmed` | **Severity**: `low` | **Confidence**: `high`\r\n\r\n**Fingerprint**: `auth.handlers.internal-error-detail-exposure`\r\n\r\n## Description\r\nSignup and login handlers return raw internal error strings to clients on some failure paths, exposing database/configuration details across the API response boundary.\r\n\r\n## Root cause\r\nAuth handlers concatenate err.Error()/msg into JSON error responses for non-unique user creation failures and token issuance failures instead of returning generic client-facing messages.\r\n\r\n## Intended behavior\r\nAuthentication failures that are not actionable by the client should return generic error messages; detailed internal errors should be logged server-side only.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `backend/internal/handlers/auth.go:24` (Signup) — Public signup endpoint processes untrusted registration input and performs DB insert/token issuance.\r\n- `propagation` `backend/internal/handlers/auth.go:57` (Signup) — On non-unique DB insert failure, handler appends raw msg (err.Error()) to response.\r\n- `propagation` `backend/internal/handlers/auth.go:63` (Signup) — On token issuance failure, handler appends raw err.Error() to response.\r\n- `sink` `backend/internal/handlers/auth.go:96` (Login) — On token issuance failure during login, handler returns 'token issue failed: '+err.Error() to the caller via handlers.Error JSON serialization.\r\n\r\n## Evidence\r\n\r\n- `backend/internal/handlers/auth.go:57` — Signup returns Error(w, 500, \"could not create user: \"+msg) for non-unique DB errors.\r\n- `backend/internal/handlers/auth.go:63` — Signup returns Error(w, 500, \"token issue failed: \"+err.Error()).\r\n- `backend/internal/handlers/auth.go:96` — Login returns Error(w, 500, \"token issue failed: \"+err.Error()).\r\n- `backend/internal/handlers/response.go:18` — handlers.Error serializes provided message as JSON error body sent to client.\r\n- `backend/main.go:51` — Signup/login are public routes reachable by unauthenticated callers.\r\n\r\n## Conditions\r\n\r\n- **authentication_level**: Signup and login are reachable by unauthenticated callers; token issue failure paths occur during authentication flows.\r\n- **data_state**: A DB insert failure (non-unique path excluded by separate branch) or JWT signing/configuration error must occur to trigger the error-detail response.\r\n\r\n## Observed result (source-deterministic / not runtime-executed)\r\n\r\nSource-deterministic observation only; no runtime execution performed. Source review shows auth handlers concatenate raw internal error strings into responses (backend/internal/handlers/auth.go:57,63,96) and handlers.Error serializes them to clients (backend/internal/handlers/response.go:18-20).\r\n\r\n## Remediation\r\n\r\nReturn generic client-facing error messages for internal failures and log detailed errors server-side through structured observability.\r\n\r\n**backend/internal/handlers/auth.go**\r\n```go\r\nReplace `Error(w, http.StatusInternalServerError, \"could not create user: \"+msg)` with a generic message like `Error(w, http.StatusInternalServerError, \"could not create user\")`; replace token issue error responses with `Error(w, http.StatusInternalServerError, \"authentication failed\")` or similar generic message and log err server-side only.\r\n```\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/30/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/30/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "label": {
-          "id": 13329788764,
-          "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-          "name": "security",
-          "color": "D93F0B",
-          "default": false,
-          "description": "Security finding from audit",
-          "archived_at": null,
-          "archived_by": null
-        },
-        "labels": [
-          {
-            "id": 9939012405,
-            "node_id": "LA_kwDOQ0KNRM8AAAACUGlLNQ",
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/bug",
-            "name": "bug",
-            "color": "d73a4a",
-            "default": true,
-            "description": "Something isn't working",
-            "archived_at": null,
-            "archived_by": null
-          },
-          {
-            "id": 13329788764,
-            "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-            "name": "security",
-            "color": "D93F0B",
-            "default": false,
-            "description": "Security finding from audit",
-            "archived_at": null,
-            "archived_by": null
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-03T15:55:47Z"
-    },
-    {
-      "id": "22152341724",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "labeled",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/29",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/29/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/29/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/29/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/29",
-          "id": 6772610217,
-          "node_id": "I_kwDOQ0KNRM8AAAABk63UqQ",
-          "number": 29,
-          "title": "[Security/needs_validation] Auth session cookie issued without Secure on signup/login",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:55:42Z",
-          "updated_at": "2026-12-04T15:09:45Z",
-          "closed_at": "2026-12-04T15:09:45Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `needs_validation` (no severity assigned until validated)\r\n\r\n**Fingerprint**: `auth.cookie.secure-false.signup-login`\r\n\r\n## Description\r\nSignup and login issue the auth_token session cookie with Secure=false while logout clears the same cookie with Secure=true. The cookie is HttpOnly and SameSite=Strict, which helps against script access and CSRF, but without the Secure attribute a browser may send it over cleartext HTTP. Whether any cleartext HTTP path is reachable in deployed environments is not observable from source, so exploitability remains deployment-dependent.\r\n\r\n## Root cause\r\nsetAuthCookie in backend/internal/handlers/auth.go accepts a secure boolean and sets cookie Secure from that parameter; both Signup and Login call it with false, emitting auth_token without the Secure attribute. Logout separately clears auth_token with Secure=true, creating an attribute inconsistency but not fixing issuance.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `backend/internal/handlers/auth.go:24` (Signup) — Public signup endpoint accepts credentials, creates a user, and issues a session token.\r\n- `propagation` `backend/internal/handlers/auth.go:61` (Signup) — Signup issues a JWT session token for the newly created user.\r\n- `propagation` `backend/internal/handlers/auth.go:66` (Signup) — Signup passes the issued token to setAuthCookie with secure=false.\r\n- `entrypoint` `backend/internal/handlers/auth.go:72` (Login) — Public login endpoint authenticates credentials and issues a session token.\r\n- `propagation` `backend/internal/handlers/auth.go:94` (Login) — Login issues a JWT session token for the authenticated user.\r\n- `propagation` `backend/internal/handlers/auth.go:99` (Login) — Login passes the issued token to setAuthCookie with secure=false.\r\n- `sink` `backend/internal/handlers/auth.go:141` (setAuthCookie) — Set-Cookie emits auth_token with HttpOnly=true, SameSite=Strict, MaxAge=86400, Path=/, and Secure set from the caller-provided false value on signup/login.\r\n\r\n## Evidence\r\n\r\n- `backend/internal/handlers/auth.go:66` — Signup calls setAuthCookie(w, token, false), so the issued session cookie is not marked Secure.\r\n- `backend/internal/handlers/auth.go:99` — Login calls setAuthCookie(w, token, false), so the issued session cookie is not marked Secure.\r\n- `backend/internal/handlers/auth.go:140` — setAuthCookie takes a secure bool parameter, indicating cookie security is caller-controlled rather than derived from runtime transport.\r\n- `backend/internal/handlers/auth.go:146` — setAuthCookie sets HttpOnly=true, which limits script access but does not prevent cleartext network transmission.\r\n- `backend/internal/handlers/auth.go:147` — setAuthCookie sets SameSite=StrictMode, which helps with CSRF but does not enforce HTTPS-only cookie transport.\r\n- `backend/internal/handlers/auth.go:148` — setAuthCookie sets Secure to the secure parameter, which is false for signup/login issuance.\r\n- `backend/internal/handlers/auth.go:128` — Logout clears auth_token by setting an expired cookie directly, demonstrating a separate cookie attribute path.\r\n- `backend/internal/handlers/auth.go:135` — Logout clears auth_token with Secure=true, inconsistent with signup/login issuance using Secure=false.\r\n- `backend/internal/middleware/auth.go:28` — RequireAuth accepts the auth_token cookie as an authentication credential, making cookie confidentiality security-relevant.\r\n- `backend/main.go:51` — Signup is mounted as a public route at /api/auth/signup.\r\n- `backend/main.go:52` — Login is mounted as a public route at /api/auth/login.\r\n\r\n## Blockers\r\n\r\n- Deployment TLS termination and HTTPS-only enforcement for the API/frontend domains are not observable from repository source; MIGRATION.md documents HTTPS URLs but does not prove that cleartext HTTP is unreachable or redirected at runtime.\r\n- OS-enforced sandbox/promotion is unavailable in this audit environment and no target-controlled execution was performed, so browser/runtime cookie transmission over HTTP cannot be observed safely.\r\n\r\n## Validation plan\r\n\r\n- **Local**: In a trusted isolated environment with dummy users, run the backend behind an HTTP listener and, separately, an HTTPS listener. Perform signup and login over each transport, capture Set-Cookie attributes, and confirm in a browser/devtools that auth_token lacks Secure when issued by current code and whether the browser sends it on a subsequent cleartext HTTP request to the same host. Do not use production credentials or public networks.\r\n- **Deployment**: Owner-observed, non-destructive check: confirm edge/runtime configuration for the API and frontend domains enforces HTTPS-only (HTTP->HTTPS redirect, no cleartext listener, and HSTS as appropriate) so auth_token cannot be transmitted over HTTP. If any cleartext HTTP path to the cookie-bearing API is reachable, treat the exposure as confirmed; if HTTPS-only is strictly enforced end-to-end, downgrade to defense-in-depth hardening.\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/29/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/29/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "label": {
-          "id": 13329788764,
-          "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-          "name": "security",
-          "color": "D93F0B",
-          "default": false,
-          "description": "Security finding from audit",
-          "archived_at": null,
-          "archived_by": null
-        },
-        "labels": [
-          {
-            "id": 13329788764,
-            "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-            "name": "security",
-            "color": "D93F0B",
-            "default": false,
-            "description": "Security finding from audit",
-            "archived_at": null,
-            "archived_by": null
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-03T15:55:44Z"
-    },
-    {
-      "id": "29028875656",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1297710346,
-        "name": "Aswanidev-vs/Miku",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Miku"
-      },
-      "payload": {
-        "repository_id": 1297710346,
-        "push_id": 52819933863,
-        "ref": "refs/heads/develop",
-        "head": "c79aec2ff879173bb9ffda2f72553ffd65b7beb8",
-        "before": "b9d7dbf1b01d6565696c299f6ae59dda88af2947"
-      },
-      "public": true,
-      "created_at": "2026-12-02T13:41:49Z"
-    },
-    {
-      "id": "22138709629",
-      "type": "WatchEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1173166284,
-        "name": "deveshpunjabi/3d-website-skill",
-        "url": "https://api.github.com/repos/deveshpunjabi/3d-website-skill"
-      },
-      "payload": {
-        "action": "started"
-      },
-      "public": true,
-      "created_at": "2026-12-03T13:42:12Z"
-    },
-    {
-      "id": "22132413228",
-      "type": "WatchEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 136505169,
-        "name": "tinygo-org/tinygo",
-        "url": "https://api.github.com/repos/tinygo-org/tinygo"
-      },
-      "payload": {
-        "action": "started"
-      },
-      "public": true,
-      "created_at": "2026-12-03T12:36:20Z",
-      "org": {
-        "id": 45223613,
-        "login": "tinygo-org",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/tinygo-org",
-        "avatar_url": "https://avatars.githubusercontent.com/u/45223613?"
-      }
-    },
-    {
-      "id": "29001842935",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1297710346,
-        "name": "Aswanidev-vs/Miku",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Miku"
-      },
-      "payload": {
-        "repository_id": 1297710346,
-        "push_id": 52820258765,
-        "ref": "refs/heads/main",
-        "head": "e4525f7c8452a40ed25a2323634cecc8e6b04d17",
-        "before": "e5a2713556586fe449d6ba7c3a07a053a18f0f51"
-      },
-      "public": true,
-      "created_at": "2026-12-02T13:44:13Z"
     }
   ],
   "releases": [
@@ -9414,17 +8821,18 @@
   ],
   "languageBytes": {
     "Batchfile": 807,
-    "CSS": 682719,
+    "CSS": 683082,
     "Dockerfile": 8813,
-    "Go": 6705066,
+    "GLSL": 3334,
+    "Go": 7015838,
     "HCL": 25719,
-    "HTML": 722897,
+    "HTML": 721299,
     "Hack": 1679,
     "Inno Setup": 11192,
     "Java": 274958,
-    "JavaScript": 1546589,
+    "JavaScript": 1474852,
     "Lua": 2388,
-    "Makefile": 7798,
+    "Makefile": 9109,
     "NSIS": 77334,
     "Objective-C": 2148,
     "PHP": 74586,
