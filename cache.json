@@ -1,5 +1,5 @@
 {
-  "ts": 1796633905215,
+  "ts": 1796683183411,
   "user": {
     "login": "Aswanidev-vs",
     "name": "Aswanidev vs",
@@ -7,11 +7,60 @@
     "bio": "",
     "location": "India ",
     "followers": 14,
-    "public_repos": 42,
+    "public_repos": 43,
     "forked_repos": 9,
-    "total_repos": 51
+    "total_repos": 52
   },
   "repos": [
+    {
+      "name": "java_proj_sample",
+      "description": null,
+      "html_url": "https://github.com/Aswanidev-vs/java_proj_sample",
+      "homepage": null,
+      "pushed_at": "2026-12-07T17:35:41Z",
+      "created_at": "2026-12-07T17:04:55Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "language": "Shell",
+      "primaryLanguage": {
+        "name": "Shell",
+        "color": "#89e051"
+      },
+      "languages": {
+        "edges": [
+          {
+            "size": 88,
+            "node": {
+              "name": "Procfile",
+              "color": "#3B2F63"
+            }
+          },
+          {
+            "size": 62,
+            "node": {
+              "name": "Java",
+              "color": "#b07219"
+            }
+          },
+          {
+            "size": 497,
+            "node": {
+              "name": "Dockerfile",
+              "color": "#384d54"
+            }
+          },
+          {
+            "size": 1092,
+            "node": {
+              "name": "Shell",
+              "color": "#89e051"
+            }
+          }
+        ]
+      },
+      "license": null
+    },
     {
       "name": "soundscape",
       "description": "A window into a quiet place. Ten places you can open, listen to, and mix into your own ambience — layered recordings and generated textures, with no account, no server and nothing to install.",
@@ -586,7 +635,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Portfolio",
       "homepage": "https://aswanidev-vs.github.io/Portfolio/",
-      "pushed_at": "2026-12-07T00:41:06Z",
+      "pushed_at": "2026-12-07T08:58:26Z",
       "created_at": "2025-09-03T16:31:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -2534,6 +2583,124 @@
     }
   ],
   "activity": [
+    {
+      "id": "22588638767",
+      "type": "IssuesEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1456054748,
+        "name": "Aswanidev-vs/Gitakure",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure"
+      },
+      "payload": {
+        "action": "opened",
+        "issue": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/issues/11",
+          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
+          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/issues/11/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/issues/11/comments",
+          "events_url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/issues/11/events",
+          "html_url": "https://github.com/Aswanidev-vs/Gitakure/issues/11",
+          "id": 6854123040,
+          "node_id": "I_kwDOVsmh3M8AAAABmImeIA",
+          "number": 11,
+          "title": "optimization",
+          "user": {
+            "login": "Aswanidev-vs",
+            "id": 178192591,
+            "node_id": "U_kgDOCp8Azw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Aswanidev-vs",
+            "html_url": "https://github.com/Aswanidev-vs",
+            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [],
+          "state": "open",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2026-12-07T19:10:42Z",
+          "updated_at": "2026-12-07T19:10:42Z",
+          "closed_at": null,
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "Optimize the browser rendering pipeline for systems without a dedicated GPU (integrated graphics or CPU-only fallback). Currently, a dedicated GPU sustains 100+ FPS, but lower-spec hardware experiences frame drops. Refactor the rendering logic to maximize frame rate and reduce GPU/CPU bottlenecks on low-end devices without degrading visual quality or rendering fidelity.",
+          "reactions": {
+            "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/issues/11/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/issues/11/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null,
+          "pinned_comment": null
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-07T19:46:38Z"
+    },
+    {
+      "id": "22551831315",
+      "type": "WatchEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 946003491,
+        "name": "AmalkumarG/java_proj_sample",
+        "url": "https://api.github.com/repos/AmalkumarG/java_proj_sample"
+      },
+      "payload": {
+        "action": "started"
+      },
+      "public": true,
+      "created_at": "2026-12-07T14:18:34Z"
+    },
     {
       "id": "29352429705",
       "type": "PushEvent",
@@ -8011,257 +8178,6 @@
       },
       "public": true,
       "created_at": "2026-12-03T15:56:04Z"
-    },
-    {
-      "id": "22152372345",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/36",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/36/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/36/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/36/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/36",
-          "id": 6772615862,
-          "node_id": "I_kwDOQ0KNRM8AAAABk63qtg",
-          "number": 36,
-          "title": "[Security/confirmed low] Authenticated upload storage failures leak internal database error details",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 9939012405,
-              "node_id": "LA_kwDOQ0KNRM8AAAACUGlLNQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/bug",
-              "name": "bug",
-              "color": "d73a4a",
-              "default": true,
-              "description": "Something isn't working",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:56:00Z",
-          "updated_at": "2026-12-04T15:09:58Z",
-          "closed_at": "2026-12-04T15:09:58Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `confirmed` | **Severity**: `low` | **Confidence**: `high`\r\n\r\n**Fingerprint**: `remainwith:uploads:store-internal-error-leak`\r\n\r\n## Description\r\nThe upload handler returns raw database error text to the authenticated caller when file storage insertion fails, exposing internal implementation details across the API response boundary.\r\n\r\n## Root cause\r\nOn D1 insert failure, handlers.UploadFile concatenates err.Error() into the HTTP 500 response instead of returning a generic error message, and handlers.Error serializes that message directly into the JSON error body.\r\n\r\n## Intended behavior\r\nStorage failures should return a generic client-facing error while detailed database/driver errors remain in server-side logs or observability only.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `backend/internal/handlers/uploads.go:46` (handlers.UploadFile) — An authenticated multipart upload request reaches UploadFile; the /api/uploads route is protected by RequireAuth middleware in backend/main.go.\r\n- `propagation` `backend/internal/handlers/uploads.go:114` (handlers.UploadFile) — The handler inserts the uploaded file record into D1 via parameterized ExecContext and captures any database/driver error as err.\r\n- `sink` `backend/internal/handlers/uploads.go:120` (handlers.UploadFile) — On insert failure, the handler returns Error(w, 500, \"store failed: \"+err.Error()), exposing the raw internal error string in the API response.\r\n\r\n## Evidence\r\n\r\n- `backend/main.go:80` — The /api/uploads route group applies appmw.RequireAuth before registering POST / to handlers.UploadFile, making the endpoint reachable to authenticated users.\r\n- `backend/internal/handlers/uploads.go:114` — UploadFile executes `INSERT INTO files ...` via d.ExecContext and checks the returned err.\r\n- `backend/internal/handlers/uploads.go:120` — On ExecContext failure, UploadFile responds with `Error(w, 500, \"store failed: \"+err.Error())`.\r\n- `backend/internal/handlers/response.go:18` — handlers.Error serializes the provided msg as JSON (`{\"error\": msg}`), so the concatenated internal error text is sent to the client.\r\n\r\n## Conditions\r\n\r\n- **authentication_level**: The caller must be an authenticated user able to reach POST /api/uploads because RequireAuth is applied to the uploads route group.\r\n- **data_state**: A D1 insert failure must occur, causing ExecContext to return a non-nil error whose message is then exposed.\r\n\r\n## Observed result (source-deterministic / not runtime-executed)\r\n\r\nSource-deterministic observation only; no runtime execution performed. Source inspection shows UploadFile returns `Error(w, 500, \"store failed: \"+err.Error())` on ExecContext failure (backend/internal/handlers/uploads.go:114,120), and handlers.Error writes that message into the JSON response body (backend/internal/handlers/response.go:18-20). The vulnerable path is unambiguous from code, but the minimum runtime result was not independently observed due missing OS-enforced sandbox/promotion capability.\r\n\r\n## Remediation\r\n\r\nReturn a generic client-facing storage failure message and log the detailed database/driver error only in server-side observability. Preserve the existing 500 status and authz behavior while avoiding internal error-string disclosure.\r\n\r\n**backend/internal/handlers/uploads.go**\r\n```go\r\n_, err = d.ExecContext(r.Context(), `\r\n\t\tINSERT INTO files (key, content_type, size_bytes, body, owner_id, created_at, updated_at)\r\n\t\tVALUES (?, ?, ?, ?, ?, ?, ?)`,\r\n\t\tkey, ct, len(body), body, claims.UserID, now, now,\r\n\t)\r\n\tif err != nil {\r\n\t\t// TODO: log err server-side via structured observability; do not expose internal details.\r\n\t\tError(w, 500, \"store failed\")\r\n\t\treturn\r\n\t}\r\n```\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/36/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/36/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-03T15:56:01Z"
-    },
-    {
-      "id": "22152370902",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "labeled",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/35",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/35/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/35/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/35/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/35",
-          "id": 6772615016,
-          "node_id": "I_kwDOQ0KNRM8AAAABk63naA",
-          "number": 35,
-          "title": "[Security/needs_validation] User deletion can orphan file blobs in D1 with no lifecycle cleanup",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:55:57Z",
-          "updated_at": "2026-12-04T15:09:56Z",
-          "closed_at": "2026-12-04T15:09:56Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `needs_validation` (no severity assigned until validated)\r\n\r\n**Fingerprint**: `remainwith:files:orphaned-blobs-on-user-delete-needs-validation`\r\n\r\n## Description\r\nThe files schema preserves file rows when a referenced user is deleted by setting owner_id to NULL, while upload metadata/content handlers deny access when owner_id is NULL. Source review found no account/user deletion endpoint and no file cleanup or retention job. If a user record is ever deleted by an out-of-band process or future feature, uploaded blobs may remain stored but inaccessible. Whether this is a security/privacy boundary violation depends on product deletion/retention requirements not observable from source.\r\n\r\n## Root cause\r\nmigrations/0002_files.sql defines files.owner_id as ON DELETE SET NULL and backend upload handlers only serve metadata/content when owner_id matches the authenticated user; the repository exposes no user deletion workflow or orphaned-file cleanup path.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `backend/internal/handlers/uploads.go:46` (handlers.UploadFile) — Authenticated users upload file content that is stored in the D1 files table with owner_id set to the caller.\r\n- `propagation` `migrations/0002_files.sql:12` (files schema) — The files.owner_id foreign key uses ON DELETE SET NULL, so deleting a user row would preserve file rows while nulling ownership.\r\n- `sink` `backend/internal/handlers/uploads.go:165` (handlers.GetUploadMetadata) — Metadata access is denied with 404 when owner_id is NULL or does not match the authenticated user, leaving any ownerless row inaccessible through this endpoint.\r\n- `sink` `backend/internal/handlers/uploads.go:203` (handlers.ServeFile) — File content access is denied with 404 when owner_id is NULL or does not match the authenticated user, leaving any ownerless blob stored but inaccessible through this endpoint.\r\n\r\n## Evidence\r\n\r\n- `migrations/0002_files.sql:12` — files.owner_id references users(id) ON DELETE SET NULL.\r\n- `backend/internal/handlers/uploads.go:114` — UploadFile inserts file key, content metadata, body, and owner_id into the files table.\r\n- `backend/internal/handlers/uploads.go:165` — GetUploadMetadata returns 404 when owner_id is NULL or not the authenticated caller.\r\n- `backend/internal/handlers/uploads.go:203` — ServeFile returns 404 when owner_id is NULL or not the authenticated caller.\r\n- `backend/main.go:50` — Auth routes expose signup, login, logout, and /me only; source review found no account/user deletion endpoint.\r\n- `migrations/0001_init.sql:6` — users is a first-class table, but the reviewed source contains no account deletion, retention, or file-blob cleanup workflow tied to user removal.\r\n\r\n## Blockers\r\n\r\n- No in-repo user/account deletion endpoint was found, so the triggering user-deletion path is not source-observable; the orphaning behavior depends on user rows being deleted by an external/admin/future process.\r\n- Product privacy, account deletion, and file retention guarantees are not observable from source, so it is unclear whether retaining ownerless blobs violates intended behavior.\r\n- Operational D1 backup/retention behavior and any external cleanup/purge jobs are not observable from source.\r\n\r\n## Validation plan\r\n\r\n- **Local**: In a sandboxed local D1 environment with dummy data, create a user and uploaded file, delete the user row directly, and verify whether the files row/blob remains with NULL owner_id and is inaccessible through /api/uploads/* and /api/files/*; also confirm whether any application cleanup path exists.\r\n- **Deployment**: Owner should confirm whether account deletion is supported operationally or planned, and whether D1 backups/retention/cleanup processes purge or anonymize user-uploaded file blobs within the stated privacy/deletion window.\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/35/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/35/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "label": {
-          "id": 13329788764,
-          "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-          "name": "security",
-          "color": "D93F0B",
-          "default": false,
-          "description": "Security finding from audit",
-          "archived_at": null,
-          "archived_by": null
-        },
-        "labels": [
-          {
-            "id": 13329788764,
-            "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-            "name": "security",
-            "color": "D93F0B",
-            "default": false,
-            "description": "Security finding from audit",
-            "archived_at": null,
-            "archived_by": null
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-03T15:56:00Z"
     }
   ],
   "releases": [
@@ -8341,14 +8257,14 @@
   "languageBytes": {
     "Batchfile": 807,
     "CSS": 683082,
-    "Dockerfile": 8813,
+    "Dockerfile": 9310,
     "GLSL": 3334,
     "Go": 7015838,
     "HCL": 25719,
     "HTML": 721299,
     "Hack": 1679,
     "Inno Setup": 11192,
-    "Java": 274958,
+    "Java": 275020,
     "JavaScript": 1474852,
     "Lua": 2388,
     "Makefile": 9109,
@@ -8357,8 +8273,9 @@
     "PHP": 74586,
     "Perl": 438,
     "PowerShell": 8435,
+    "Procfile": 88,
     "Python": 37904,
-    "Shell": 25805,
+    "Shell": 26897,
     "TypeScript": 1170702,
     "Vue": 1771157
   }
