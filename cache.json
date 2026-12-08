@@ -1,5 +1,5 @@
 {
-  "ts": 1796716336129,
+  "ts": 1796759534691,
   "user": {
     "login": "Aswanidev-vs",
     "name": "Aswanidev vs",
@@ -527,7 +527,7 @@
       "description": "Peaceful low-poly 3D countryside in the browser — explore a village, sit by a river, watch the rain. Japanese + Kerala influences. Three.js, Vue 3, Pinia, Dexie. No backend, no CDNs.",
       "html_url": "https://github.com/Aswanidev-vs/Gitakure",
       "homepage": "https://aswanidev-vs.github.io/Gitakure/",
-      "pushed_at": "2026-12-05T09:47:51Z",
+      "pushed_at": "2026-12-08T10:25:40Z",
       "created_at": "2026-11-13T02:17:07Z",
       "stargazers_count": 2,
       "forks_count": 0,
@@ -547,14 +547,14 @@
             }
           },
           {
-            "size": 517439,
+            "size": 857974,
             "node": {
               "name": "TypeScript",
               "color": "#3178c6"
             }
           },
           {
-            "size": 105291,
+            "size": 192028,
             "node": {
               "name": "Vue",
               "color": "#41b883"
@@ -568,7 +568,7 @@
             }
           },
           {
-            "size": 25158,
+            "size": 35505,
             "node": {
               "name": "JavaScript",
               "color": "#f1e05a"
@@ -635,7 +635,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Portfolio",
       "homepage": "https://aswanidev-vs.github.io/Portfolio/",
-      "pushed_at": "2026-12-07T22:39:44Z",
+      "pushed_at": "2026-12-08T07:52:17Z",
       "created_at": "2025-09-03T16:31:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -800,7 +800,7 @@
       "description": "A premium, private anime screenshot archive built with Nuxt 4. Preserve moments, organise memories, and revisit frames with collaborative collections.",
       "html_url": "https://github.com/Aswanidev-vs/AnimeArchive",
       "homepage": "",
-      "pushed_at": "2026-11-07T13:32:59Z",
+      "pushed_at": "2026-12-08T18:50:35Z",
       "created_at": "2026-09-27T05:23:24Z",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -813,21 +813,21 @@
       "languages": {
         "edges": [
           {
-            "size": 79288,
+            "size": 117037,
             "node": {
               "name": "Vue",
               "color": "#41b883"
             }
           },
           {
-            "size": 2830,
+            "size": 10071,
             "node": {
               "name": "CSS",
               "color": "#663399"
             }
           },
           {
-            "size": 18798,
+            "size": 21075,
             "node": {
               "name": "TypeScript",
               "color": "#3178c6"
@@ -842,7 +842,7 @@
       "description": "Miku is a feature-rich, native Android application for tracking anime and manga on AniList. Built with Wails 3, it combines a high-performance Go backend with a Vue 3 frontend to deliver a smooth experience.",
       "html_url": "https://github.com/Aswanidev-vs/Miku",
       "homepage": "https://aswanidev-vs.github.io/Miku/",
-      "pushed_at": "2026-12-05T09:54:47Z",
+      "pushed_at": "2026-12-08T16:43:42Z",
       "created_at": "2026-07-11T18:58:55Z",
       "stargazers_count": 2,
       "forks_count": 0,
@@ -2584,6 +2584,669 @@
   ],
   "activity": [
     {
+      "id": "22722459348",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 27,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/27",
+          "id": 5719146892,
+          "number": 27,
+          "head": {
+            "ref": "feature",
+            "sha": "d74c09218e3e950932ab642582bdcc4e643bc0da",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "2d84db248cf40768001162ab7680dbabc5035204",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-08T18:50:35Z"
+    },
+    {
+      "id": "22722329502",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 27,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/27",
+          "id": 5719146892,
+          "number": 27,
+          "head": {
+            "ref": "feature",
+            "sha": "d74c09218e3e950932ab642582bdcc4e643bc0da",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "2d84db248cf40768001162ab7680dbabc5035204",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-08T18:49:25Z"
+    },
+    {
+      "id": "22722146359",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "closed",
+        "number": 25,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/25",
+          "id": 5719092501,
+          "number": 25,
+          "head": {
+            "ref": "feature",
+            "sha": "d74c09218e3e950932ab642582bdcc4e643bc0da",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "8a7c32b241653a955a26b1b5093df0818f492de6",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-08T18:47:26Z"
+    },
+    {
+      "id": "22722114415",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 26,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/26",
+          "id": 5719108046,
+          "number": 26,
+          "head": {
+            "ref": "bun-migration",
+            "sha": "dd530e6939da66e0112a4600515cf0b0b7a73798",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "feature",
+            "sha": "4fcd7834f2707bba75f14fb68816d90ce55d0997",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-08T18:47:24Z"
+    },
+    {
+      "id": "22722100263",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "closed",
+        "number": 24,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/24",
+          "id": 5719056286,
+          "number": 24,
+          "head": {
+            "ref": "bun-migration",
+            "sha": "dd530e6939da66e0112a4600515cf0b0b7a73798",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "8a7c32b241653a955a26b1b5093df0818f492de6",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-08T18:44:34Z"
+    },
+    {
+      "id": "22722069046",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 26,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/26",
+          "id": 5719108046,
+          "number": 26,
+          "head": {
+            "ref": "bun-migration",
+            "sha": "dd530e6939da66e0112a4600515cf0b0b7a73798",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "feature",
+            "sha": "4fcd7834f2707bba75f14fb68816d90ce55d0997",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-08T18:47:01Z"
+    },
+    {
+      "id": "22721972447",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 25,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/25",
+          "id": 5719092501,
+          "number": 25,
+          "head": {
+            "ref": "feature",
+            "sha": "d74c09218e3e950932ab642582bdcc4e643bc0da",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "8a7c32b241653a955a26b1b5093df0818f492de6",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-08T18:46:04Z"
+    },
+    {
+      "id": "22721735184",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 24,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/24",
+          "id": 5719056286,
+          "number": 24,
+          "head": {
+            "ref": "bun-migration",
+            "sha": "dd530e6939da66e0112a4600515cf0b0b7a73798",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "8a7c32b241653a955a26b1b5093df0818f492de6",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-08T18:43:50Z"
+    },
+    {
+      "id": "29535263016",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1487355134,
+        "name": "Aswanidev-vs/java_proj_sample",
+        "url": "https://api.github.com/repos/Aswanidev-vs/java_proj_sample"
+      },
+      "payload": {
+        "repository_id": 1487355134,
+        "push_id": 53576311375,
+        "ref": "refs/heads/main",
+        "head": "e88bd9883a5ff21ff5f4c468f4b1f0ee8f3b0cf3",
+        "before": "98d238d0e0fa915d76fc91f7ac40063e4b50fafe"
+      },
+      "public": true,
+      "created_at": "2026-12-07T17:12:10Z"
+    },
+    {
+      "id": "22685376766",
+      "type": "WatchEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1461163610,
+        "name": "microsoft/FreeHand",
+        "url": "https://api.github.com/repos/microsoft/FreeHand"
+      },
+      "payload": {
+        "action": "started"
+      },
+      "public": true,
+      "created_at": "2026-12-08T13:17:52Z",
+      "org": {
+        "id": 6154722,
+        "login": "microsoft",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/microsoft",
+        "avatar_url": "https://avatars.githubusercontent.com/u/6154722?"
+      }
+    },
+    {
+      "id": "22668421972",
+      "type": "IssuesEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1456054748,
+        "name": "Aswanidev-vs/Gitakure",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure"
+      },
+      "payload": {
+        "action": "closed",
+        "issue": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/issues/11",
+          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
+          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/issues/11/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/issues/11/comments",
+          "events_url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/issues/11/events",
+          "html_url": "https://github.com/Aswanidev-vs/Gitakure/issues/11",
+          "id": 6854123040,
+          "node_id": "I_kwDOVsmh3M8AAAABmImeIA",
+          "number": 11,
+          "title": "optimization",
+          "user": {
+            "login": "Aswanidev-vs",
+            "id": 178192591,
+            "node_id": "U_kgDOCp8Azw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Aswanidev-vs",
+            "html_url": "https://github.com/Aswanidev-vs",
+            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [],
+          "state": "closed",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2026-12-07T19:10:42Z",
+          "updated_at": "2026-12-08T10:25:41Z",
+          "closed_at": "2026-12-08T10:25:41Z",
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "Optimize the browser rendering pipeline for systems without a dedicated GPU (integrated graphics or CPU-only fallback). Currently, a dedicated GPU sustains 100+ FPS, but lower-spec hardware experiences frame drops. Refactor the rendering logic to maximize frame rate and reduce GPU/CPU bottlenecks on low-end devices without degrading visual quality or rendering fidelity.",
+          "reactions": {
+            "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/issues/11/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/issues/11/timeline",
+          "performed_via_github_app": null,
+          "state_reason": "completed",
+          "pinned_comment": null
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-08T10:25:42Z"
+    },
+    {
+      "id": "22668421965",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1456054748,
+        "name": "Aswanidev-vs/Gitakure",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 12,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/pulls/12",
+          "id": 5710493872,
+          "number": 12,
+          "head": {
+            "ref": "dev",
+            "sha": "f7a5868f1ad2f6c2b8b27a729fcdf5a705aff5af",
+            "repo": {
+              "id": 1456054748,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
+              "name": "Gitakure"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "47bbbea2229bc6e9fb9a301fec49eb86676553d3",
+            "repo": {
+              "id": 1456054748,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
+              "name": "Gitakure"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-08T10:25:40Z"
+    },
+    {
+      "id": "22668193149",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1456054748,
+        "name": "Aswanidev-vs/Gitakure",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 12,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/pulls/12",
+          "id": 5710493872,
+          "number": 12,
+          "head": {
+            "ref": "dev",
+            "sha": "f7a5868f1ad2f6c2b8b27a729fcdf5a705aff5af",
+            "repo": {
+              "id": 1456054748,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
+              "name": "Gitakure"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "47bbbea2229bc6e9fb9a301fec49eb86676553d3",
+            "repo": {
+              "id": 1456054748,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
+              "name": "Gitakure"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-08T10:23:27Z"
+    },
+    {
+      "id": "29502823588",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1221010957,
+        "name": "Aswanidev-vs/Mai",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
+      },
+      "payload": {
+        "repository_id": 1221010957,
+        "push_id": 53396415360,
+        "ref": "refs/heads/v1",
+        "head": "36f0f5680c8e7cf3b01136ab53dc954f450ebcd3",
+        "before": "727c4f453c50276bf968b33e27c7930e8036b2a6"
+      },
+      "public": true,
+      "created_at": "2026-12-06T12:31:17Z"
+    },
+    {
+      "id": "29502409025",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1221010957,
+        "name": "Aswanidev-vs/Mai",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
+      },
+      "payload": {
+        "repository_id": 1221010957,
+        "push_id": 53395892226,
+        "ref": "refs/heads/v1",
+        "head": "727c4f453c50276bf968b33e27c7930e8036b2a6",
+        "before": "3c2262d6e60a1889a7a2a612865294e605078af4"
+      },
+      "public": true,
+      "created_at": "2026-12-06T12:25:09Z"
+    },
+    {
       "id": "29486540142",
       "type": "CreateEvent",
       "actor": {
@@ -2687,14 +3350,14 @@
             "site_admin": false
           },
           "labels": [],
-          "state": "open",
+          "state": "closed",
           "locked": false,
           "assignees": [],
           "milestone": null,
           "comments": 0,
           "created_at": "2026-12-07T19:10:42Z",
-          "updated_at": "2026-12-07T19:10:42Z",
-          "closed_at": null,
+          "updated_at": "2026-12-08T10:25:41Z",
+          "closed_at": "2026-12-08T10:25:41Z",
           "assignee": null,
           "issue_field_values": [],
           "type": null,
@@ -2725,7 +3388,7 @@
           },
           "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/issues/11/timeline",
           "performed_via_github_app": null,
-          "state_reason": null,
+          "state_reason": "completed",
           "pinned_comment": null
         }
       },
@@ -6378,1573 +7041,6 @@
       },
       "public": true,
       "created_at": "2026-12-03T16:33:59Z"
-    },
-    {
-      "id": "22157020803",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/40",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/40/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/40/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/40/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/40",
-          "id": 6772619001,
-          "node_id": "I_kwDOQ0KNRM8AAAABk632-Q",
-          "number": 40,
-          "title": "[Security/needs_validation] Unauthenticated room presence state disclosure via PoC room state endpoint",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:56:09Z",
-          "updated_at": "2026-12-04T15:10:05Z",
-          "closed_at": "2026-12-04T15:10:05Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `needs_validation` (no severity assigned until validated)\r\n\r\n**Fingerprint**: `workers.poc.unauth-room-state-disclosure`\r\n\r\n## Description\r\nThe Workers PoC room state handler exposes GET /api/poc/room/state without authentication. Any reachable caller can query arbitrary roomId values and receive the ROOM_DO state response, which includes unique user IDs currently associated with the room. This allows unauthorized room presence enumeration if the PoC worker is deployed.\r\n\r\n## Root cause\r\nroomStateHandler forwards unauthenticated caller-controlled roomId to ROOM_DO /state and returns the raw state response without any authentication, authorization, or room membership check.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `workers/main.go:286` (roomStateHandler) — GET /api/poc/room/state is registered without authentication middleware.\r\n- `propagation` `workers/main.go:232` (roomStateHandler) — Caller-controlled roomId query parameter selects the ROOM_DO instance and is included in the forwarded state request.\r\n- `sink` `workers/main.go:243` (roomStateHandler) — Handler writes the raw DO /state response body back to the unauthenticated caller.\r\n- `sink` `workers/worker.mjs:76` (RoomDO.fetch) — ROOM_DO /state returns roomId and unique user IDs for sessions in the requested room.\r\n\r\n## Evidence\r\n\r\n- `workers/main.go:229` — roomStateHandler has no authentication/authorization checks before accessing ROOM_DO.\r\n- `workers/main.go:232` — roomId is taken directly from r.URL.Query().Get(\"roomId\") and defaults to \"default\".\r\n- `workers/main.go:236` — Handler forwards request to ROOM_DO /state for the selected roomId.\r\n- `workers/main.go:243` — Raw DO response body is returned to the caller.\r\n- `workers/worker.mjs:76` — RoomDO /state enumerates session user IDs for the requested room and returns them as JSON.\r\n\r\n## Blockers\r\n\r\n- PoC worker deployment and external reachability are not deterministically established from source; CI/scripts deploy backend only.\r\n- No safe deployed target or sandboxed local runtime was available to confirm live unauthenticated room state disclosure.\r\n\r\n## Validation plan\r\n\r\n- **Local**: In an isolated local Wrangler/dev environment, create RoomDO websocket sessions with dummy userId/roomId values, then request GET /api/poc/room/state?roomId=... without credentials; confirm returned users array discloses session user IDs.\r\n- **Deployment**: Owner-observed check on any deployed PoC worker: verify whether /api/poc/room/state is externally reachable without auth and returns room participant IDs; if so, require authentication/authorization and avoid exposing raw presence state.\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/40/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/40/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-03T16:33:58Z"
-    },
-    {
-      "id": "22157015372",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/37",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/37/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/37/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/37/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/37",
-          "id": 6772616706,
-          "node_id": "I_kwDOQ0KNRM8AAAABk63uAg",
-          "number": 37,
-          "title": "[Security/needs_validation] ServeFile serves stored active content types without attachment/CSP policy",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:56:02Z",
-          "updated_at": "2026-12-04T15:10:00Z",
-          "closed_at": "2026-12-04T15:10:00Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `needs_validation` (no severity assigned until validated)\r\n\r\n**Fingerprint**: `uploads-servefile-active-content-type-no-disposition`\r\n\r\n## Description\r\nServeFile returns owner-uploaded file bodies with a stored, client-influenced Content-Type and X-Content-Type-Options:nosniff, but without Content-Disposition: attachment, CSP, or an active-content allowlist. HTML/SVG or other browser-renderable active content may execute in the requesting browser context if rendered; owner-only access limits direct cross-user exposure, but runtime/deployment context determines impact.\r\n\r\n## Root cause\r\nsanitizeContentType preserves the client-supplied media type (only strips parameters) and ServeFile writes stored bytes with that Content-Type and no attachment/CSP/sandbox headers.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `backend/internal/handlers/uploads.go:46` (UploadFile) — Authenticated user uploads a file; handler reads client-supplied Content-Type and stores file bytes/content_type.\r\n- `propagation` `backend/internal/handlers/uploads.go:38` (sanitizeContentType) — sanitizeContentType strips parameters only and preserves the media type; extension sniff only when application/octet-stream.\r\n- `sink` `backend/internal/handlers/uploads.go:208` (ServeFile) — ServeFile sets Content-Type from stored value, sets nosniff and private cache, but no Content-Disposition/CSP; writes raw body bytes.\r\n\r\n## Evidence\r\n\r\n- `backend/internal/handlers/uploads.go:38` — sanitizeContentType preserves client-supplied media type, only stripping parameters.\r\n- `backend/internal/handlers/uploads.go:71` — UploadFile uses fh.Header.Get Content-Type, sanitizes it; only sniffs when octet-stream; .svg maps to image/svg+xml.\r\n- `backend/internal/handlers/uploads.go:114` — Stored content_type and body are persisted in D1 files table.\r\n- `backend/internal/handlers/uploads.go:196` — ServeFile enforces owner-only access (404 if owner_id missing/mismatch).\r\n- `backend/internal/handlers/uploads.go:208` — ServeFile sets Content-Type from stored ct, Cache-Control private,max-age=0, X-Content-Type-Options nosniff, then writes body; no Content-Disposition/CSP.\r\n- `backend/main.go:80` — /api/uploads and /api/files routes are RequireAuth-protected.\r\n- `backend/internal/middleware/auth.go:26` — RequireAuth accepts auth_token cookie or Bearer token, so browser cookie context can authenticate file requests.\r\n\r\n## Blockers\r\n\r\n- No OS-enforced sandbox/browser runtime available; actual browser rendering/execution of stored HTML/SVG was not observed.\r\n- Deployment origin/topology not observed: whether /api/files/* is same-origin with SPA and session cookies, and whether edge CSP is applied, is unknown.\r\n- Product behavior unknown: whether file URLs are ever exposed to other users, embedded, or reachable in cross-user contexts.\r\n\r\n## Validation plan\r\n\r\n- **Local**: In an isolated local/staging environment, upload HTML and SVG payloads as an authenticated user, request /api/files/{key} in a browser, and observe whether active content renders/executes. Confirm non-owner receives 404. Test with/without Content-Disposition: attachment and CSP.\r\n- **Deployment**: Owner should confirm /api/files origin, cookie scope, edge CSP/response headers, and whether any feature exposes file URLs cross-user. If active content can execute in app origin, treat as confirmed stored XSS risk; otherwise harden with attachment/CSP/allowlist.\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/37/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/37/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-03T16:33:55Z"
-    },
-    {
-      "id": "22157007653",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/33",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/33/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/33/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/33/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/33",
-          "id": 6772613455,
-          "node_id": "I_kwDOQ0KNRM8AAAABk63hTw",
-          "number": 33,
-          "title": "[Security/needs_validation] Unvalidated post-auth redirect query parameter in login and signup pages",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:55:52Z",
-          "updated_at": "2026-12-04T15:09:53Z",
-          "closed_at": "2026-12-04T15:09:53Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `needs_validation` (no severity assigned until validated)\r\n\r\n**Fingerprint**: `frontend/open-redirect:login-signup-unvalidated-redirect-query`\r\n\r\n## Description\r\nLoginPage and SignupPage read the attacker-controlled `redirect` query parameter and pass it directly to `router.push()` after successful authentication, with no same-origin or internal-path validation. The auth guard also populates this parameter from `to.fullPath` for legitimate post-login redirects, but the pages trust any string value supplied in the URL. Whether this is exploitable as an external/open redirect depends on Vue Router 4.6.5 runtime navigation behavior for absolute or protocol-relative URLs, which was not observed.\r\n\r\n## Root cause\r\nPost-authentication navigation trusts attacker-controlled `route.query.redirect` string input and forwards it to `router.push()` without validating that the destination is an internal application path.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `frontend/src/main.ts:18` (router.beforeEach) — For unauthenticated access to an auth-required route, the guard redirects to login and sets `query.redirect` to `to.fullPath`.\r\n- `propagation` `frontend/src/pages/LoginPage.vue:16` (submit) — After successful login, the page reads `route.query.redirect` and uses it when it is a string; otherwise it falls back to `/dashboard`.\r\n- `sink` `frontend/src/pages/LoginPage.vue:17` (submit) — The unvalidated redirect string is passed to `router.push(redirect)`, performing navigation.\r\n- `propagation` `frontend/src/pages/SignupPage.vue:17` (submit) — After successful signup, the page applies the same unvalidated `route.query.redirect` string selection.\r\n- `sink` `frontend/src/pages/SignupPage.vue:18` (submit) — The unvalidated redirect string is passed to `router.push(redirect)`, performing navigation.\r\n\r\n## Evidence\r\n\r\n- `frontend/src/main.ts:18` — Auth guard returns `{ name: 'login', query: { redirect: to.fullPath } }` for unauthenticated access to `requiresAuth` routes.\r\n- `frontend/src/pages/LoginPage.vue:16` — Login computes `redirect` from `route.query.redirect` when it is a string, with no internal-path/origin validation.\r\n- `frontend/src/pages/LoginPage.vue:17` — Login calls `router.push(redirect)` with the computed value.\r\n- `frontend/src/pages/SignupPage.vue:17` — Signup computes `redirect` from `route.query.redirect` using the same unvalidated pattern.\r\n- `frontend/src/pages/SignupPage.vue:18` — Signup calls `router.push(redirect)` with the computed value.\r\n- `frontend/src/router/index.ts:4` — Router uses `createWebHistory()` and defines only internal application routes plus a catch-all not-found route; no redirect sanitization guard is present.\r\n- `frontend/package.json:15` — Frontend depends on `vue-router` `^4.5.0`.\r\n- `frontend/bun.lock:225` — Resolved frontend dependency is `vue-router@4.6.5`.\r\n\r\n## Blockers\r\n\r\n- No OS-enforced sandbox or browser runtime execution was available; Vue Router 4.6.5 navigation behavior for attacker-controlled absolute, protocol-relative, or otherwise malformed redirect strings was not observed.\r\n- The security impact depends on whether `router.push()` can cause external navigation or another unsafe destination in the deployed browser/runtime configuration; source inspection alone is not decisive.\r\n- Target-controlled execution was not performed per audit constraints.\r\n\r\n## Validation plan\r\n\r\n- **Local**: In a trusted isolated local dev environment, authenticate through crafted login/signup URLs with redirect values such as `/dashboard`, `//example.invalid`, `https://example.invalid`, `/\\example.invalid`, and encoded variants. Observe whether Vue Router 4.6.5 performs external navigation, normalizes to an internal route, or rejects the navigation.\r\n- **Deployment**: Verify deployed browser behavior and router/base configuration with the same crafted redirect values after successful authentication. If any crafted value escapes the application origin, treat as confirmed open redirect; if all external forms are safely contained, downgrade to defense-in-depth hardening and still add allowlist validation for internal paths.\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/33/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/33/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-03T16:33:52Z"
-    },
-    {
-      "id": "22157005722",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/32",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/32/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/32/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/32/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/32",
-          "id": 6772612473,
-          "node_id": "I_kwDOQ0KNRM8AAAABk63deQ",
-          "number": 32,
-          "title": "[Security/needs_validation] Deploy workflow uses mutable actions and floating tooling in privileged Cloudflare deploy path",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:55:49Z",
-          "updated_at": "2026-12-04T15:09:51Z",
-          "closed_at": "2026-12-04T15:09:51Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `needs_validation` (no severity assigned until validated)\r\n\r\n**Fingerprint**: `ci.deploy.mutable-actions-and-tooling`\r\n\r\n## Description\r\nThe GitHub Actions deploy workflow runs on push to main and workflow_dispatch with Cloudflare API credentials in the job environment and performs remote D1 migrations and Worker/Pages deploys. It resolves third-party actions by mutable major tags and uses floating tool/dependency installs (wrangler@4, bun latest, npm install, bun install) in the same privileged job. This creates a supply-chain/deployment-integrity hardening gap, but whether it is an exploitable boundary-crossing vulnerability depends on repository/org controls not visible in source.\r\n\r\n## Root cause\r\nA secret-bearing deployment job resolves actions and tooling from mutable references and executes package-manager installs before remote migration/deploy steps, without source-visible immutable pinning or environment/actor protection controls beyond workflow triggers and read-only GITHUB_TOKEN permissions.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `.github/workflows/deploy.yml:3` (workflow triggers) — The deploy workflow triggers on push to main and workflow_dispatch, starting the privileged deploy job.\r\n- `propagation` `.github/workflows/deploy.yml:26` (deploy job setup/install steps) — The job uses mutable major-tag actions and floating tooling/dependency resolution (actions/checkout@v4, setup-node@v4, setup-go@v5, setup-bun@v2 with bun-version latest, npm install -g wrangler@4, npm install, bun install) before deploy commands run.\r\n- `sink` `.github/workflows/deploy.yml:51` (remote migration and deploy steps) — The same job applies remote D1 migrations and deploys the Worker and Pages site using CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID from the job environment.\r\n\r\n## Evidence\r\n\r\n- `.github/workflows/deploy.yml:4` — Workflow triggers include push to main and workflow_dispatch.\r\n- `.github/workflows/deploy.yml:17` — The deploy job sets permissions contents: read for GITHUB_TOKEN, but no environment gate or actor restriction is visible in workflow source.\r\n- `.github/workflows/deploy.yml:20` — CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID secrets are exposed to the deploy job environment.\r\n- `.github/workflows/deploy.yml:26` — Third-party actions are pinned by mutable major tags: actions/checkout@v4, actions/setup-node@v4, actions/setup-go@v5, and oven-sh/setup-bun@v2.\r\n- `.github/workflows/deploy.yml:42` — setup-bun is configured with bun-version: latest, a floating tool version.\r\n- `.github/workflows/deploy.yml:45` — Wrangler is installed globally as wrangler@4, a mutable major-version reference.\r\n- `.github/workflows/deploy.yml:49` — Backend dependencies are installed with npm install before remote migration and deploy.\r\n- `.github/workflows/deploy.yml:53` — Remote D1 migrations are applied using npx wrangler with Cloudflare credentials available in the job environment.\r\n- `.github/workflows/deploy.yml:57` — The backend Worker is deployed with npx wrangler deploy in the same privileged job.\r\n- `.github/workflows/deploy.yml:61` — Frontend dependencies are installed with bun install before build and Pages deploy.\r\n- `.github/workflows/deploy.yml:71` — The frontend is deployed to Cloudflare Pages with npx wrangler pages deploy in the same privileged job.\r\n- `backend/package.json:13` — Backend devDependency declares wrangler as ^4.0.0; no backend lockfile was found in reviewed repository paths.\r\n- `frontend/bun.lock:1` — A frontend bun.lock is present, but the workflow still uses mutable action refs and floating Bun/Wrangler installation in the privileged deploy job.\r\n\r\n## Blockers\r\n\r\n- Repository source does not expose GitHub branch protection, required review, environment protection, or workflow_dispatch actor restriction settings, so attacker ability to trigger or influence the privileged workflow is unknown.\r\n- Cloudflare API token scope/least-privilege and deployment environment approvals are not observable from source.\r\n- No OS-enforced sandbox/promotion path was available for target-controlled execution; no CI run, action resolution, or deployment behavior was observed.\r\n\r\n## Validation plan\r\n\r\n- **Local**: In a non-production CI replica, inspect resolved action SHAs and tool/package versions for a representative run, and confirm whether dependency install scripts or resolved tooling execute with access to CLOUDFLARE_API_TOKEN/CLOUDFLARE_ACCOUNT_ID. Test with immutable SHA-pinned actions and pinned tool versions to compare behavior.\r\n- **Deployment**: Owner should verify GitHub branch protection on main, workflow_dispatch actor restrictions, environment protection/approval rules, action SHA pinning policy, and Cloudflare token least privilege/scoping for this deploy job. Confirm whether any untrusted code path can reach this workflow context.\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/32/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/32/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-03T16:33:51Z"
-    },
-    {
-      "id": "22157001825",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/30",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/30/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/30/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/30/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/30",
-          "id": 6772611098,
-          "node_id": "I_kwDOQ0KNRM8AAAABk63YGg",
-          "number": 30,
-          "title": "[Security/confirmed low] Auth handlers leak internal error details in HTTP responses",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 9939012405,
-              "node_id": "LA_kwDOQ0KNRM8AAAACUGlLNQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/bug",
-              "name": "bug",
-              "color": "d73a4a",
-              "default": true,
-              "description": "Something isn't working",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:55:45Z",
-          "updated_at": "2026-12-04T15:09:47Z",
-          "closed_at": "2026-12-04T15:09:47Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `confirmed` | **Severity**: `low` | **Confidence**: `high`\r\n\r\n**Fingerprint**: `auth.handlers.internal-error-detail-exposure`\r\n\r\n## Description\r\nSignup and login handlers return raw internal error strings to clients on some failure paths, exposing database/configuration details across the API response boundary.\r\n\r\n## Root cause\r\nAuth handlers concatenate err.Error()/msg into JSON error responses for non-unique user creation failures and token issuance failures instead of returning generic client-facing messages.\r\n\r\n## Intended behavior\r\nAuthentication failures that are not actionable by the client should return generic error messages; detailed internal errors should be logged server-side only.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `backend/internal/handlers/auth.go:24` (Signup) — Public signup endpoint processes untrusted registration input and performs DB insert/token issuance.\r\n- `propagation` `backend/internal/handlers/auth.go:57` (Signup) — On non-unique DB insert failure, handler appends raw msg (err.Error()) to response.\r\n- `propagation` `backend/internal/handlers/auth.go:63` (Signup) — On token issuance failure, handler appends raw err.Error() to response.\r\n- `sink` `backend/internal/handlers/auth.go:96` (Login) — On token issuance failure during login, handler returns 'token issue failed: '+err.Error() to the caller via handlers.Error JSON serialization.\r\n\r\n## Evidence\r\n\r\n- `backend/internal/handlers/auth.go:57` — Signup returns Error(w, 500, \"could not create user: \"+msg) for non-unique DB errors.\r\n- `backend/internal/handlers/auth.go:63` — Signup returns Error(w, 500, \"token issue failed: \"+err.Error()).\r\n- `backend/internal/handlers/auth.go:96` — Login returns Error(w, 500, \"token issue failed: \"+err.Error()).\r\n- `backend/internal/handlers/response.go:18` — handlers.Error serializes provided message as JSON error body sent to client.\r\n- `backend/main.go:51` — Signup/login are public routes reachable by unauthenticated callers.\r\n\r\n## Conditions\r\n\r\n- **authentication_level**: Signup and login are reachable by unauthenticated callers; token issue failure paths occur during authentication flows.\r\n- **data_state**: A DB insert failure (non-unique path excluded by separate branch) or JWT signing/configuration error must occur to trigger the error-detail response.\r\n\r\n## Observed result (source-deterministic / not runtime-executed)\r\n\r\nSource-deterministic observation only; no runtime execution performed. Source review shows auth handlers concatenate raw internal error strings into responses (backend/internal/handlers/auth.go:57,63,96) and handlers.Error serializes them to clients (backend/internal/handlers/response.go:18-20).\r\n\r\n## Remediation\r\n\r\nReturn generic client-facing error messages for internal failures and log detailed errors server-side through structured observability.\r\n\r\n**backend/internal/handlers/auth.go**\r\n```go\r\nReplace `Error(w, http.StatusInternalServerError, \"could not create user: \"+msg)` with a generic message like `Error(w, http.StatusInternalServerError, \"could not create user\")`; replace token issue error responses with `Error(w, http.StatusInternalServerError, \"authentication failed\")` or similar generic message and log err server-side only.\r\n```\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/30/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/30/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-03T16:33:49Z"
-    },
-    {
-      "id": "22157000110",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/29",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/29/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/29/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/29/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/29",
-          "id": 6772610217,
-          "node_id": "I_kwDOQ0KNRM8AAAABk63UqQ",
-          "number": 29,
-          "title": "[Security/needs_validation] Auth session cookie issued without Secure on signup/login",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:55:42Z",
-          "updated_at": "2026-12-04T15:09:45Z",
-          "closed_at": "2026-12-04T15:09:45Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `needs_validation` (no severity assigned until validated)\r\n\r\n**Fingerprint**: `auth.cookie.secure-false.signup-login`\r\n\r\n## Description\r\nSignup and login issue the auth_token session cookie with Secure=false while logout clears the same cookie with Secure=true. The cookie is HttpOnly and SameSite=Strict, which helps against script access and CSRF, but without the Secure attribute a browser may send it over cleartext HTTP. Whether any cleartext HTTP path is reachable in deployed environments is not observable from source, so exploitability remains deployment-dependent.\r\n\r\n## Root cause\r\nsetAuthCookie in backend/internal/handlers/auth.go accepts a secure boolean and sets cookie Secure from that parameter; both Signup and Login call it with false, emitting auth_token without the Secure attribute. Logout separately clears auth_token with Secure=true, creating an attribute inconsistency but not fixing issuance.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `backend/internal/handlers/auth.go:24` (Signup) — Public signup endpoint accepts credentials, creates a user, and issues a session token.\r\n- `propagation` `backend/internal/handlers/auth.go:61` (Signup) — Signup issues a JWT session token for the newly created user.\r\n- `propagation` `backend/internal/handlers/auth.go:66` (Signup) — Signup passes the issued token to setAuthCookie with secure=false.\r\n- `entrypoint` `backend/internal/handlers/auth.go:72` (Login) — Public login endpoint authenticates credentials and issues a session token.\r\n- `propagation` `backend/internal/handlers/auth.go:94` (Login) — Login issues a JWT session token for the authenticated user.\r\n- `propagation` `backend/internal/handlers/auth.go:99` (Login) — Login passes the issued token to setAuthCookie with secure=false.\r\n- `sink` `backend/internal/handlers/auth.go:141` (setAuthCookie) — Set-Cookie emits auth_token with HttpOnly=true, SameSite=Strict, MaxAge=86400, Path=/, and Secure set from the caller-provided false value on signup/login.\r\n\r\n## Evidence\r\n\r\n- `backend/internal/handlers/auth.go:66` — Signup calls setAuthCookie(w, token, false), so the issued session cookie is not marked Secure.\r\n- `backend/internal/handlers/auth.go:99` — Login calls setAuthCookie(w, token, false), so the issued session cookie is not marked Secure.\r\n- `backend/internal/handlers/auth.go:140` — setAuthCookie takes a secure bool parameter, indicating cookie security is caller-controlled rather than derived from runtime transport.\r\n- `backend/internal/handlers/auth.go:146` — setAuthCookie sets HttpOnly=true, which limits script access but does not prevent cleartext network transmission.\r\n- `backend/internal/handlers/auth.go:147` — setAuthCookie sets SameSite=StrictMode, which helps with CSRF but does not enforce HTTPS-only cookie transport.\r\n- `backend/internal/handlers/auth.go:148` — setAuthCookie sets Secure to the secure parameter, which is false for signup/login issuance.\r\n- `backend/internal/handlers/auth.go:128` — Logout clears auth_token by setting an expired cookie directly, demonstrating a separate cookie attribute path.\r\n- `backend/internal/handlers/auth.go:135` — Logout clears auth_token with Secure=true, inconsistent with signup/login issuance using Secure=false.\r\n- `backend/internal/middleware/auth.go:28` — RequireAuth accepts the auth_token cookie as an authentication credential, making cookie confidentiality security-relevant.\r\n- `backend/main.go:51` — Signup is mounted as a public route at /api/auth/signup.\r\n- `backend/main.go:52` — Login is mounted as a public route at /api/auth/login.\r\n\r\n## Blockers\r\n\r\n- Deployment TLS termination and HTTPS-only enforcement for the API/frontend domains are not observable from repository source; MIGRATION.md documents HTTPS URLs but does not prove that cleartext HTTP is unreachable or redirected at runtime.\r\n- OS-enforced sandbox/promotion is unavailable in this audit environment and no target-controlled execution was performed, so browser/runtime cookie transmission over HTTP cannot be observed safely.\r\n\r\n## Validation plan\r\n\r\n- **Local**: In a trusted isolated environment with dummy users, run the backend behind an HTTP listener and, separately, an HTTPS listener. Perform signup and login over each transport, capture Set-Cookie attributes, and confirm in a browser/devtools that auth_token lacks Secure when issued by current code and whether the browser sends it on a subsequent cleartext HTTP request to the same host. Do not use production credentials or public networks.\r\n- **Deployment**: Owner-observed, non-destructive check: confirm edge/runtime configuration for the API and frontend domains enforces HTTPS-only (HTTP->HTTPS redirect, no cleartext listener, and HSTS as appropriate) so auth_token cannot be transmitted over HTTP. If any cleartext HTTP path to the cookie-bearing API is reachable, treat the exposure as confirmed; if HTTPS-only is strictly enforced end-to-end, downgrade to defense-in-depth hardening.\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/29/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/29/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-03T16:33:49Z"
-    },
-    {
-      "id": "29031734464",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1297710346,
-        "name": "Aswanidev-vs/Miku",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Miku"
-      },
-      "payload": {
-        "repository_id": 1297710346,
-        "push_id": 52815709981,
-        "ref": "refs/heads/develop",
-        "head": "b9d7dbf1b01d6565696c299f6ae59dda88af2947",
-        "before": "195edf1bbedb70c768438721bdce9e51fc7595e5"
-      },
-      "public": true,
-      "created_at": "2026-12-02T13:10:27Z"
-    },
-    {
-      "id": "22154176661",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "merged",
-        "number": 42,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/pulls/42",
-          "id": 5630182413,
-          "number": 42,
-          "head": {
-            "ref": "v3",
-            "sha": "76f5adfb6ce902594c4f3a1209078a27c2448781",
-            "repo": {
-              "id": 1128435012,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-              "name": "Remainwith"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "f01ce43bcb819ff12535e35fb069295bc61d963b",
-            "repo": {
-              "id": 1128435012,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-              "name": "Remainwith"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-03T16:11:39Z"
-    },
-    {
-      "id": "22153464000",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "opened",
-        "number": 42,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/pulls/42",
-          "id": 5630182413,
-          "number": 42,
-          "head": {
-            "ref": "v3",
-            "sha": "76f5adfb6ce902594c4f3a1209078a27c2448781",
-            "repo": {
-              "id": 1128435012,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-              "name": "Remainwith"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "f01ce43bcb819ff12535e35fb069295bc61d963b",
-            "repo": {
-              "id": 1128435012,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-              "name": "Remainwith"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-03T16:06:17Z"
-    },
-    {
-      "id": "22152396284",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "labeled",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/40",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/40/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/40/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/40/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/40",
-          "id": 6772619001,
-          "node_id": "I_kwDOQ0KNRM8AAAABk632-Q",
-          "number": 40,
-          "title": "[Security/needs_validation] Unauthenticated room presence state disclosure via PoC room state endpoint",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:56:09Z",
-          "updated_at": "2026-12-04T15:10:05Z",
-          "closed_at": "2026-12-04T15:10:05Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `needs_validation` (no severity assigned until validated)\r\n\r\n**Fingerprint**: `workers.poc.unauth-room-state-disclosure`\r\n\r\n## Description\r\nThe Workers PoC room state handler exposes GET /api/poc/room/state without authentication. Any reachable caller can query arbitrary roomId values and receive the ROOM_DO state response, which includes unique user IDs currently associated with the room. This allows unauthorized room presence enumeration if the PoC worker is deployed.\r\n\r\n## Root cause\r\nroomStateHandler forwards unauthenticated caller-controlled roomId to ROOM_DO /state and returns the raw state response without any authentication, authorization, or room membership check.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `workers/main.go:286` (roomStateHandler) — GET /api/poc/room/state is registered without authentication middleware.\r\n- `propagation` `workers/main.go:232` (roomStateHandler) — Caller-controlled roomId query parameter selects the ROOM_DO instance and is included in the forwarded state request.\r\n- `sink` `workers/main.go:243` (roomStateHandler) — Handler writes the raw DO /state response body back to the unauthenticated caller.\r\n- `sink` `workers/worker.mjs:76` (RoomDO.fetch) — ROOM_DO /state returns roomId and unique user IDs for sessions in the requested room.\r\n\r\n## Evidence\r\n\r\n- `workers/main.go:229` — roomStateHandler has no authentication/authorization checks before accessing ROOM_DO.\r\n- `workers/main.go:232` — roomId is taken directly from r.URL.Query().Get(\"roomId\") and defaults to \"default\".\r\n- `workers/main.go:236` — Handler forwards request to ROOM_DO /state for the selected roomId.\r\n- `workers/main.go:243` — Raw DO response body is returned to the caller.\r\n- `workers/worker.mjs:76` — RoomDO /state enumerates session user IDs for the requested room and returns them as JSON.\r\n\r\n## Blockers\r\n\r\n- PoC worker deployment and external reachability are not deterministically established from source; CI/scripts deploy backend only.\r\n- No safe deployed target or sandboxed local runtime was available to confirm live unauthenticated room state disclosure.\r\n\r\n## Validation plan\r\n\r\n- **Local**: In an isolated local Wrangler/dev environment, create RoomDO websocket sessions with dummy userId/roomId values, then request GET /api/poc/room/state?roomId=... without credentials; confirm returned users array discloses session user IDs.\r\n- **Deployment**: Owner-observed check on any deployed PoC worker: verify whether /api/poc/room/state is externally reachable without auth and returns room participant IDs; if so, require authentication/authorization and avoid exposing raw presence state.\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/40/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/40/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "label": {
-          "id": 13329788764,
-          "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-          "name": "security",
-          "color": "D93F0B",
-          "default": false,
-          "description": "Security finding from audit",
-          "archived_at": null,
-          "archived_by": null
-        },
-        "labels": [
-          {
-            "id": 13329788764,
-            "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-            "name": "security",
-            "color": "D93F0B",
-            "default": false,
-            "description": "Security finding from audit",
-            "archived_at": null,
-            "archived_by": null
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-03T15:56:16Z"
-    },
-    {
-      "id": "22152391865",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/39",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/39/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/39/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/39/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/39",
-          "id": 6772618175,
-          "node_id": "I_kwDOQ0KNRM8AAAABk63zvw",
-          "number": 39,
-          "title": "[Security/needs_validation] Unauthenticated Workers PoC endpoints expose D1/file operations",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:56:06Z",
-          "updated_at": "2026-12-04T15:10:03Z",
-          "closed_at": "2026-12-04T15:10:03Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `needs_validation` (no severity assigned until validated)\r\n\r\n**Fingerprint**: `workers.poc.unauth-file-data-access`\r\n\r\n## Description\r\nThe separate Workers PoC app registers /api/poc/* data endpoints without authentication or authorization checks. filesHandler derives a key from the request path and performs GET/PUT/POST/DELETE operations against the shared D1 `files` table, writing key/content_type/size_bytes/body without owner binding. The PoC worker is configured to bind the same D1 database_id as the backend. If this PoC worker is deployed or reachable with that binding, an unauthenticated caller could read, overwrite, or delete file rows by key, including keys used by backend file storage.\r\n\r\n## Root cause\r\nworkers/main.go mounts PoC routes directly with no auth middleware, and filesHandler trusts a caller-controlled path-derived key for D1 reads/writes/deletes against the shared files table without verifying caller identity or ownership.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `workers/main.go:283` (main router) — HTTP requests to /api/poc/files/* are routed to filesHandler with no authentication or authorization middleware.\r\n- `propagation` `workers/main.go:124` (filesHandler) — The object key is derived directly from the request path (or defaults to poc/hello.txt) and is used as the D1 key without any principal or ownership check.\r\n- `sink` `workers/main.go:148` (filesHandler) — The handler inserts/updates arbitrary file keys and content in the D1 files table; GET and DELETE similarly read/delete by caller-supplied key.\r\n\r\n## Evidence\r\n\r\n- `workers/main.go:281` — PoC routes (/api/poc/d1, /api/poc/files/*, /api/poc/do, /api/poc/ws, /api/poc/room/state) are registered without auth middleware.\r\n- `workers/main.go:116` — filesHandler opens D1 binding DB and serves PUT/POST/GET/DELETE for caller-controlled keys with no identity or ownership checks.\r\n- `workers/main.go:148` — PUT/POST upserts into files by caller-supplied key with content_type, size_bytes, body, and timestamps, but no owner_id.\r\n- `workers/wrangler.jsonc:24` — Workers PoC D1 binding uses database_name remainwith-dev and database_id 1b4a435a-4c4e-46a9-8219-5a2799b078e0.\r\n- `backend/wrangler.jsonc:24` — Backend worker uses the same D1 database_id 1b4a435a-4c4e-46a9-8219-5a2799b078e0 for binding DB.\r\n- `migrations/0002_files.sql:4` — The shared files table stores key, content_type, size_bytes, body, and optional owner_id; PoC operations target rows by key.\r\n- `.github/workflows/deploy.yml:55` — CI deploy workflow deploys the backend Worker from backend/ and deploys Pages; it contains no workers/ PoC deployment step.\r\n- `scripts/deploy-worker.sh:19` — The deploy-worker script targets backend deployment only, not the workers/ PoC app.\r\n\r\n## Blockers\r\n\r\n- OS-enforced sandbox/promotion unavailable; target-controlled execution not performed. No runtime behavior was observed.\r\n- Deployment/exposure of remainwith-worker-poc is not deterministically established from repository source. CI and deployment scripts deploy backend/pages only, while workers/README documents manual wrangler commands; actual deployed routes/domains, environment bindings, and edge/access controls are unknown.\r\n\r\n## Validation plan\r\n\r\n- **Local**: In an isolated local/dev environment with dummy data and a test D1 database, run the workers PoC and issue unauthenticated GET/PUT/POST/DELETE requests to /api/poc/files/{key}. Verify read/write/delete behavior and confirm whether targeting backend-style file keys affects rows when the PoC binding points to the same D1 schema/database.\r\n- **Deployment**: Owner-observed check: confirm whether remainwith-worker-poc is deployed, which routes/domains it serves, whether it binds to the same production D1 database as backend, and whether any Cloudflare Access/edge/auth control restricts /api/poc/* before requests reach the worker.\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/39/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/39/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-03T15:56:15Z"
-    },
-    {
-      "id": "22152390036",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "labeled",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/41",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/41/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/41/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/41/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/41",
-          "id": 6772619684,
-          "node_id": "I_kwDOQ0KNRM8AAAABk635pA",
-          "number": 41,
-          "title": "[Security/needs_validation] RoomDO WebSocket endpoint accepts any non-empty token",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:56:11Z",
-          "updated_at": "2026-12-04T15:10:07Z",
-          "closed_at": "2026-12-04T15:10:07Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `needs_validation` (no severity assigned until validated)\r\n\r\n**Fingerprint**: `workers.roomdo.token-presence-only`\r\n\r\n## Description\r\nRoomDO.fetch handles /ws by requiring only a non-empty token query parameter and then accepts the WebSocket, attaching caller-controlled userId and roomId from query parameters. The code comment states real JWT verification is not implemented. However, source review does not show any externally reachable route that proxies to RoomDO /ws: the Go worker serves HTTP routes and only proxies /api/poc/room/state to RoomDO /state, while /api/poc/ws is handled by a separate echo handler. Reachability of the DO /ws path therefore remains deployment/binding-context dependent.\r\n\r\n## Root cause\r\nRoomDO.fetch performs presence-only token checking and trusts caller-supplied userId/roomId without cryptographic verification, binding, or server-side identity derivation; at the same time, no source-visible worker route exposes this DO /ws path externally.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `workers/worker.mjs:62` (RoomDO.fetch) — RoomDO.fetch inspects the request path and handles /ws upgrade requests.\r\n- `propagation` `workers/worker.mjs:63` (RoomDO.fetch) — token, userId, and roomId are read from attacker-controlled query parameters; only token non-emptiness is checked before upgrade.\r\n- `sink` `workers/worker.mjs:70` (RoomDO.fetch) — The server accepts the WebSocket, serializes caller-supplied identity into the attachment, tracks the session, and broadcasts presence/messages using that identity.\r\n\r\n## Evidence\r\n\r\n- `workers/worker.mjs:66` — Comment indicates minimal auth scaffold and that real JWT verification is not implemented.\r\n- `workers/worker.mjs:67` — The only auth guard is `if (!token) return new Response(\"unauthorized\", { status: 401 });`.\r\n- `workers/worker.mjs:71` — RoomDO serializes caller-supplied userId/roomId into the WebSocket attachment and uses them as session identity.\r\n- `workers/worker.mjs:3` — The worker module default export comes from ./build/worker.mjs, so HTTP fetch handling is delegated to the Go/WASM worker build rather than a JS fetch router in this file.\r\n- `workers/main.go:285` — Go router registers /api/poc/ws to wsEchoHandler, a separate echo endpoint, not a RoomDO /ws proxy.\r\n- `workers/main.go:286` — Go router registers /api/poc/room/state to roomStateHandler; no /api/poc/room/ws or other RoomDO /ws proxy route is registered.\r\n- `workers/main.go:229` — roomStateHandler obtains the ROOM_DO namespace stub and forwards only to https://do/state?roomId=..., confirming source-visible DO proxying is limited to state.\r\n- `workers/wrangler.jsonc:37` — Wrangler config binds ROOM_DO to class RoomDO, confirming the DO exists, but this binding alone does not establish an external HTTP/WebSocket route to RoomDO.fetch /ws.\r\n\r\n## Blockers\r\n\r\n- No OS-enforced sandbox/promotion path was available for target-controlled execution; WebSocket behavior was not observed.\r\n- Source review shows no externally reachable worker route that proxies to RoomDO /ws, but deployed routing/binding behavior outside the repository cannot be observed.\r\n- It is unresolved whether any deployed environment exposes RoomDO fetch paths through an external route, service binding, or other Cloudflare configuration not visible in source.\r\n\r\n## Validation plan\r\n\r\n- **Local**: In an isolated local workers dev environment with dummy data, run the PoC worker and attempt WebSocket connections to any candidate paths (including DO-internal /ws if a proxy is added or binding access is available) using an arbitrary non-empty token and chosen userId/roomId to confirm acceptance and identity spoofing behavior. Also verify that no existing /api/poc/* route reaches RoomDO /ws.\r\n- **Deployment**: Owner should confirm whether any deployed worker route, binding, or gateway forwards external requests to RoomDO /ws, and whether any upstream layer performs real JWT/session verification before forwarding. If unreachable externally, treat as latent hardening issue; if reachable, treat as confirmed auth bypass/spoofing risk.\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/41/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/41/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "label": {
-          "id": 13329788764,
-          "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-          "name": "security",
-          "color": "D93F0B",
-          "default": false,
-          "description": "Security finding from audit",
-          "archived_at": null,
-          "archived_by": null
-        },
-        "labels": [
-          {
-            "id": 13329788764,
-            "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-            "name": "security",
-            "color": "D93F0B",
-            "default": false,
-            "description": "Security finding from audit",
-            "archived_at": null,
-            "archived_by": null
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-03T15:56:13Z"
-    },
-    {
-      "id": "22152387329",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "labeled",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/39",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/39/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/39/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/39/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/39",
-          "id": 6772618175,
-          "node_id": "I_kwDOQ0KNRM8AAAABk63zvw",
-          "number": 39,
-          "title": "[Security/needs_validation] Unauthenticated Workers PoC endpoints expose D1/file operations",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:56:06Z",
-          "updated_at": "2026-12-04T15:10:03Z",
-          "closed_at": "2026-12-04T15:10:03Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `needs_validation` (no severity assigned until validated)\r\n\r\n**Fingerprint**: `workers.poc.unauth-file-data-access`\r\n\r\n## Description\r\nThe separate Workers PoC app registers /api/poc/* data endpoints without authentication or authorization checks. filesHandler derives a key from the request path and performs GET/PUT/POST/DELETE operations against the shared D1 `files` table, writing key/content_type/size_bytes/body without owner binding. The PoC worker is configured to bind the same D1 database_id as the backend. If this PoC worker is deployed or reachable with that binding, an unauthenticated caller could read, overwrite, or delete file rows by key, including keys used by backend file storage.\r\n\r\n## Root cause\r\nworkers/main.go mounts PoC routes directly with no auth middleware, and filesHandler trusts a caller-controlled path-derived key for D1 reads/writes/deletes against the shared files table without verifying caller identity or ownership.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `workers/main.go:283` (main router) — HTTP requests to /api/poc/files/* are routed to filesHandler with no authentication or authorization middleware.\r\n- `propagation` `workers/main.go:124` (filesHandler) — The object key is derived directly from the request path (or defaults to poc/hello.txt) and is used as the D1 key without any principal or ownership check.\r\n- `sink` `workers/main.go:148` (filesHandler) — The handler inserts/updates arbitrary file keys and content in the D1 files table; GET and DELETE similarly read/delete by caller-supplied key.\r\n\r\n## Evidence\r\n\r\n- `workers/main.go:281` — PoC routes (/api/poc/d1, /api/poc/files/*, /api/poc/do, /api/poc/ws, /api/poc/room/state) are registered without auth middleware.\r\n- `workers/main.go:116` — filesHandler opens D1 binding DB and serves PUT/POST/GET/DELETE for caller-controlled keys with no identity or ownership checks.\r\n- `workers/main.go:148` — PUT/POST upserts into files by caller-supplied key with content_type, size_bytes, body, and timestamps, but no owner_id.\r\n- `workers/wrangler.jsonc:24` — Workers PoC D1 binding uses database_name remainwith-dev and database_id 1b4a435a-4c4e-46a9-8219-5a2799b078e0.\r\n- `backend/wrangler.jsonc:24` — Backend worker uses the same D1 database_id 1b4a435a-4c4e-46a9-8219-5a2799b078e0 for binding DB.\r\n- `migrations/0002_files.sql:4` — The shared files table stores key, content_type, size_bytes, body, and optional owner_id; PoC operations target rows by key.\r\n- `.github/workflows/deploy.yml:55` — CI deploy workflow deploys the backend Worker from backend/ and deploys Pages; it contains no workers/ PoC deployment step.\r\n- `scripts/deploy-worker.sh:19` — The deploy-worker script targets backend deployment only, not the workers/ PoC app.\r\n\r\n## Blockers\r\n\r\n- OS-enforced sandbox/promotion unavailable; target-controlled execution not performed. No runtime behavior was observed.\r\n- Deployment/exposure of remainwith-worker-poc is not deterministically established from repository source. CI and deployment scripts deploy backend/pages only, while workers/README documents manual wrangler commands; actual deployed routes/domains, environment bindings, and edge/access controls are unknown.\r\n\r\n## Validation plan\r\n\r\n- **Local**: In an isolated local/dev environment with dummy data and a test D1 database, run the workers PoC and issue unauthenticated GET/PUT/POST/DELETE requests to /api/poc/files/{key}. Verify read/write/delete behavior and confirm whether targeting backend-style file keys affects rows when the PoC binding points to the same D1 schema/database.\r\n- **Deployment**: Owner-observed check: confirm whether remainwith-worker-poc is deployed, which routes/domains it serves, whether it binds to the same production D1 database as backend, and whether any Cloudflare Access/edge/auth control restricts /api/poc/* before requests reach the worker.\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/39/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/39/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "label": {
-          "id": 13329788764,
-          "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-          "name": "security",
-          "color": "D93F0B",
-          "default": false,
-          "description": "Security finding from audit",
-          "archived_at": null,
-          "archived_by": null
-        },
-        "labels": [
-          {
-            "id": 13329788764,
-            "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-            "name": "security",
-            "color": "D93F0B",
-            "default": false,
-            "description": "Security finding from audit",
-            "archived_at": null,
-            "archived_by": null
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-03T15:56:09Z"
-    },
-    {
-      "id": "22152381329",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "labeled",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/38",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/38/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/38/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/38/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/38",
-          "id": 6772617467,
-          "node_id": "I_kwDOQ0KNRM8AAAABk63w-w",
-          "number": 38,
-          "title": "[Security/needs_validation] Unauthenticated read/write access to PoC D1 notes endpoint",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:56:04Z",
-          "updated_at": "2026-12-04T15:10:02Z",
-          "closed_at": "2026-12-04T15:10:02Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `needs_validation` (no severity assigned until validated)\r\n\r\n**Fingerprint**: `workers.poc.unauth-d1-notes-read-write`\r\n\r\n## Description\r\nThe Workers PoC D1 handler exposes GET/POST /api/poc/d1 without any authentication or authorization. Any reachable caller can insert arbitrary note bodies into the poc_notes table and read back the latest 20 notes, with internal error details returned in responses. This is distinct from the existing filesHandler finding because it targets the poc_notes table and JSON note API.\r\n\r\n## Root cause\r\nd1Handler performs D1 create/insert/query operations directly from unauthenticated HTTP handlers with no RequireAuth middleware, no caller authorization, and no request body size limit on JSON decode.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `workers/main.go:281` (d1Handler) — GET /api/poc/d1 is registered without authentication middleware.\r\n- `entrypoint` `workers/main.go:282` (d1Handler) — POST /api/poc/d1 is registered without authentication middleware.\r\n- `propagation` `workers/main.go:73` (d1Handler) — POST body is JSON-decoded into input.Body without an io.LimitReader/body size cap before storage.\r\n- `sink` `workers/main.go:78` (d1Handler) — Arbitrary caller-supplied body is inserted into poc_notes with INSERT INTO poc_notes (body, created_at) VALUES (?, ?).\r\n- `sink` `workers/main.go:88` (d1Handler) — Any caller can query and receive up to 20 poc_notes rows including body and created_at.\r\n\r\n## Evidence\r\n\r\n- `workers/main.go:50` — d1Handler has no authentication/authorization checks; it opens D1 and serves requests directly.\r\n- `workers/main.go:73` — json.NewDecoder(r.Body).Decode(&input) is used without LimitReader/MaxBytesReader, allowing unbounded JSON bodies.\r\n- `workers/main.go:78` — POST path writes attacker-controlled input.Body into poc_notes.\r\n- `workers/main.go:88` — GET path reads poc_notes and returns note contents to the caller.\r\n- `workers/main.go:53` — Internal D1 errors are returned to clients with fmt.Sprintf including err details.\r\n- `workers/wrangler.jsonc:10` — workers/ is configured as a separate Worker PoC (remainwith-worker-poc); deployment/exposure requires validation.\r\n\r\n## Blockers\r\n\r\n- PoC worker deployment and external reachability are not deterministically established from source; CI/scripts deploy backend only.\r\n- No safe deployed target or sandboxed local runtime was available to confirm live unauthenticated read/write behavior.\r\n\r\n## Validation plan\r\n\r\n- **Local**: In an isolated local Wrangler/dev environment with dummy D1 data, send unauthenticated POST /api/poc/d1 with a JSON body and then GET /api/poc/d1; confirm row creation and readback without credentials. Also test oversized body handling.\r\n- **Deployment**: Owner-observed check on any deployed PoC worker: confirm whether /api/poc/d1 is reachable without auth and whether it reads/writes poc_notes; if deployed, restrict/remove endpoint or require strong authentication and add body size limits.\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/38/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/38/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "label": {
-          "id": 13329788764,
-          "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-          "name": "security",
-          "color": "D93F0B",
-          "default": false,
-          "description": "Security finding from audit",
-          "archived_at": null,
-          "archived_by": null
-        },
-        "labels": [
-          {
-            "id": 13329788764,
-            "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-            "name": "security",
-            "color": "D93F0B",
-            "default": false,
-            "description": "Security finding from audit",
-            "archived_at": null,
-            "archived_by": null
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-03T15:56:07Z"
-    },
-    {
-      "id": "22152377507",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "action": "labeled",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/36",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/36/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/36/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/36/events",
-          "html_url": "https://github.com/Aswanidev-vs/Remainwith/issues/36",
-          "id": 6772615862,
-          "node_id": "I_kwDOQ0KNRM8AAAABk63qtg",
-          "number": 36,
-          "title": "[Security/confirmed low] Authenticated upload storage failures leak internal database error details",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 9939012405,
-              "node_id": "LA_kwDOQ0KNRM8AAAACUGlLNQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/bug",
-              "name": "bug",
-              "color": "d73a4a",
-              "default": true,
-              "description": "Something isn't working",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13329788764,
-              "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-              "name": "security",
-              "color": "D93F0B",
-              "default": false,
-              "description": "Security finding from audit",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-03T15:56:00Z",
-          "updated_at": "2026-12-04T15:09:58Z",
-          "closed_at": "2026-12-04T15:09:58Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "**Verdict**: `confirmed` | **Severity**: `low` | **Confidence**: `high`\r\n\r\n**Fingerprint**: `remainwith:uploads:store-internal-error-leak`\r\n\r\n## Description\r\nThe upload handler returns raw database error text to the authenticated caller when file storage insertion fails, exposing internal implementation details across the API response boundary.\r\n\r\n## Root cause\r\nOn D1 insert failure, handlers.UploadFile concatenates err.Error() into the HTTP 500 response instead of returning a generic error message, and handlers.Error serializes that message directly into the JSON error body.\r\n\r\n## Intended behavior\r\nStorage failures should return a generic client-facing error while detailed database/driver errors remain in server-side logs or observability only.\r\n\r\n## Trace\r\n\r\n- `entrypoint` `backend/internal/handlers/uploads.go:46` (handlers.UploadFile) — An authenticated multipart upload request reaches UploadFile; the /api/uploads route is protected by RequireAuth middleware in backend/main.go.\r\n- `propagation` `backend/internal/handlers/uploads.go:114` (handlers.UploadFile) — The handler inserts the uploaded file record into D1 via parameterized ExecContext and captures any database/driver error as err.\r\n- `sink` `backend/internal/handlers/uploads.go:120` (handlers.UploadFile) — On insert failure, the handler returns Error(w, 500, \"store failed: \"+err.Error()), exposing the raw internal error string in the API response.\r\n\r\n## Evidence\r\n\r\n- `backend/main.go:80` — The /api/uploads route group applies appmw.RequireAuth before registering POST / to handlers.UploadFile, making the endpoint reachable to authenticated users.\r\n- `backend/internal/handlers/uploads.go:114` — UploadFile executes `INSERT INTO files ...` via d.ExecContext and checks the returned err.\r\n- `backend/internal/handlers/uploads.go:120` — On ExecContext failure, UploadFile responds with `Error(w, 500, \"store failed: \"+err.Error())`.\r\n- `backend/internal/handlers/response.go:18` — handlers.Error serializes the provided msg as JSON (`{\"error\": msg}`), so the concatenated internal error text is sent to the client.\r\n\r\n## Conditions\r\n\r\n- **authentication_level**: The caller must be an authenticated user able to reach POST /api/uploads because RequireAuth is applied to the uploads route group.\r\n- **data_state**: A D1 insert failure must occur, causing ExecContext to return a non-nil error whose message is then exposed.\r\n\r\n## Observed result (source-deterministic / not runtime-executed)\r\n\r\nSource-deterministic observation only; no runtime execution performed. Source inspection shows UploadFile returns `Error(w, 500, \"store failed: \"+err.Error())` on ExecContext failure (backend/internal/handlers/uploads.go:114,120), and handlers.Error writes that message into the JSON response body (backend/internal/handlers/response.go:18-20). The vulnerable path is unambiguous from code, but the minimum runtime result was not independently observed due missing OS-enforced sandbox/promotion capability.\r\n\r\n## Remediation\r\n\r\nReturn a generic client-facing storage failure message and log the detailed database/driver error only in server-side observability. Preserve the existing 500 status and authz behavior while avoiding internal error-string disclosure.\r\n\r\n**backend/internal/handlers/uploads.go**\r\n```go\r\n_, err = d.ExecContext(r.Context(), `\r\n\t\tINSERT INTO files (key, content_type, size_bytes, body, owner_id, created_at, updated_at)\r\n\t\tVALUES (?, ?, ?, ?, ?, ?, ?)`,\r\n\t\tkey, ct, len(body), body, claims.UserID, now, now,\r\n\t)\r\n\tif err != nil {\r\n\t\t// TODO: log err server-side via structured observability; do not expose internal details.\r\n\t\tError(w, 500, \"store failed\")\r\n\t\treturn\r\n\t}\r\n```\r\n\r\n---\r\n*Created from security audit run `remainwith-run-1` (source-first, no target-controlled execution). See `C:/Users/LENOVO/security-audit-skill/Remainwith/run-1/REPORT.md` for full context.*",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/36/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/issues/36/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "label": {
-          "id": 13329788764,
-          "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-          "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-          "name": "security",
-          "color": "D93F0B",
-          "default": false,
-          "description": "Security finding from audit",
-          "archived_at": null,
-          "archived_by": null
-        },
-        "labels": [
-          {
-            "id": 9939012405,
-            "node_id": "LA_kwDOQ0KNRM8AAAACUGlLNQ",
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/bug",
-            "name": "bug",
-            "color": "d73a4a",
-            "default": true,
-            "description": "Something isn't working",
-            "archived_at": null,
-            "archived_by": null
-          },
-          {
-            "id": 13329788764,
-            "node_id": "LA_kwDOQ0KNRM8AAAADGoRvXA",
-            "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith/labels/security",
-            "name": "security",
-            "color": "D93F0B",
-            "default": false,
-            "description": "Security finding from audit",
-            "archived_at": null,
-            "archived_by": null
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-03T15:56:05Z"
     }
   ],
   "releases": [
@@ -8023,7 +7119,7 @@
   ],
   "languageBytes": {
     "Batchfile": 807,
-    "CSS": 683082,
+    "CSS": 690323,
     "Dockerfile": 9310,
     "GLSL": 3334,
     "Go": 7015838,
@@ -8032,7 +7128,7 @@
     "Hack": 1679,
     "Inno Setup": 11192,
     "Java": 275020,
-    "JavaScript": 1474852,
+    "JavaScript": 1485199,
     "Lua": 2388,
     "Makefile": 9109,
     "NSIS": 77334,
@@ -8043,7 +7139,7 @@
     "Procfile": 88,
     "Python": 37904,
     "Shell": 26897,
-    "TypeScript": 1170702,
-    "Vue": 1771157
+    "TypeScript": 1513514,
+    "Vue": 1895643
   }
 }
