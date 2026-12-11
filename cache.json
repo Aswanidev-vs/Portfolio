@@ -1,5 +1,5 @@
 {
-  "ts": 1796888233812,
+  "ts": 1796949520827,
   "user": {
     "login": "Aswanidev-vs",
     "name": "Aswanidev vs",
@@ -7,11 +7,60 @@
     "bio": "",
     "location": "India ",
     "followers": 14,
-    "public_repos": 43,
+    "public_repos": 44,
     "forked_repos": 8,
-    "total_repos": 51
+    "total_repos": 52
   },
   "repos": [
+    {
+      "name": "Faust",
+      "description": null,
+      "html_url": "https://github.com/Aswanidev-vs/Faust",
+      "homepage": null,
+      "pushed_at": "2026-12-10T16:03:58Z",
+      "created_at": "2026-12-10T09:51:33Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "language": "Go",
+      "primaryLanguage": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "languages": {
+        "edges": [
+          {
+            "size": 2218,
+            "node": {
+              "name": "Makefile",
+              "color": "#427819"
+            }
+          },
+          {
+            "size": 605519,
+            "node": {
+              "name": "Go",
+              "color": "#00ADD8"
+            }
+          },
+          {
+            "size": 2910,
+            "node": {
+              "name": "C",
+              "color": "#555555"
+            }
+          },
+          {
+            "size": 1075,
+            "node": {
+              "name": "PowerShell",
+              "color": "#012456"
+            }
+          }
+        ]
+      },
+      "license": null
+    },
     {
       "name": "Miku",
       "description": "Miku is a feature-rich, native Android application for tracking anime and manga on AniList. Built with Wails 3, it combines a high-performance Go backend with a Vue 3 frontend to deliver a smooth experience.",
@@ -756,7 +805,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Portfolio",
       "homepage": "https://aswanidev-vs.github.io/Portfolio/",
-      "pushed_at": "2026-12-09T18:11:28Z",
+      "pushed_at": "2026-12-10T07:37:14Z",
       "created_at": "2025-09-03T16:31:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -2520,6 +2569,124 @@
     }
   ],
   "activity": [
+    {
+      "id": "29757061394",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1491106109,
+        "name": "Aswanidev-vs/Faust",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Faust"
+      },
+      "payload": {
+        "repository_id": 1491106109,
+        "push_id": 54082246844,
+        "ref": "refs/heads/dev",
+        "head": "a7d30b08aac26710f80c8b97359fb433c5819b6e",
+        "before": "fbb8f7e415e3294cccb48930208da522841d9348"
+      },
+      "public": true,
+      "created_at": "2026-12-10T16:02:50Z"
+    },
+    {
+      "id": "22983593148",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1491106109,
+        "name": "Aswanidev-vs/Faust",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Faust"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 1,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/Faust/pulls/1",
+          "id": 5758148778,
+          "number": 1,
+          "head": {
+            "ref": "dev",
+            "sha": "a7d30b08aac26710f80c8b97359fb433c5819b6e",
+            "repo": {
+              "id": 1491106109,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Faust",
+              "name": "Faust"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "fbb8f7e415e3294cccb48930208da522841d9348",
+            "repo": {
+              "id": 1491106109,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Faust",
+              "name": "Faust"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-10T16:03:58Z"
+    },
+    {
+      "id": "22982398448",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1491106109,
+        "name": "Aswanidev-vs/Faust",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Faust"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 1,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/Faust/pulls/1",
+          "id": 5758148778,
+          "number": 1,
+          "head": {
+            "ref": "dev",
+            "sha": "a7d30b08aac26710f80c8b97359fb433c5819b6e",
+            "repo": {
+              "id": 1491106109,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Faust",
+              "name": "Faust"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "fbb8f7e415e3294cccb48930208da522841d9348",
+            "repo": {
+              "id": 1491106109,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Faust",
+              "name": "Faust"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-10T16:03:14Z"
+    },
     {
       "id": "22928426233",
       "type": "WatchEvent",
@@ -6580,124 +6747,6 @@
       },
       "public": true,
       "created_at": "2026-12-03T15:54:30Z"
-    },
-    {
-      "id": "22242756218",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1456054748,
-        "name": "Aswanidev-vs/Gitakure",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure"
-      },
-      "payload": {
-        "action": "merged",
-        "number": 9,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/pulls/9",
-          "id": 5642982175,
-          "number": 9,
-          "head": {
-            "ref": "dev",
-            "sha": "cee651785c0545dfbe9f804bba1a0169c91501aa",
-            "repo": {
-              "id": 1456054748,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
-              "name": "Gitakure"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "d7ad7b0073f430b14c669370a1dce46c08a27eb8",
-            "repo": {
-              "id": 1456054748,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
-              "name": "Gitakure"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-04T08:22:32Z"
-    },
-    {
-      "id": "22242731175",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1456054748,
-        "name": "Aswanidev-vs/Gitakure",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure"
-      },
-      "payload": {
-        "action": "opened",
-        "number": 9,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/pulls/9",
-          "id": 5642982175,
-          "number": 9,
-          "head": {
-            "ref": "dev",
-            "sha": "cee651785c0545dfbe9f804bba1a0169c91501aa",
-            "repo": {
-              "id": 1456054748,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
-              "name": "Gitakure"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "d7ad7b0073f430b14c669370a1dce46c08a27eb8",
-            "repo": {
-              "id": 1456054748,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
-              "name": "Gitakure"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-04T08:22:16Z"
-    },
-    {
-      "id": "29063280867",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1128435012,
-        "name": "Aswanidev-vs/Remainwith",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Remainwith"
-      },
-      "payload": {
-        "repository_id": 1128435012,
-        "push_id": 53018337094,
-        "ref": "refs/heads/v3",
-        "head": "f3d3150c0cacd15dbb97b089ca21652a9777eaa7",
-        "before": "074a63bfae2fb548ac0c9ff5c32e328684040c2b"
-      },
-      "public": true,
-      "created_at": "2026-12-03T17:34:44Z"
     }
   ],
   "releases": [
@@ -6776,10 +6825,11 @@
   ],
   "languageBytes": {
     "Batchfile": 807,
+    "C": 2910,
     "CSS": 693863,
     "Dockerfile": 9381,
     "GLSL": 3334,
-    "Go": 7015838,
+    "Go": 7621357,
     "Groovy": 723,
     "HCL": 25719,
     "HTML": 725119,
@@ -6788,12 +6838,12 @@
     "Java": 275020,
     "JavaScript": 1486652,
     "Lua": 2388,
-    "Makefile": 9109,
+    "Makefile": 11327,
     "NSIS": 77334,
     "Objective-C": 2148,
     "PHP": 74586,
     "Perl": 438,
-    "PowerShell": 8435,
+    "PowerShell": 9510,
     "Procfile": 88,
     "Python": 37904,
     "Shell": 27246,
