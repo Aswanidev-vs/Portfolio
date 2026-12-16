@@ -1,5 +1,5 @@
 {
-  "ts": 1797402504535,
+  "ts": 1797442186607,
   "user": {
     "login": "Aswanidev-vs",
     "name": "Aswanidev vs",
@@ -17,7 +17,7 @@
       "description": "A premium, private anime screenshot archive built with Nuxt 4. Preserve moments, organise memories, and revisit frames with collaborative collections.",
       "html_url": "https://github.com/Aswanidev-vs/AnimeArchive",
       "homepage": "",
-      "pushed_at": "2026-12-15T17:11:53Z",
+      "pushed_at": "2026-12-16T12:29:36Z",
       "created_at": "2026-09-27T05:23:24Z",
       "stargazers_count": 0,
       "forks_count": 0,
@@ -30,7 +30,7 @@
       "languages": {
         "edges": [
           {
-            "size": 133332,
+            "size": 139416,
             "node": {
               "name": "Vue",
               "color": "#41b883"
@@ -44,14 +44,14 @@
             }
           },
           {
-            "size": 27583,
+            "size": 27910,
             "node": {
               "name": "TypeScript",
               "color": "#3178c6"
             }
           },
           {
-            "size": 278962,
+            "size": 286995,
             "node": {
               "name": "Python",
               "color": "#3572A5"
@@ -66,7 +66,7 @@
       "description": "Gocut is a fast, lightweight, fully offline video editor for the desktop. Built with a Go backend (Wails) and Vue 3 frontend, it offers a multi-track timeline and other features without uploading footage to the cloud.",
       "html_url": "https://github.com/Aswanidev-vs/Gocut",
       "homepage": "https://aswanidev-vs.github.io/Gocut/",
-      "pushed_at": "2026-12-05T13:36:27Z",
+      "pushed_at": "2026-12-16T10:11:17Z",
       "created_at": "2026-06-03T11:10:16Z",
       "stargazers_count": 11,
       "forks_count": 0,
@@ -93,21 +93,21 @@
             }
           },
           {
-            "size": 156814,
+            "size": 160373,
             "node": {
               "name": "JavaScript",
               "color": "#f1e05a"
             }
           },
           {
-            "size": 427690,
+            "size": 404247,
             "node": {
               "name": "Vue",
               "color": "#41b883"
             }
           },
           {
-            "size": 10864,
+            "size": 15066,
             "node": {
               "name": "CSS",
               "color": "#663399"
@@ -854,7 +854,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Portfolio",
       "homepage": "https://aswanidev-vs.github.io/Portfolio/",
-      "pushed_at": "2026-12-15T13:03:38Z",
+      "pushed_at": "2026-12-16T06:28:25Z",
       "created_at": "2025-09-03T16:31:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -2576,6 +2576,151 @@
     }
   ],
   "activity": [
+    {
+      "id": "30348808912",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "repository_id": 1390179877,
+        "push_id": 54855298101,
+        "ref": "refs/heads/feature",
+        "head": "f839c9c0f619296b6c92f03983a129ec292bbeb6",
+        "before": "d3cc2ba43f279c938f418763989c6b4e271b40d7"
+      },
+      "public": true,
+      "created_at": "2026-12-15T16:31:26Z"
+    },
+    {
+      "id": "30348754171",
+      "type": "CreateEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "ref": "feature",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/feature",
+        "master_branch": "main",
+        "description": "A premium, private anime screenshot archive built with Nuxt 4. Preserve moments, organise memories, and revisit frames with collaborative collections.",
+        "pusher_type": "user"
+      },
+      "public": true,
+      "created_at": "2026-12-15T10:44:31Z"
+    },
+    {
+      "id": "23668415530",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1258201172,
+        "name": "Aswanidev-vs/Gocut",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Gocut"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 47,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/Gocut/pulls/47",
+          "id": 5862538363,
+          "number": 47,
+          "head": {
+            "ref": "feature",
+            "sha": "54e44c6e168e47e3f44df79341776367e598fda4",
+            "repo": {
+              "id": 1258201172,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Gocut",
+              "name": "Gocut"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "4692ad3678dc24c867b29f8b5fdbdd2cc49d7e5b",
+            "repo": {
+              "id": 1258201172,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Gocut",
+              "name": "Gocut"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-16T10:11:18Z"
+    },
+    {
+      "id": "23668276223",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1258201172,
+        "name": "Aswanidev-vs/Gocut",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Gocut"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 47,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/Gocut/pulls/47",
+          "id": 5862538363,
+          "number": 47,
+          "head": {
+            "ref": "feature",
+            "sha": "54e44c6e168e47e3f44df79341776367e598fda4",
+            "repo": {
+              "id": 1258201172,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Gocut",
+              "name": "Gocut"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "4692ad3678dc24c867b29f8b5fdbdd2cc49d7e5b",
+            "repo": {
+              "id": 1258201172,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Gocut",
+              "name": "Gocut"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-16T10:09:56Z"
+    },
     {
       "id": "30310466960",
       "type": "PushEvent",
@@ -5835,153 +5980,15 @@
       },
       "public": true,
       "created_at": "2026-12-10T06:59:38Z"
-    },
-    {
-      "id": "22914568566",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1456054748,
-        "name": "Aswanidev-vs/Gitakure",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure"
-      },
-      "payload": {
-        "action": "merged",
-        "number": 13,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/pulls/13",
-          "id": 5747251687,
-          "number": 13,
-          "head": {
-            "ref": "dev",
-            "sha": "ae129525dcdb6898e91d4a43cbd9c7f7a6a13aa1",
-            "repo": {
-              "id": 1456054748,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
-              "name": "Gitakure"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "17b6f5c47b8414b789efece51831cd01a1fee334",
-            "repo": {
-              "id": 1456054748,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
-              "name": "Gitakure"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-10T04:02:11Z"
-    },
-    {
-      "id": "22914539699",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1456054748,
-        "name": "Aswanidev-vs/Gitakure",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure"
-      },
-      "payload": {
-        "action": "opened",
-        "number": 13,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/pulls/13",
-          "id": 5747251687,
-          "number": 13,
-          "head": {
-            "ref": "dev",
-            "sha": "ae129525dcdb6898e91d4a43cbd9c7f7a6a13aa1",
-            "repo": {
-              "id": 1456054748,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
-              "name": "Gitakure"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "17b6f5c47b8414b789efece51831cd01a1fee334",
-            "repo": {
-              "id": 1456054748,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
-              "name": "Gitakure"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-10T04:01:52Z"
-    },
-    {
-      "id": "29672463927",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "repository_id": 1390179877,
-        "push_id": 53859075657,
-        "ref": "refs/heads/feature",
-        "head": "de9a4ced10f09733c90d47542b9573d96263358c",
-        "before": "d74c09218e3e950932ab642582bdcc4e643bc0da"
-      },
-      "public": true,
-      "created_at": "2026-12-09T09:59:29Z"
-    },
-    {
-      "id": "29663811103",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "repository_id": 1390179877,
-        "push_id": 53739325503,
-        "ref": "refs/heads/main",
-        "head": "6004bacd3d774003a4645c80945147a664723315",
-        "before": "c4b24fc45262b593a9fc35049e19fd2cf7c5dea5"
-      },
-      "public": true,
-      "created_at": "2026-12-08T16:22:33Z"
     }
   ],
   "releases": [
+    {
+      "name": "Gocut",
+      "tag": "v0.6.2",
+      "date": "2026-12-16T10:11:40Z",
+      "url": "https://github.com/Aswanidev-vs/Gocut/releases/tag/v0.6.2"
+    },
     {
       "name": "light",
       "tag": "v0.7.0",
@@ -5993,12 +6000,6 @@
       "tag": "v0.10.0",
       "date": "2026-12-11T10:37:13Z",
       "url": "https://github.com/Aswanidev-vs/Chest/releases/tag/v0.10.0"
-    },
-    {
-      "name": "Gocut",
-      "tag": "v0.6.1",
-      "date": "2026-12-05T13:32:25Z",
-      "url": "https://github.com/Aswanidev-vs/Gocut/releases/tag/v0.6.1"
     },
     {
       "name": "Miku",
@@ -6058,7 +6059,7 @@
   "languageBytes": {
     "Batchfile": 807,
     "C": 2910,
-    "CSS": 695260,
+    "CSS": 699462,
     "Dockerfile": 9381,
     "GLSL": 3334,
     "Go": 7964614,
@@ -6068,7 +6069,7 @@
     "Hack": 1679,
     "Inno Setup": 11192,
     "Java": 275020,
-    "JavaScript": 1589027,
+    "JavaScript": 1592586,
     "Lua": 2388,
     "Makefile": 11327,
     "NSIS": 77334,
@@ -6077,9 +6078,9 @@
     "Perl": 438,
     "PowerShell": 9510,
     "Procfile": 88,
-    "Python": 316866,
+    "Python": 324899,
     "Shell": 27246,
-    "TypeScript": 1665225,
-    "Vue": 1936189
+    "TypeScript": 1665552,
+    "Vue": 1918830
   }
 }
