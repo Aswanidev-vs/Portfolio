@@ -1,5 +1,5 @@
 {
-  "ts": 1797503015636,
+  "ts": 1797525937373,
   "user": {
     "login": "Aswanidev-vs",
     "name": "Aswanidev vs",
@@ -17,9 +17,9 @@
       "description": "A premium, private anime screenshot archive built with Nuxt 4. Preserve moments, organise memories, and revisit frames with collaborative collections.",
       "html_url": "https://github.com/Aswanidev-vs/AnimeArchive",
       "homepage": "",
-      "pushed_at": "2026-12-17T09:39:31Z",
+      "pushed_at": "2026-12-17T16:22:03Z",
       "created_at": "2026-09-27T05:23:24Z",
-      "stargazers_count": 0,
+      "stargazers_count": 1,
       "forks_count": 0,
       "fork": false,
       "language": "Python",
@@ -30,7 +30,7 @@
       "languages": {
         "edges": [
           {
-            "size": 157678,
+            "size": 178685,
             "node": {
               "name": "Vue",
               "color": "#41b883"
@@ -44,14 +44,14 @@
             }
           },
           {
-            "size": 28141,
+            "size": 40623,
             "node": {
               "name": "TypeScript",
               "color": "#3178c6"
             }
           },
           {
-            "size": 312618,
+            "size": 375206,
             "node": {
               "name": "Python",
               "color": "#3572A5"
@@ -854,7 +854,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Portfolio",
       "homepage": "https://aswanidev-vs.github.io/Portfolio/",
-      "pushed_at": "2026-12-17T03:28:29Z",
+      "pushed_at": "2026-12-17T10:23:37Z",
       "created_at": "2025-09-03T16:31:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -1068,7 +1068,7 @@
       "description": "Akashic is a free and open-source alternative to Windows Notepad, built with Go and Wails.",
       "html_url": "https://github.com/Aswanidev-vs/Akashic",
       "homepage": "",
-      "pushed_at": "2026-11-01T18:10:37Z",
+      "pushed_at": "2026-12-17T14:24:49Z",
       "created_at": "2026-02-13T17:32:40Z",
       "stargazers_count": 2,
       "forks_count": 0,
@@ -1256,7 +1256,7 @@
       "description": "A collection of my mimo code skills that i use for day to day use.",
       "html_url": "https://github.com/Aswanidev-vs/mimo-skills",
       "homepage": "",
-      "pushed_at": "2026-12-17T09:46:41Z",
+      "pushed_at": "2026-12-17T10:42:28Z",
       "created_at": "2026-09-29T13:24:49Z",
       "stargazers_count": 2,
       "forks_count": 0,
@@ -2577,6 +2577,634 @@
   ],
   "activity": [
     {
+      "id": "23856965841",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 50,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/50",
+          "id": 5890735679,
+          "number": 50,
+          "head": {
+            "ref": "feature",
+            "sha": "8dd31d3fb766e92853142329e057661105142e8a",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "f464b5f19a79fde3abf14c590c8943618aa8a0be",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-17T16:22:04Z"
+    },
+    {
+      "id": "23856863081",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 50,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/50",
+          "id": 5890735679,
+          "number": 50,
+          "head": {
+            "ref": "feature",
+            "sha": "8dd31d3fb766e92853142329e057661105142e8a",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "f464b5f19a79fde3abf14c590c8943618aa8a0be",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-17T16:21:18Z"
+    },
+    {
+      "id": "23851568843",
+      "type": "WatchEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "started"
+      },
+      "public": true,
+      "created_at": "2026-12-17T15:35:46Z"
+    },
+    {
+      "id": "30445583938",
+      "type": "CreateEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "ref": "feature",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/feature",
+        "master_branch": "main",
+        "description": "A premium, private anime screenshot archive built with Nuxt 4. Preserve moments, organise memories, and revisit frames with collaborative collections.",
+        "pusher_type": "user"
+      },
+      "public": true,
+      "created_at": "2026-12-17T14:13:42Z"
+    },
+    {
+      "id": "23847595087",
+      "type": "IssuesEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "closed",
+        "issue": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/45",
+          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/45/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/45/comments",
+          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/45/events",
+          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/45",
+          "id": 7074569353,
+          "node_id": "I_kwDOUtx2Jc8AAAABpa1ciQ",
+          "number": 45,
+          "title": "a possible issue",
+          "user": {
+            "login": "Aswanidev-vs",
+            "id": 178192591,
+            "node_id": "U_kgDOCp8Azw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Aswanidev-vs",
+            "html_url": "https://github.com/Aswanidev-vs",
+            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [],
+          "state": "closed",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2026-12-17T09:45:43Z",
+          "updated_at": "2026-12-17T15:04:18Z",
+          "closed_at": "2026-12-17T15:04:18Z",
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "this either a falsee positive or an real issue\n1. Because image.save(update_fields=[&#x27;thumbnail&#x27;]) runs before ImageLocation.objects.get_or_create, a failure in the latter leaves thumbnail populated while the local thumbnail location is missing. A rerun excludes that image via thumbnail=&#x27;&#x27;, so the missing location is never created and the entry is counted as failed without a retry path.\nPartial-failure retry exclusion · [backend/archive/management/commands/backfill_drive_thumbnails.py:62-73](https://github.com/Aswanidev-vs/AnimeArchive/pull/44/files#diff-c7860849a6d7192f757db33105b602944134e7e56222c84cec0f376481052406R62-R73)\n\n2. In backend/archive/views.py, connections = list(GoogleDriveConnection.objects.order_by(&#x27;id&#x27;)) followed by if connections: is unfiltered, so a retained disconnected row still enters the Drive branch. Its stale snapshot or quota_bytes is added to totalBytes/volumes and the local-account fallback below is skipped.\nDisconnected connection handling · [backend/archive/views.py:339-340](https://github.com/Aswanidev-vs/AnimeArchive/pull/44/files#diff-1d5d98b83f0de7ae0b7629ccc58122251fe29dcdc21590f8b41d8699539937b4R339-R340)\n\n2 Impeccable Design Review (Beta) nitpicks\n1. Destructure isPending from useAnimeQuery and guard the empty state with it so \"No series match\" is only shown after the query has settled, not while the series list is still loading.\nUi · [app/pages/anime/index.vue:26](https://github.com/Aswanidev-vs/AnimeArchive/pull/44/files#diff-400cc76a666302ff873a0186e4a930fdf4887530e400a2e4286972917aef1508R26-R26)\n\n2. Destructure isPending from useScreenshotsQuery and pass it as the loading prop to GalleryGrid so the grid shows its skeleton instead of the false \"No cuts here yet\" empty state while the query is pending or fails.\nUi · [app/pages/index.vue:139](https://github.com/Aswanidev-vs/AnimeArchive/pull/44/files#diff-16d9afef3e4c9ffca1d5f4d2ae7be326ec3da168945ef08912e0563bc908c7b5R139-R139)",
+          "reactions": {
+            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/45/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/45/timeline",
+          "performed_via_github_app": null,
+          "state_reason": "completed",
+          "pinned_comment": null
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-17T15:04:18Z"
+    },
+    {
+      "id": "23847590637",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 49,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/49",
+          "id": 5888780853,
+          "number": 49,
+          "head": {
+            "ref": "feature",
+            "sha": "3f387ae49d0d0cb654b74432aef0b0227f95dbaa",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "06813c2c8ed897aa5c7d1b39863336b45667264e",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-17T15:04:01Z"
+    },
+    {
+      "id": "23847570513",
+      "type": "IssuesEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "closed",
+        "issue": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/48",
+          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/48/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/48/comments",
+          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/48/events",
+          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/48",
+          "id": 7079752828,
+          "node_id": "I_kwDOUtx2Jc8AAAABpfx0fA",
+          "number": 48,
+          "title": "Speed up first Drive image view by seeding preview cache at upload time",
+          "user": {
+            "login": "Aswanidev-vs",
+            "id": 178192591,
+            "node_id": "U_kgDOCp8Azw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Aswanidev-vs",
+            "html_url": "https://github.com/Aswanidev-vs",
+            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [],
+          "state": "closed",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2026-12-17T14:13:10Z",
+          "updated_at": "2026-12-17T15:04:02Z",
+          "closed_at": "2026-12-17T15:04:02Z",
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "## Context\n\nDrive-backed images currently cold-load on the first viewer open per backend instance:\n\n1. Upload converts the file to AVIF/WebP, uploads the converted **original** to the uploader\\x27s Google Drive (`ScreenshotLibrary/<Series>/`), writes shared Neon metadata, and saves a local derived thumbnail.\n2. `drive-cache` is **not** populated at upload time — it is only filled when `/api/drive/files/<id>/preview/` is first requested (`stream_cached_drive_bytes`).\n3. So the first view on an instance misses the disk cache, calls Google Drive, streams the bytes, and saves them to `MEDIA_ROOT/drive-cache` (then subsequent views are fast).\n4. Each app instance has its own local media volume/Docker volume, so an upload warms only the uploader\\x27s instance; the other member\\x27s instance still does one cold Drive fetch (then caches locally).\n\nThis is not a correctness bug — the upload flow works across instances because originals live in each member\\x27s Drive and metadata is in shared Neon; derived thumbnails/cache are per-instance optimizations. This issue tracks reducing the cold-load delay.\n\n## Proposed approach (Option 4 — server-side cache seed)\n\nSeed the origin preview cache during the Drive upload path, using the converted bytes already in memory (no extra Google Drive API call):\n\n- In `backend/archive/ingest.py`, after `drive_services.upload_screenshot(...)` succeeds and the `google_file_id` is known, write the converted `payload` into the existing preview cache path for that file id.\n  - Reuse the same cache path/layout/atomic-write/prune rules as `gdrive.services.stream_cached_drive_bytes` / `prune_preview_cache`.\n  - Respect `DRIVE_PREVIEW_CACHE_DIR`, `DRIVE_PREVIEW_CACHE_MAX_BYTES`, `DRIVE_PREVIEW_CACHE_TTL_SECONDS`, `DRIVE_PREVIEW_CACHE_MAX_FILE_BYTES` (skip if 0/threshold exceeded).\n  - Best-effort only: a cache write failure must not fail the upload (Drive file + Neon metadata already persisted; first view simply falls back to the cold fetch).\n- Optionally let `backfill_drive_thumbnails` (or a small warm command/flag) also seed `drive-cache` while it already downloads existing Drive originals, so existing images can be pre-warmed per instance.\n\n## Expected workflow\n\n- Upload: convert → Drive upload → Neon metadata → local thumbnail → seed this instance\\x27s `drive-cache`.\n- Uploader first view: signed preview request hits local `drive-cache` → served without calling Google Drive.\n- Cousin\\x27s instance first view: unchanged — falls back to signed Drive preview, fetches from Drive once, caches locally (unless backfilled/warmed on that instance).\n- Repeat views: browser cache + local `drive-cache` as today.\n- Storage: one bounded local copy of the converted original in `drive-cache` (default max 3 GiB, TTL 7 days, 25 MiB/file); no extra Drive storage and no extra Drive API calls.\n\n## Files / tests\n\n- `backend/gdrive/services.py` — helper to store raw bytes into preview cache safely (atomic write + prune, bounded).\n- `backend/archive/ingest.py` — seed cache after Drive upload succeeds.\n- `backend/archive/management/commands/backfill_drive_thumbnails.py` — optional cache warming for existing images.\n- Tests: upload seeds cache and first preview request does not call Drive; cache write failure does not fail upload; cache limits respected; existing suites still pass.\n\n## Acceptance criteria\n\n- [ ] New Drive-backed upload leaves a preview cache entry keyed by its `google_file_id`.\n- [ ] First signed preview request after upload is served from disk cache without a Google Drive `get_media` call.\n- [ ] Cache seeding is best-effort and never breaks uploads.\n- [ ] Cache size/TTL/per-file limits remain enforced and eviction works.\n- [ ] Existing backend tests (`DATABASE_URL=sqlite:///:memory: uv run python manage.py test`) and frontend typecheck/build pass.",
+          "reactions": {
+            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/48/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/48/timeline",
+          "performed_via_github_app": null,
+          "state_reason": "completed",
+          "pinned_comment": null
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-17T15:04:07Z"
+    },
+    {
+      "id": "23844338465",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 49,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/49",
+          "id": 5888780853,
+          "number": 49,
+          "head": {
+            "ref": "feature",
+            "sha": "3f387ae49d0d0cb654b74432aef0b0227f95dbaa",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "06813c2c8ed897aa5c7d1b39863336b45667264e",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-17T14:38:00Z"
+    },
+    {
+      "id": "30441601249",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1456054748,
+        "name": "Aswanidev-vs/Gitakure",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure"
+      },
+      "payload": {
+        "repository_id": 1456054748,
+        "push_id": 55137737519,
+        "ref": "refs/heads/dev",
+        "head": "0fd6ab46fac8c6be99806d3458819ced4058dd65",
+        "before": "c875b0d7fb83ceb686852b6406e3fbfbe7aeb75c"
+      },
+      "public": true,
+      "created_at": "2026-12-17T07:12:59Z"
+    },
+    {
+      "id": "23841303750",
+      "type": "IssuesEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "issue": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/48",
+          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/48/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/48/comments",
+          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/48/events",
+          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/48",
+          "id": 7079752828,
+          "node_id": "I_kwDOUtx2Jc8AAAABpfx0fA",
+          "number": 48,
+          "title": "Speed up first Drive image view by seeding preview cache at upload time",
+          "user": {
+            "login": "Aswanidev-vs",
+            "id": 178192591,
+            "node_id": "U_kgDOCp8Azw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Aswanidev-vs",
+            "html_url": "https://github.com/Aswanidev-vs",
+            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [],
+          "state": "closed",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2026-12-17T14:13:10Z",
+          "updated_at": "2026-12-17T15:04:02Z",
+          "closed_at": "2026-12-17T15:04:02Z",
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "## Context\n\nDrive-backed images currently cold-load on the first viewer open per backend instance:\n\n1. Upload converts the file to AVIF/WebP, uploads the converted **original** to the uploader\\x27s Google Drive (`ScreenshotLibrary/<Series>/`), writes shared Neon metadata, and saves a local derived thumbnail.\n2. `drive-cache` is **not** populated at upload time — it is only filled when `/api/drive/files/<id>/preview/` is first requested (`stream_cached_drive_bytes`).\n3. So the first view on an instance misses the disk cache, calls Google Drive, streams the bytes, and saves them to `MEDIA_ROOT/drive-cache` (then subsequent views are fast).\n4. Each app instance has its own local media volume/Docker volume, so an upload warms only the uploader\\x27s instance; the other member\\x27s instance still does one cold Drive fetch (then caches locally).\n\nThis is not a correctness bug — the upload flow works across instances because originals live in each member\\x27s Drive and metadata is in shared Neon; derived thumbnails/cache are per-instance optimizations. This issue tracks reducing the cold-load delay.\n\n## Proposed approach (Option 4 — server-side cache seed)\n\nSeed the origin preview cache during the Drive upload path, using the converted bytes already in memory (no extra Google Drive API call):\n\n- In `backend/archive/ingest.py`, after `drive_services.upload_screenshot(...)` succeeds and the `google_file_id` is known, write the converted `payload` into the existing preview cache path for that file id.\n  - Reuse the same cache path/layout/atomic-write/prune rules as `gdrive.services.stream_cached_drive_bytes` / `prune_preview_cache`.\n  - Respect `DRIVE_PREVIEW_CACHE_DIR`, `DRIVE_PREVIEW_CACHE_MAX_BYTES`, `DRIVE_PREVIEW_CACHE_TTL_SECONDS`, `DRIVE_PREVIEW_CACHE_MAX_FILE_BYTES` (skip if 0/threshold exceeded).\n  - Best-effort only: a cache write failure must not fail the upload (Drive file + Neon metadata already persisted; first view simply falls back to the cold fetch).\n- Optionally let `backfill_drive_thumbnails` (or a small warm command/flag) also seed `drive-cache` while it already downloads existing Drive originals, so existing images can be pre-warmed per instance.\n\n## Expected workflow\n\n- Upload: convert → Drive upload → Neon metadata → local thumbnail → seed this instance\\x27s `drive-cache`.\n- Uploader first view: signed preview request hits local `drive-cache` → served without calling Google Drive.\n- Cousin\\x27s instance first view: unchanged — falls back to signed Drive preview, fetches from Drive once, caches locally (unless backfilled/warmed on that instance).\n- Repeat views: browser cache + local `drive-cache` as today.\n- Storage: one bounded local copy of the converted original in `drive-cache` (default max 3 GiB, TTL 7 days, 25 MiB/file); no extra Drive storage and no extra Drive API calls.\n\n## Files / tests\n\n- `backend/gdrive/services.py` — helper to store raw bytes into preview cache safely (atomic write + prune, bounded).\n- `backend/archive/ingest.py` — seed cache after Drive upload succeeds.\n- `backend/archive/management/commands/backfill_drive_thumbnails.py` — optional cache warming for existing images.\n- Tests: upload seeds cache and first preview request does not call Drive; cache write failure does not fail upload; cache limits respected; existing suites still pass.\n\n## Acceptance criteria\n\n- [ ] New Drive-backed upload leaves a preview cache entry keyed by its `google_file_id`.\n- [ ] First signed preview request after upload is served from disk cache without a Google Drive `get_media` call.\n- [ ] Cache seeding is best-effort and never breaks uploads.\n- [ ] Cache size/TTL/per-file limits remain enforced and eviction works.\n- [ ] Existing backend tests (`DATABASE_URL=sqlite:///:memory: uv run python manage.py test`) and frontend typecheck/build pass.",
+          "reactions": {
+            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/48/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/48/timeline",
+          "performed_via_github_app": null,
+          "state_reason": "completed",
+          "pinned_comment": null
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-17T14:13:11Z"
+    },
+    {
+      "id": "30428140997",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1326406301,
+        "name": "Aswanidev-vs/light",
+        "url": "https://api.github.com/repos/Aswanidev-vs/light"
+      },
+      "payload": {
+        "repository_id": 1326406301,
+        "push_id": 54880590499,
+        "ref": "refs/heads/main",
+        "head": "bfc4833d91cd33a7bdf99d4befaa5644abb45752",
+        "before": "65c325167e6d90e34923cadb7c7daf13fcb87dff"
+      },
+      "public": true,
+      "created_at": "2026-12-15T19:29:33Z"
+    },
+    {
+      "id": "23818278056",
+      "type": "WatchEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 560284721,
+        "name": "ente/ente",
+        "url": "https://api.github.com/repos/ente/ente"
+      },
+      "payload": {
+        "action": "started"
+      },
+      "public": true,
+      "created_at": "2026-12-17T10:45:19Z",
+      "org": {
+        "id": 64603161,
+        "login": "ente",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/ente",
+        "avatar_url": "https://avatars.githubusercontent.com/u/64603161?"
+      }
+    },
+    {
+      "id": "30425312751",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1326406301,
+        "name": "Aswanidev-vs/light",
+        "url": "https://api.github.com/repos/Aswanidev-vs/light"
+      },
+      "payload": {
+        "repository_id": 1326406301,
+        "push_id": 54877374064,
+        "ref": "refs/heads/main",
+        "head": "65c325167e6d90e34923cadb7c7daf13fcb87dff",
+        "before": "e5481b0e3007bea67261608fd6a4610aad986c15"
+      },
+      "public": true,
+      "created_at": "2026-12-15T19:05:56Z"
+    },
+    {
       "id": "23811794492",
       "type": "IssuesEvent",
       "actor": {
@@ -2627,14 +3255,14 @@
             "site_admin": false
           },
           "labels": [],
-          "state": "open",
+          "state": "closed",
           "locked": false,
           "assignees": [],
           "milestone": null,
           "comments": 0,
           "created_at": "2026-12-17T09:45:43Z",
-          "updated_at": "2026-12-17T09:45:43Z",
-          "closed_at": null,
+          "updated_at": "2026-12-17T15:04:18Z",
+          "closed_at": "2026-12-17T15:04:18Z",
           "assignee": null,
           "issue_field_values": [],
           "type": null,
@@ -2665,7 +3293,7 @@
           },
           "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/45/timeline",
           "performed_via_github_app": null,
-          "state_reason": null,
+          "state_reason": "completed",
           "pinned_comment": null
         }
       },
@@ -5643,454 +6271,6 @@
       },
       "public": true,
       "created_at": "2026-12-12T15:37:05Z"
-    },
-    {
-      "id": "29994312068",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1221010957,
-        "name": "Aswanidev-vs/Mai",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
-      },
-      "payload": {
-        "repository_id": 1221010957,
-        "push_id": 54381090022,
-        "ref": "refs/heads/v1",
-        "head": "e2d84b42028e4ab8d398902313c1807f454a5643",
-        "before": "521867c8536964411aa609b4cfdeef48a229c805"
-      },
-      "public": true,
-      "created_at": "2026-12-12T14:52:46Z"
-    },
-    {
-      "id": "29992061070",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1221010957,
-        "name": "Aswanidev-vs/Mai",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
-      },
-      "payload": {
-        "repository_id": 1221010957,
-        "push_id": 54389609578,
-        "ref": "refs/heads/v1",
-        "head": "1e5897772e1914b06f2aef129130f355749badcb",
-        "before": "5584a2b8938468c73c155143bed437bd0976f552"
-      },
-      "public": true,
-      "created_at": "2026-12-12T16:19:59Z"
-    },
-    {
-      "id": "29987800345",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1297710346,
-        "name": "Aswanidev-vs/Miku",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Miku"
-      },
-      "payload": {
-        "repository_id": 1297710346,
-        "push_id": 54385511248,
-        "ref": "refs/heads/main",
-        "head": "c05ef805c9ca22931f9448e486194b4261929a46",
-        "before": "cc4d4539a36fa2da793907935ed1703583a7e893"
-      },
-      "public": true,
-      "created_at": "2026-12-12T15:38:13Z"
-    },
-    {
-      "id": "29985594839",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1221010957,
-        "name": "Aswanidev-vs/Mai",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
-      },
-      "payload": {
-        "repository_id": 1221010957,
-        "push_id": 54386835809,
-        "ref": "refs/heads/v1",
-        "head": "1d9bc3ae483eeb0a3a16fc5a06c22fdb77cdc73a",
-        "before": "1f6ee84cc5af64cbae63a6462a24b35964cf7624"
-      },
-      "public": true,
-      "created_at": "2026-12-12T15:52:00Z"
-    },
-    {
-      "id": "29984669195",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1199739307,
-        "name": "Aswanidev-vs/Mana",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Mana"
-      },
-      "payload": {
-        "repository_id": 1199739307,
-        "push_id": 54385976891,
-        "ref": "refs/heads/main",
-        "head": "90c542f2bc77bb611bf1bde272f111dd475c157d",
-        "before": "9327adfb1f59120bae492f8bb524639d6c2bece3"
-      },
-      "public": true,
-      "created_at": "2026-12-12T15:43:01Z"
-    },
-    {
-      "id": "29984091830",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1297710346,
-        "name": "Aswanidev-vs/Miku",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Miku"
-      },
-      "payload": {
-        "repository_id": 1297710346,
-        "push_id": 54385493991,
-        "ref": "refs/heads/dependabot/npm_and_yarn/frontend/vitest-5.1.2",
-        "head": "28563ef121316d6b2bb78ec4fbe81b201d32013f",
-        "before": "9d402f7098a51ae1a0019ec8a2931db08ccc2e65"
-      },
-      "public": true,
-      "created_at": "2026-12-12T15:38:02Z"
-    },
-    {
-      "id": "29982642566",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1297710346,
-        "name": "Aswanidev-vs/Miku",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Miku"
-      },
-      "payload": {
-        "repository_id": 1297710346,
-        "push_id": 54385346599,
-        "ref": "refs/heads/main",
-        "head": "e6b730bcf62fa6534b4d958022557bb65f6cd3f3",
-        "before": "a5fdf0e3118528d1718914965bccf70d0dd7a86d"
-      },
-      "public": true,
-      "created_at": "2026-12-12T15:36:29Z"
-    },
-    {
-      "id": "29977166960",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1221010957,
-        "name": "Aswanidev-vs/Mai",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
-      },
-      "payload": {
-        "repository_id": 1221010957,
-        "push_id": 54357400876,
-        "ref": "refs/heads/v1",
-        "head": "560fbbc18a7f3a587d5735fbf2ded4952cfd31ed",
-        "before": "05ad71900df6476ceec3b10aefc9a42c79588228"
-      },
-      "public": true,
-      "created_at": "2026-12-12T10:28:10Z"
-    },
-    {
-      "id": "29976828805",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1221010957,
-        "name": "Aswanidev-vs/Mai",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
-      },
-      "payload": {
-        "repository_id": 1221010957,
-        "push_id": 54357091896,
-        "ref": "refs/heads/v1",
-        "head": "05ad71900df6476ceec3b10aefc9a42c79588228",
-        "before": "36f0f5680c8e7cf3b01136ab53dc954f450ebcd3"
-      },
-      "public": true,
-      "created_at": "2026-12-12T10:24:29Z"
-    },
-    {
-      "id": "29975939507",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1221010957,
-        "name": "Aswanidev-vs/Mai",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
-      },
-      "payload": {
-        "repository_id": 1221010957,
-        "push_id": 54377868171,
-        "ref": "refs/heads/v1",
-        "head": "4b6e0306b43c0cb45d986086ea66a25858f584aa",
-        "before": "425ccf3c732b9570fed75a8086d5dc0dfea91fc1"
-      },
-      "public": true,
-      "created_at": "2026-12-12T14:18:37Z"
-    },
-    {
-      "id": "23224764655",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1221010957,
-        "name": "Aswanidev-vs/Mai",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
-      },
-      "payload": {
-        "action": "merged",
-        "number": 117,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Mai/pulls/117",
-          "id": 5794130645,
-          "number": 117,
-          "head": {
-            "ref": "v1",
-            "sha": "1e5897772e1914b06f2aef129130f355749badcb",
-            "repo": {
-              "id": 1221010957,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Mai",
-              "name": "Mai"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "f9b9e12b8a0ad96262f11d21630fce6e6cf93ce8",
-            "repo": {
-              "id": 1221010957,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Mai",
-              "name": "Mai"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-12T16:25:27Z"
-    },
-    {
-      "id": "23224613522",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1221010957,
-        "name": "Aswanidev-vs/Mai",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
-      },
-      "payload": {
-        "action": "opened",
-        "number": 117,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Mai/pulls/117",
-          "id": 5794130645,
-          "number": 117,
-          "head": {
-            "ref": "v1",
-            "sha": "1e5897772e1914b06f2aef129130f355749badcb",
-            "repo": {
-              "id": 1221010957,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Mai",
-              "name": "Mai"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "f9b9e12b8a0ad96262f11d21630fce6e6cf93ce8",
-            "repo": {
-              "id": 1221010957,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Mai",
-              "name": "Mai"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-12T16:23:00Z"
-    },
-    {
-      "id": "23224484366",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1221010957,
-        "name": "Aswanidev-vs/Mai",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
-      },
-      "payload": {
-        "action": "closed",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Mai/issues/115",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Mai",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Mai/issues/115/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Mai/issues/115/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Mai/issues/115/events",
-          "html_url": "https://github.com/Aswanidev-vs/Mai/issues/115",
-          "id": 6826728235,
-          "node_id": "I_kwDOSMcmDc8AAAABluebKw",
-          "number": 115,
-          "title": "there is a code reviewer bot named qodo-code-review it raise somes issues can you check those issues if those issues are real instead of false positive using gh to add those in the issues section",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-06T12:20:16Z",
-          "updated_at": "2026-12-12T16:20:56Z",
-          "closed_at": "2026-12-12T16:20:56Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": null,
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Mai/issues/115/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Mai/issues/115/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-12T16:20:57Z"
     }
   ],
   "releases": [
@@ -6189,9 +6369,9 @@
     "Perl": 438,
     "PowerShell": 9510,
     "Procfile": 88,
-    "Python": 350522,
+    "Python": 413110,
     "Shell": 27246,
-    "TypeScript": 1977592,
-    "Vue": 1948567
+    "TypeScript": 1990074,
+    "Vue": 1969574
   }
 }
