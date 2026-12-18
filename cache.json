@@ -1,5 +1,5 @@
 {
-  "ts": 1797590866126,
+  "ts": 1797611452433,
   "user": {
     "login": "Aswanidev-vs",
     "name": "Aswanidev vs",
@@ -854,7 +854,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Portfolio",
       "homepage": "https://aswanidev-vs.github.io/Portfolio/",
-      "pushed_at": "2026-12-18T04:38:26Z",
+      "pushed_at": "2026-12-18T10:47:47Z",
       "created_at": "2025-09-03T16:31:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -2576,6 +2576,58 @@
     }
   ],
   "activity": [
+    {
+      "id": "30544551299",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "repository_id": 1390179877,
+        "push_id": 55155575363,
+        "ref": "refs/heads/main",
+        "head": "2dbfb4b71ab63e3d83638a96373e270303f76914",
+        "before": "7929aa483584cf8d31ca8cac714e72ed46d5ac4c"
+      },
+      "public": true,
+      "created_at": "2026-12-17T09:39:32Z"
+    },
+    {
+      "id": "30530788181",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "repository_id": 1390179877,
+        "push_id": 55233648305,
+        "ref": "refs/heads/main",
+        "head": "549542f999b6cfd6f8cf2160ec8e7ab0665160f6",
+        "before": "ef280d84ca584d7bdfc17bf023a69e5079a2d768"
+      },
+      "public": true,
+      "created_at": "2026-12-17T19:02:48Z"
+    },
     {
       "id": "30507987771",
       "type": "PushEvent",
@@ -6337,78 +6389,6 @@
       },
       "public": true,
       "created_at": "2026-12-13T18:02:54Z"
-    },
-    {
-      "id": "23307251862",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1221010957,
-        "name": "Aswanidev-vs/Mai",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
-      },
-      "payload": {
-        "action": "opened",
-        "number": 119,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Mai/pulls/119",
-          "id": 5807925854,
-          "number": 119,
-          "head": {
-            "ref": "v1",
-            "sha": "c980bd7f6d10466fa11b66295679ad2409db4fa0",
-            "repo": {
-              "id": 1221010957,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Mai",
-              "name": "Mai"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "c45e0bf9ae158311a59a1cd03b6d35d68d383314",
-            "repo": {
-              "id": 1221010957,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Mai",
-              "name": "Mai"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-13T18:02:20Z"
-    },
-    {
-      "id": "30047762134",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1199739307,
-        "name": "Aswanidev-vs/Mana",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Mana"
-      },
-      "payload": {
-        "repository_id": 1199739307,
-        "push_id": 54386136263,
-        "ref": "refs/heads/dependabot/go_modules/go.opentelemetry.io/otel/trace-1.47.0",
-        "head": "3757e006ce20199ebcb717d368b30a6b14e6427a",
-        "before": "9e3a6d5e45f4942f4ae0bc19e883bdd3fef7fb96"
-      },
-      "public": true,
-      "created_at": "2026-12-12T15:44:42Z"
     }
   ],
   "releases": [
