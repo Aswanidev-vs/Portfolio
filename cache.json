@@ -1,5 +1,5 @@
 {
-  "ts": 1797693311332,
+  "ts": 1797707314874,
   "user": {
     "login": "Aswanidev-vs",
     "name": "Aswanidev vs",
@@ -17,7 +17,7 @@
       "description": "A premium, private anime screenshot archive built with Nuxt 4. Preserve moments, organise memories, and revisit frames with collaborative collections.",
       "html_url": "https://github.com/Aswanidev-vs/AnimeArchive",
       "homepage": "https://aswanidev-vs.github.io/AnimeArchive/",
-      "pushed_at": "2026-12-19T15:12:12Z",
+      "pushed_at": "2026-12-19T17:48:28Z",
       "created_at": "2026-09-27T05:23:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -30,21 +30,21 @@
       "languages": {
         "edges": [
           {
-            "size": 242988,
+            "size": 283442,
             "node": {
               "name": "Vue",
               "color": "#41b883"
             }
           },
           {
-            "size": 11465,
+            "size": 13575,
             "node": {
               "name": "CSS",
               "color": "#663399"
             }
           },
           {
-            "size": 48412,
+            "size": 49970,
             "node": {
               "name": "TypeScript",
               "color": "#3178c6"
@@ -837,7 +837,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Aswanidev-vs",
       "homepage": null,
-      "pushed_at": "2026-12-19T03:42:53Z",
+      "pushed_at": "2026-12-19T16:27:57Z",
       "created_at": "2025-07-06T07:36:50Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -854,7 +854,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Portfolio",
       "homepage": "https://aswanidev-vs.github.io/Portfolio/",
-      "pushed_at": "2026-12-19T09:52:21Z",
+      "pushed_at": "2026-12-19T15:15:12Z",
       "created_at": "2025-09-03T16:31:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -2576,6 +2576,142 @@
     }
   ],
   "activity": [
+    {
+      "id": "24091732471",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 68,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/68",
+          "id": 5926384069,
+          "number": 68,
+          "head": {
+            "ref": "feature",
+            "sha": "d2f4f9d61bd1b3ea9eda8f5037fe9154cfeb9698",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "f50d64e1f27d5047af58e4c3b7892aed82bf7deb",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-19T17:48:28Z"
+    },
+    {
+      "id": "24091219568",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 68,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/68",
+          "id": 5926384069,
+          "number": 68,
+          "head": {
+            "ref": "feature",
+            "sha": "d2f4f9d61bd1b3ea9eda8f5037fe9154cfeb9698",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "f50d64e1f27d5047af58e4c3b7892aed82bf7deb",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-19T17:39:42Z"
+    },
+    {
+      "id": "24086008485",
+      "type": "WatchEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 10721619,
+        "name": "hajimehoshi/ebiten",
+        "url": "https://api.github.com/repos/hajimehoshi/ebiten"
+      },
+      "payload": {
+        "action": "started"
+      },
+      "public": true,
+      "created_at": "2026-12-19T16:11:55Z"
+    },
+    {
+      "id": "24085927875",
+      "type": "WatchEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 80191982,
+        "name": "gen2brain/raylib-go",
+        "url": "https://api.github.com/repos/gen2brain/raylib-go"
+      },
+      "payload": {
+        "action": "started"
+      },
+      "public": true,
+      "created_at": "2026-12-19T16:10:36Z"
+    },
     {
       "id": "30606759542",
       "type": "PushEvent",
@@ -9216,151 +9352,6 @@
       },
       "public": true,
       "created_at": "2026-12-16T19:42:42Z"
-    },
-    {
-      "id": "23729908180",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "merged",
-        "number": 40,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/40",
-          "id": 5872381328,
-          "number": 40,
-          "head": {
-            "ref": "feature",
-            "sha": "fd94d519e560ce71aec96f6e3a71760a92d55d2a",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "f6724c4561b6adfe80209d854e3ce725de6a1e7b",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-16T19:22:56Z"
-    },
-    {
-      "id": "23729636812",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "opened",
-        "number": 40,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/40",
-          "id": 5872381328,
-          "number": 40,
-          "head": {
-            "ref": "feature",
-            "sha": "fd94d519e560ce71aec96f6e3a71760a92d55d2a",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "f6724c4561b6adfe80209d854e3ce725de6a1e7b",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-16T19:20:30Z"
-    },
-    {
-      "id": "30348808912",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "repository_id": 1390179877,
-        "push_id": 54855298101,
-        "ref": "refs/heads/feature",
-        "head": "f839c9c0f619296b6c92f03983a129ec292bbeb6",
-        "before": "d3cc2ba43f279c938f418763989c6b4e271b40d7"
-      },
-      "public": true,
-      "created_at": "2026-12-15T16:31:26Z"
-    },
-    {
-      "id": "30348754171",
-      "type": "CreateEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "ref": "feature",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/feature",
-        "master_branch": "main",
-        "description": "A premium, private anime screenshot archive built with Nuxt 4. Preserve moments, organise memories, and revisit frames with collaborative collections.",
-        "pusher_type": "user"
-      },
-      "public": true,
-      "created_at": "2026-12-15T10:44:31Z"
     }
   ],
   "releases": [
@@ -9440,7 +9431,7 @@
   "languageBytes": {
     "Batchfile": 807,
     "C": 2910,
-    "CSS": 701736,
+    "CSS": 703846,
     "Dockerfile": 9381,
     "GLSL": 3334,
     "Go": 7964614,
@@ -9461,7 +9452,7 @@
     "Procfile": 88,
     "Python": 640900,
     "Shell": 27246,
-    "TypeScript": 1997863,
-    "Vue": 2033877
+    "TypeScript": 1999421,
+    "Vue": 2074331
   }
 }
