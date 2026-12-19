@@ -1,5 +1,5 @@
 {
-  "ts": 1797707314874,
+  "ts": 1797717828249,
   "user": {
     "login": "Aswanidev-vs",
     "name": "Aswanidev vs",
@@ -854,7 +854,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Portfolio",
       "homepage": "https://aswanidev-vs.github.io/Portfolio/",
-      "pushed_at": "2026-12-19T15:15:12Z",
+      "pushed_at": "2026-12-19T19:08:35Z",
       "created_at": "2025-09-03T16:31:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -2576,6 +2576,32 @@
     }
   ],
   "activity": [
+    {
+      "id": "30671426148",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "repository_id": 1390179877,
+        "push_id": 55389232338,
+        "ref": "refs/heads/main",
+        "head": "d9861111d375301c0efe150460954ab25f1b04ba",
+        "before": "6907849846a76461973779fdd7147727b5c9428d"
+      },
+      "public": true,
+      "created_at": "2026-12-18T17:32:45Z"
+    },
     {
       "id": "24091732471",
       "type": "PullRequestEvent",
@@ -9256,102 +9282,6 @@
       },
       "public": true,
       "created_at": "2026-12-16T10:11:19Z"
-    },
-    {
-      "id": "23732164712",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1456054748,
-        "name": "Aswanidev-vs/Gitakure",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure"
-      },
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/issues/16",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/issues/16/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/issues/16/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/issues/16/events",
-          "html_url": "https://github.com/Aswanidev-vs/Gitakure/issues/16",
-          "id": 7061334643,
-          "node_id": "I_kwDOVsmh3M8AAAABpONqcw",
-          "number": 16,
-          "title": "current main menu is so ass in looking",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-16T19:42:40Z",
-          "updated_at": "2026-12-17T07:13:31Z",
-          "closed_at": "2026-12-17T07:13:30Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "improve the main menu lookin",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/issues/16/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/issues/16/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-16T19:42:42Z"
     }
   ],
   "releases": [
