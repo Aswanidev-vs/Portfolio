@@ -1,5 +1,5 @@
 {
-  "ts": 1797926151803,
+  "ts": 1797953664660,
   "user": {
     "login": "Aswanidev-vs",
     "name": "Aswanidev vs",
@@ -17,7 +17,7 @@
       "description": "A premium, private anime screenshot archive built with Nuxt 4. Preserve moments, organise memories, and revisit frames with collaborative collections.",
       "html_url": "https://github.com/Aswanidev-vs/AnimeArchive",
       "homepage": "https://animearchive-web.wasmer.app/",
-      "pushed_at": "2026-12-22T07:46:13Z",
+      "pushed_at": "2026-12-22T12:38:53Z",
       "created_at": "2026-09-27T05:23:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -30,7 +30,7 @@
       "languages": {
         "edges": [
           {
-            "size": 408560,
+            "size": 423740,
             "node": {
               "name": "Vue",
               "color": "#41b883"
@@ -44,14 +44,14 @@
             }
           },
           {
-            "size": 68343,
+            "size": 98169,
             "node": {
               "name": "TypeScript",
               "color": "#3178c6"
             }
           },
           {
-            "size": 825880,
+            "size": 831570,
             "node": {
               "name": "Python",
               "color": "#3572A5"
@@ -938,7 +938,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Portfolio",
       "homepage": "https://aswanidev-vs.github.io/Portfolio/",
-      "pushed_at": "2026-12-22T01:36:55Z",
+      "pushed_at": "2026-12-22T07:55:53Z",
       "created_at": "2025-09-03T16:31:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -1556,7 +1556,7 @@
       "description": "Predator is a lightweight, cross platform desktop application for downloading videos and extracting audio from YouTube. It is built using Go and wails GUI framework, with go-ytdlp wrapper used as the download engine. The application focuses on simplicity, and a clean user experience .",
       "html_url": "https://github.com/Aswanidev-vs/Predator",
       "homepage": "",
-      "pushed_at": "2026-10-30T17:18:43Z",
+      "pushed_at": "2026-12-22T13:47:26Z",
       "created_at": "2025-12-21T17:07:16Z",
       "stargazers_count": 3,
       "forks_count": 0,
@@ -2660,6 +2660,268 @@
     }
   ],
   "activity": [
+    {
+      "id": "30964553234",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1505246151,
+        "name": "Aswanidev-vs/pulse",
+        "url": "https://api.github.com/repos/Aswanidev-vs/pulse"
+      },
+      "payload": {
+        "repository_id": 1505246151,
+        "push_id": 55737852100,
+        "ref": "refs/heads/main",
+        "head": "9f588782ba05193c1f3f741c5bf3e5974baf932c",
+        "before": "5d36241ee342e6c8bd319747f5e5d1ab4b6d15cc"
+      },
+      "public": true,
+      "created_at": "2026-12-21T09:05:50Z"
+    },
+    {
+      "id": "24406179129",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 101,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/101",
+          "id": 5975952443,
+          "number": 101,
+          "head": {
+            "ref": "feature",
+            "sha": "66d4952a40733ee830455bc3369aabd547e0a84c",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "6e0946c41cfb8ef1207a0bdd90e80bf7abde82cb",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-22T12:38:54Z"
+    },
+    {
+      "id": "24405850201",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 101,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/101",
+          "id": 5975952443,
+          "number": 101,
+          "head": {
+            "ref": "feature",
+            "sha": "66d4952a40733ee830455bc3369aabd547e0a84c",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "6e0946c41cfb8ef1207a0bdd90e80bf7abde82cb",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-22T12:36:21Z"
+    },
+    {
+      "id": "30941685244",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "repository_id": 1390179877,
+        "push_id": 55825213802,
+        "ref": "refs/heads/feature",
+        "head": "1066f96c7e31f8d648a25e074332d236406f94dd",
+        "before": "ff44a3a34b6af06a0f36dbb6cae97710ce09c1e5"
+      },
+      "public": true,
+      "created_at": "2026-12-21T19:53:31Z"
+    },
+    {
+      "id": "30941635233",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "repository_id": 1390179877,
+        "push_id": 55915831662,
+        "ref": "refs/heads/main",
+        "head": "05771bf11abbc9eedb6d9f9c8eb787d6ce722325",
+        "before": "b83f7672a3bfdd0d4200e4adbcf90674f73300a0"
+      },
+      "public": true,
+      "created_at": "2026-12-22T07:46:14Z"
+    },
+    {
+      "id": "24373001343",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 100,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/100",
+          "id": 5970777681,
+          "number": 100,
+          "head": {
+            "ref": "feature",
+            "sha": "7a2e9a3359fd306e163e7cacef6e1f2153ff4409",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "05771bf11abbc9eedb6d9f9c8eb787d6ce722325",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-22T08:08:06Z"
+    },
+    {
+      "id": "24372883256",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 100,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/100",
+          "id": 5970777681,
+          "number": 100,
+          "head": {
+            "ref": "feature",
+            "sha": "7a2e9a3359fd306e163e7cacef6e1f2153ff4409",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "05771bf11abbc9eedb6d9f9c8eb787d6ce722325",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-22T08:07:05Z"
+    },
     {
       "id": "24370601962",
       "type": "PullRequestEvent",
@@ -8274,1430 +8536,6 @@
       },
       "public": true,
       "created_at": "2026-12-20T11:15:58Z"
-    },
-    {
-      "id": "24144049495",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "assigned",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/61",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/61/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/61/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/61/events",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/61",
-          "id": 7107532566,
-          "node_id": "I_kwDOUtx2Jc8AAAABp6RXFg",
-          "number": 61,
-          "title": "security: bind Google OAuth state to the initiating browser session",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13533433989,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQhQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/security",
-              "name": "security",
-              "color": "B60205",
-              "default": false,
-              "description": "Security issue",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13533434080,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQ4A",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/needs-validation",
-              "name": "needs-validation",
-              "color": "FBCA04",
-              "default": false,
-              "description": "Needs owner/local validation",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [
-            {
-              "login": "Aswanidev-vs",
-              "id": 178192591,
-              "node_id": "U_kgDOCp8Azw",
-              "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/Aswanidev-vs",
-              "html_url": "https://github.com/Aswanidev-vs",
-              "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-              "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-              "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-              "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-              "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-              "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-              "type": "User",
-              "user_view_type": "public",
-              "site_admin": false
-            }
-          ],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-18T17:26:26Z",
-          "updated_at": "2026-12-20T11:47:00Z",
-          "closed_at": "2026-12-20T11:47:00Z",
-          "assignee": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Summary\r\n\r\nOAuth state rows bind a random single-use state to an app user and PKCE verifier, but the `AllowAny` callback resolves the connection owner solely from the state row and does not verify that the callback browser session belongs to that user. A member can mint their own authorization state and convince another person to complete Google consent, binding the victim's Google account to the attacker's app user.\r\n\r\n## Affected code\r\n\r\n### Trace\r\n- `backend/gdrive/urls.py:27` (entrypoint, urlpatterns: /api/auth/google/login/ and callback/): Exposes the OAuth start and callback routes.\r\n- `backend/gdrive/views.py:189` (propagation, GoogleLoginView.get): Requires IsAuthenticated and calls authorization_url_for_user(request.user), minting state owned by the attacker's app user.\r\n- `backend/gdrive/services.py:435` (propagation, authorization_url_for_user): Persists OAuthState(state, user, code_verifier) with no browser-session nonce or cookie binding.\r\n- `backend/gdrive/views.py:240` (propagation, GoogleCallbackView.get): AllowAny callback passes attacker-supplied code and state to exchange_code without comparing request.user or any browser-session marker.\r\n- `backend/gdrive/services.py:467` (propagation, exchange_code): Looks up the OAuthState row solely by the supplied state value and takes user = row.user.\r\n- `backend/gdrive/services.py:478` (propagation, exchange_code): Exchanges the victim's Google authorization code with the stored PKCE verifier and verifies the victim's ID token.\r\n- `backend/gdrive/services.py:532` (propagation, exchange_code reconnect/creation branch): Assigns the verified Google subject (victim's google_account_id) to the GoogleDriveConnection row owned by row.user (the attacker).\r\n- `backend/gdrive/services.py:547` (sink, exchange_code): Saves the connection with the victim account's token, google_account_id, and google_email under the state owner's local user.\r\n### Evidence\r\n- `backend/gdrive/views.py:187` — GoogleLoginView requires IsAuthenticated, so any app member or token holder can mint a state.\r\n- `backend/gdrive/views.py:211` — GoogleCallbackView sets permission_classes = [AllowAny].\r\n- `backend/gdrive/views.py:235` — Callback takes code and state directly from request query parameters.\r\n- `backend/gdrive/views.py:240` — Callback passes code and state to exchange_code with no caller/session check.\r\n- `backend/gdrive/services.py:435` — OAuthState is created with state, user, and code_verifier only.\r\n- `backend/gdrive/services.py:467` — OAuthState lookup uses only the state string.\r\n- `backend/gdrive/services.py:471` — Local user is taken from row.user rather than from the callback requester.\r\n- `backend/gdrive/services.py:474` — State row is deleted before token exchange.\r\n- `backend/gdrive/services.py:543` — Victim account's refresh token is stored on the state owner's connection.\r\n- `backend/gdrive/services.py:547` — Connection row is saved for the state owner with the consenting Google identity.\r\n- `backend/gdrive/models.py:86` — OAuthState fields are state, user, code_verifier, and created_at, with no browser-session binding field.\r\n- `backend/gdrive/tests/test_oauth.py:142` — Existing test deliberately accepts a Haruki-session callback for a state minted for Miyu and binds the connection to Miyu.\r\n\r\n## Root cause\r\n\r\nOAuthState stores only state, user, code_verifier, and created_at (backend/gdrive/models.py:86-89); GoogleCallbackView is AllowAny (backend/gdrive/views.py:211) and exchange_code (backend/gdrive/services.py:467-547) resolves the connection owner from row.user without comparing the callback caller session or requiring a session-bound nonce, then binds the consenting Google account's verified subject to that user.\r\n\r\n## Impact and conditions\r\n\r\nSource-grounded candidate; **not locally confirmed** in this run because no OS-enforced sandbox/promotion harness or deployment observation was available. Verdict remains `needs_validation`; no severity is assigned.\r\n\r\nOAuthState rows bind a random single-use state to an app user and PKCE verifier, but neither the authorization step nor the AllowAny callback binds that state to the browser session that initiated it. exchange_code resolves the local account owner solely from the state row. An authenticated member can obtain an authorization URL with their own state and get a second person to open it and consent with the victim's Google account. The callback then exchanges the victim's code and stores the victim's Google OAuth tokens on the attacker's GoogleDriveConnection, giving the attacker's app user Drive access (drive.file scope, identity, quota, uploads into the victim's Drive) and blocking the victim from connecting its own account because google_account_id is unique.\r\n\r\n## Validation status / blocker\r\n\r\n**Verdict: needs_validation** (source-grounded; not confirmed).\r\n\r\n- Target execution is blocked by the unavailable OS-enforced sandbox and trusted parent-side scratch promotion, so the mocked-flow Django test demonstrating the cross-user binding cannot be executed.\r\n- The attack requires the victim to open the attacker's accounts.google.com authorization URL and approve Google consent; the external Google consent UI is not present in the repository, and only the server-side callback transition can be validated locally.\r\n\r\n## Validation plan\r\n\r\n**Bounded local check (requires OS-enforced sandbox):** In an OS-enforced sandbox with google_auth_oauthlib Flow and id_token.verify_oauth2_token mocked via gdrive.tests.fakes, sign in user A and GET /api/auth/google/login/ to obtain state S bound to A. Then as a different session (user B or anonymous) GET /api/auth/google/callback/?code=c&state=S while the fake token exchange returns user B's Google sub and email. Assert a GoogleDriveConnection is created/updated for A with B's google_account_id/email and none for B. A regression test should require the callback browser session/nonce to match the session that initiated the state.\r\n\r\n## Suggested fix\r\n\r\nBind the OAuth state row to the initiating browser session with a per-flow nonce/session identifier (for example a signed HttpOnly cookie set at Google login and checked at callback) and reject callbacks whose session binding does not match. Keep state single-use and time-limited. Add mocked tests covering correct-session callback and cross-session/cross-user callback rejection.\r\n\r\n## Acceptance criteria\r\n\r\n- [ ] A callback completed from a different app session than the one that initiated OAuth is rejected without creating or rebinding a connection.\r\n- [ ] State remains single-use, expiring, and PKCE-bound.\r\n- [ ] Existing same-session Google connect flow still succeeds in tests.\r\n\r\n## Fingerprints\r\n\r\n- `gdrive.services.exchange_code.oauth_state_not_session_bound`\r\n<!-- aa-fingerprint: gdrive.services.exchange_code.oauth_state_not_session_bound -->\r\n",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/61/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/61/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "assignee": {
-          "login": "Aswanidev-vs",
-          "id": 178192591,
-          "node_id": "U_kgDOCp8Azw",
-          "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-          "gravatar_id": "",
-          "url": "https://api.github.com/users/Aswanidev-vs",
-          "html_url": "https://github.com/Aswanidev-vs",
-          "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-          "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-          "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-          "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-          "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-          "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-          "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-          "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-          "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-          "type": "User",
-          "user_view_type": "public",
-          "site_admin": false
-        },
-        "assignees": [
-          {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-20T11:15:58Z"
-    },
-    {
-      "id": "24144049476",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "assigned",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/63",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/63/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/63/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/63/events",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/63",
-          "id": 7107533832,
-          "node_id": "I_kwDOUtx2Jc8AAAABp6RcCA",
-          "number": 63,
-          "title": "security: exclude all .env files from Docker build contexts and images",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13533433989,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQhQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/security",
-              "name": "security",
-              "color": "B60205",
-              "default": false,
-              "description": "Security issue",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13533434080,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQ4A",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/needs-validation",
-              "name": "needs-validation",
-              "color": "FBCA04",
-              "default": false,
-              "description": "Needs owner/local validation",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [
-            {
-              "login": "Aswanidev-vs",
-              "id": 178192591,
-              "node_id": "U_kgDOCp8Azw",
-              "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/Aswanidev-vs",
-              "html_url": "https://github.com/Aswanidev-vs",
-              "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-              "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-              "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-              "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-              "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-              "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-              "type": "User",
-              "user_view_type": "public",
-              "site_admin": false
-            }
-          ],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-18T17:26:30Z",
-          "updated_at": "2026-12-20T11:47:00Z",
-          "closed_at": "2026-12-20T11:47:00Z",
-          "assignee": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Summary\r\n\r\n`.dockerignore` only excludes the root-anchored `.env`; it does not exclude `backend/.env` or nested `.env.*` files. The backend Dockerfile copies `backend/` into the runtime image and the frontend build stage copies the whole context, so a documented `backend/.env` secret file can be baked into image layers and `/app/.env`.\r\n\r\n## Affected code\r\n\r\n### Trace\r\n- `.dockerignore:10` (entrypoint, .dockerignore): Only the root-anchored '.env' pattern is excluded; there is no backend/.env, **/.env, or .env.* ignore rule, so backend/.env from the build context is not filtered.\r\n- `README.md:138` (propagation, Environment): The manual instructs operators to copy backend/.env.example to .env or backend/.env and fill in real values.\r\n- `backend/config/settings.py:16` (propagation, load_dotenv(BASE_DIR / '.env')): The backend explicitly loads backend/.env first, confirming that the file contains deployment secrets when present.\r\n- `Dockerfile.frontend:6` (propagation, COPY . .): The frontend build stage copies the whole context, including backend/.env, into a build layer even though only .output reaches the runtime image.\r\n- `Dockerfile.backend:18` (sink, COPY backend/ ./): The API image build copies the full backend tree to /app, including an unignored backend/.env, so the runtime image retains the secrets.\r\n### Evidence\r\n- `.dockerignore:10` — The only env exclusion is root-anchored '.env'; backend/.env and .env.* are absent.\r\n- `README.md:138` — Documents creating backend/.env with filled secret values.\r\n- `backend/config/settings.py:16` — Loads BASE_DIR/.env (backend/.env) before the root .env fallback.\r\n- `.gitignore:22` — Git ignores .env at any depth, but Docker uses the separate .dockerignore file.\r\n- `backend/.env.example:6` — Template shows DATABASE_URL with database credentials belongs in this file.\r\n- `backend/.env.example:24` — Template shows GOOGLE_CLIENT_SECRET belongs in this file.\r\n- `backend/.env.example:30` — Template shows the Fernet GOOGLE_TOKEN_ENCRYPTION_KEY belongs in this file.\r\n- `Dockerfile.backend:18` — Copies backend/ into /app in the final image stage.\r\n- `Dockerfile.frontend:6` — Copies the entire build context into the frontend build stage.\r\n\r\n## Root cause\r\n\r\n.dockerignore's only environment-file exclusion is the root-anchored '.env' pattern at line 10; it does not exclude backend/.env, **/.env, or .env.*. README.md line 138 documents placing real secrets in backend/.env, settings.py line 16 loads backend/.env first, and Dockerfile.backend line 18 runs COPY backend/ ./ into the image while Dockerfile.frontend line 6 runs COPY . . in the build stage.\r\n\r\n## Impact and conditions\r\n\r\nSource-grounded candidate; **not locally confirmed** in this run because no OS-enforced sandbox/promotion harness or deployment observation was available. Verdict remains `needs_validation`; no severity is assigned.\r\n\r\n.dockerignore excludes only the root-anchored .env path and has no entry for backend/.env or .env.* files. The repository documents and loads backend/.env as a supported secret location holding DATABASE_URL, GOOGLE_CLIENT_SECRET, and GOOGLE_TOKEN_ENCRYPTION_KEY. Dockerfile.backend copies the entire backend directory into the runtime image, so a documented operator setup with backend/.env bakes the secret file into /app/.env; Dockerfile.frontend also copies the full repository into its build stage, leaving the secret in build layers/cache. Anyone who can read the image, a pulled layer, or the running container filesystem can recover the backend secrets.\r\n\r\n## Validation status / blocker\r\n\r\n**Verdict: needs_validation** (source-grounded; not confirmed).\r\n\r\n- Target execution is unavailable: the local Windows host cannot enforce an empty allowlisted environment, no external network, read-only target/toolchain mounts, scratch-only writes, or explicit CPU/memory/process/file-size/disk/wall-clock limits, and trusted parent-side no-follow scratch promotion is unavailable with an empty promotion allowlist.\r\n- The clean checkout contains no backend/.env; confirming inclusion requires building the image (or evaluating Docker's ignore matcher and inspecting layers) against a scratch copy containing a dummy backend/.env marker, which is blocked by the missing OS-enforced sandbox.\r\n\r\n## Validation plan\r\n\r\n**Bounded local check (requires OS-enforced sandbox):** In an OS-enforced sandbox with a read-only repository copy and scratch-only output, create a dummy backend/.env marker (for example DUMMY_SECRET=marker) in the scratch copy, run docker build for Dockerfile.backend with a local-only builder and no network, then inspect the resulting image filesystem or layer archive to assert /app/.env contains the marker; add backend/.env and **/.env.* (and **/.env) to .dockerignore, rebuild, and assert absence. Use no real secrets and do not push images.\r\n\r\n**Owner-observed deployment check:** Owner inspects an existing API image on a non-production copy (layer listing from docker image save, or a read-only docker run listing /app/.env) and confirms no .env file is present; rotate any database, Google OAuth, or Fernet secrets that were baked into previously built images.\r\n\r\n## Suggested fix\r\n\r\nUpdate `.dockerignore` to ignore environment files recursively (`.env`, `**/.env`, `**/.env.*`, while optionally keeping `.env.example` if explicitly allowed). Ensure Dockerfiles do not copy env files into runtime images. Add a build-context check/test using a dummy `backend/.env` marker to assert it is absent from the build context/image; rotate any credentials baked into previously built images.\r\n\r\n## Acceptance criteria\r\n\r\n- [ ] A dummy `backend/.env` is not present in the Docker build context for either image.\r\n- [ ] Runtime API image contains no `.env` file.\r\n- [ ] Docs/CI check prevents regressions and recommends rotating exposed secrets.\r\n\r\n## Fingerprints\r\n\r\n- `deployment:docker-build-context-includes-backend-env`\r\n<!-- aa-fingerprint: deployment:docker-build-context-includes-backend-env -->\r\n",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/63/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/63/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "assignee": {
-          "login": "Aswanidev-vs",
-          "id": 178192591,
-          "node_id": "U_kgDOCp8Azw",
-          "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-          "gravatar_id": "",
-          "url": "https://api.github.com/users/Aswanidev-vs",
-          "html_url": "https://github.com/Aswanidev-vs",
-          "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-          "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-          "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-          "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-          "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-          "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-          "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-          "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-          "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-          "type": "User",
-          "user_view_type": "public",
-          "site_admin": false
-        },
-        "assignees": [
-          {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-20T11:15:58Z"
-    },
-    {
-      "id": "24144049467",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "assigned",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/60",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/60/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/60/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/60/events",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/60",
-          "id": 7107531941,
-          "node_id": "I_kwDOUtx2Jc8AAAABp6RUpQ",
-          "number": 60,
-          "title": "security: clear or reject cross-account OAuth reconnect and remove stale Drive artifacts",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13533433989,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQhQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/security",
-              "name": "security",
-              "color": "B60205",
-              "default": false,
-              "description": "Security issue",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13533434080,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQ4A",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/needs-validation",
-              "name": "needs-validation",
-              "color": "FBCA04",
-              "default": false,
-              "description": "Needs owner/local validation",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [
-            {
-              "login": "Aswanidev-vs",
-              "id": 178192591,
-              "node_id": "U_kgDOCp8Azw",
-              "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/Aswanidev-vs",
-              "html_url": "https://github.com/Aswanidev-vs",
-              "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-              "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-              "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-              "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-              "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-              "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-              "type": "User",
-              "user_view_type": "public",
-              "site_admin": false
-            }
-          ],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-18T17:26:24Z",
-          "updated_at": "2026-12-20T11:47:00Z",
-          "closed_at": "2026-12-20T11:47:00Z",
-          "assignee": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Summary\r\n\r\nGoogle OAuth reconnect reuses one `GoogleDriveConnection` row even when the verified Google account changes. It may preserve the previous account's encrypted refresh token when Google omits a new one, never revokes the old grant, and leaves old-account Screenshot rows, Drive folder pointers, cover ids, ImageLocation/StorageAccount references, and preview-cache entries attached to the rebound connection.\r\n\r\n## Affected code\r\n\r\n### Trace\r\n- `backend/gdrive/urls.py:28` (entrypoint, urlpatterns: /api/auth/google/callback/): Routes the Google OAuth redirect to GoogleCallbackView.\r\n- `backend/gdrive/views.py:240` (propagation, GoogleCallbackView.get): Callback passes the authorization code and state to exchange_code.\r\n- `backend/gdrive/services.py:478` (propagation, exchange_code): Code is exchanged for credentials and the ID token is verified for the consenting Google account.\r\n- `backend/gdrive/services.py:511` (propagation, exchange_code): The verified Google subject sub for the new account is read from the ID-token info.\r\n- `backend/gdrive/services.py:532` (propagation, exchange_code reconnect branch): The existing GoogleDriveConnection row for the user is rebound by setting google_account_id to the new sub.\r\n- `backend/gdrive/services.py:539` (propagation, exchange_code): refresh_token is taken from the new credentials and set only if truthy, so an omitted refresh_token leaves the previous account's token in place.\r\n- `backend/gdrive/services.py:547` (propagation, exchange_code): The connection is saved with the new google_account_id, google_email, and access token but the previous account's encrypted refresh_token.\r\n- `backend/gdrive/services.py:625` (sink, get_credentials): When the new access token expires, get_credentials refreshes using the retained previous-account refresh token and later saves the resulting access token for the wrong Google account.\r\n- `backend/gdrive/views.py:240` (entrypoint, GoogleCallbackView.get): Callback resolves the initiating user from the single-use OAuthState and calls services.exchange_code(code, state) for any Google consent completed in that flow, including a different Google account than the existing connection.\r\n- `backend/gdrive/services.py:515` (propagation, exchange_code): The only identity guard checks that an existing_by_account row with google_account_id == sub is not owned by another user (515-521); it does not reject a sub that differs from the user's current connection account.\r\n- `backend/gdrive/services.py:527` (propagation, exchange_code): connection = GoogleDriveConnection.objects.filter(user=user).first() selects the existing single per-user row, reusing its primary key for the new Google account.\r\n- `backend/gdrive/services.py:532` (propagation, exchange_code): elif connection.google_account_id != sub: connection.google_account_id = sub mutates the row in place instead of creating a new connection or requiring same-account reconnect.\r\n- `backend/gdrive/services.py:535` (propagation, exchange_code): google_email, access_token, refresh_token, token_expiry and is_connected/reauth_required are overwritten and connection.save() runs at 547 without calling disconnect_connection (555-588) or revoking the previous token; no artifact cleanup or remapping occurs before ensure_screenshot_library_folder at 551.\r\n- `backend/gdrive/services.py:1301` (sink, gallery_screenshots_for): Gallery results still return all status='available' Screenshot rows for member connections without comparing connection.google_account_id; ScreenshotSerializer (gdrive/serializers.py:98-104) reports the rebound connection's new account/email, and preview serving (gdrive/views.py:91-108,471-481; services.py:183-206) keeps serving old cached bytes by google_file_id only.\r\n### Evidence\r\n- `backend/gdrive/urls.py:28` — OAuth callback route.\r\n- `backend/gdrive/views.py:240` — Callback invokes exchange_code with code and state.\r\n- `backend/gdrive/services.py:511` — Verified ID-token subject sub identifies the Google account that consented.\r\n- `backend/gdrive/services.py:527` — Reconnect finds the user's existing GoogleDriveConnection row.\r\n- `backend/gdrive/services.py:532` — Reconnect branch changes google_account_id from the previous subject to the new sub.\r\n- `backend/gdrive/services.py:543` — set_refresh_token runs only inside if refresh_token; absent refresh_token leaves the old account's token.\r\n- `backend/gdrive/services.py:547` — Saves the rebound row with new identity and access token but potentially the old refresh token.\r\n- `backend/gdrive/services.py:610` — get_credentials decrypts the stored refresh_token for later refresh.\r\n- `backend/gdrive/services.py:625` — Refresh uses the retained refresh token, returning credentials for the previous Google account.\r\n- `backend/gdrive/models.py:33` — google_account_id identifies the bound Google account subject.\r\n- `backend/gdrive/models.py:37` — refresh_token is stored encrypted on the same connection row.\r\n- `backend/gdrive/tests/test_oauth.py:282` — Existing preservation test simulates refresh_token=None only with the same sub g-haru, not with an account-change sub.\r\n- `backend/gdrive/services.py:515` — existing_by_account check only prevents another local user owning the same Google sub; it does not prevent rebinding the user's own row.\r\n- `backend/gdrive/services.py:560` — disconnect_connection documents keeping historical screenshots and is the only path calling _REVOKE_URL (572); exchange_code never calls it for the replaced token.\r\n- `backend/gdrive/models.py:23` — Model contract says one user's link to one Google account; unique constraints are intended to prevent uploads landing in the wrong account.\r\n- `backend/gdrive/models.py:194` — Screenshot.connection is a plain CASCADE FK; Screenshot has no google_account_id column.\r\n- `backend/gdrive/services.py:1289` — gallery_screenshots_for filters by gallery member connections and status='available', not by the account that created the row.\r\n- `backend/gdrive/serializers.py:98` — source_google_account_id and source_google_email (102-104) read live connection fields, misattributing old rows to the new account.\r\n- `backend/gdrive/views.py:420` — DriveFileListView filters by connection__google_account_id, so old-account rows appear under the new account filter.\r\n- `backend/gdrive/services.py:183` — Preview cache path derives solely from sha256(google_file_id) with no account/connection key.\r\n- `backend/gdrive/services.py:202` — os.utime refreshes cache mtime on access, extending the 7-day TTL; store_cached_drive_bytes seeds entries at upload time (services.py:252-289).\r\n- `backend/gdrive/views.py:91` — _screenshot_stream_response serves get_cached_drive_path content without checking connection.google_account_id or is_connected.\r\n- `backend/archive/serializers.py:292` — Collection coverUrl is a signed preview URL built from cover_drive_file_id; covers.py:166-170 seeds its cache and archive/models.py:215 stores the old-account id.\r\n- `backend/storage/models.py:34` — StorageAccount.credentials_reference stores gdrive-connection:<connection pk>; ImageLocation rows created at archive/ingest.py:259-267 remain pointed at the rebound connection's storage account.\r\n- `backend/gdrive/services.py:1121` — delete_drive_file uses the screenshot's rebound connection and treats Google 404 as already deleted (1124-1127), orphaning old-account files instead of removing them.\r\n- `README.md:178` — Documentation states disconnecting keeps records and drive-backed frames need a reconnect to the same account.\r\n- `docs/GOOGLE_SETUP.md:3` — Documentation states each user connects their own Google account and uploads never cross accounts.\r\n\r\n## Root cause\r\n\r\nThe conditional refresh-token update at backend/gdrive/services.py:539-543 does not account for the reconnect branch at backend/gdrive/services.py:532-533 having just changed connection.google_account_id to a different Google subject; it preserves a refresh token minted for the prior Google account across the account rebind. Parallel path: exchange_code at backend/gdrive/services.py:527-533 reuses the per-user GoogleDriveConnection row and mutates google_account_id in place when sub differs, then lines 535-547 overwrite credentials and save without calling disconnect_connection/_REVOKE_URL or clearing/re-keying Screenshot, ImageLocation/StorageAccount, Collection.cover_drive_file_id, GoogleDriveConnection.drive_folder_id, UploadRecord, signed previews, or preview cache entries keyed by google_file_id.\r\n\r\n## Impact and conditions\r\n\r\nSource-grounded candidate; **not locally confirmed** in this run because no OS-enforced sandbox/promotion harness or deployment observation was available. Verdict remains `needs_validation`; no severity is assigned.\r\n\r\nexchange_code permits a user's existing GoogleDriveConnection row to be rebound from one Google account to another by changing google_account_id when the verified ID-token subject differs. It only replaces the stored refresh_token when the new token response includes one. When Google omits refresh_token during the reconnect, the credential the code explicitly preserves belongs to the previous Google account while the row is labeled with the new google_account_id, new google_email, and new access token. Once the new access token expires, get_credentials refreshes with the previous account's refresh token and silently obtains and stores access tokens for the previous Google account, so later Drive uploads or operations run in the wrong account; the previous grant is also never revoked during the switch.\r\n\r\nParallel path (OAuth account rebind stale Drive artifacts): exchange_code resolves the local user from the single-use OAuth state and explicitly reuses that user's single GoogleDriveConnection row even when the authorized google_account_id changes. It overwrites google_email, encrypted tokens and expiry and sets is_connected, but skips the disconnect/revoke path, retains the old drive_folder_id, and leaves every artifact keyed by the connection row or bare google_file_id attached: old-account Screenshot rows stay 'available', gallery serialization attributes them to the new Google account, local preview-cache bytes keyed only by google_file_id continue to be served (TTL refreshed on access), Collection.cover_drive_file_id and UploadRecord/ImageLocation/StorageAccount references stay on the rebound row, and delete/cleanup attempts with the new account treat 404 as success so old Drive files are orphaned. The previous Google grant is never revoked. This violates the documented single-account binding ('uploads can never silently land in the wrong account'; drive-backed frames require reconnecting the same account). Runtime validation is blocked; provider behavior needs dummy-account observation.\r\n\r\n## Validation status / blocker\r\n\r\n**Verdict: needs_validation** (source-grounded; not confirmed).\r\n\r\n- Target execution is blocked by the unavailable OS-enforced sandbox and trusted parent-side scratch promotion, so the mocked reconnect unit test cannot be executed.\r\n- The trigger requires Google's token endpoint to omit refresh_token during the reconnect exchange; that external provider behavior is not visible in source, although the code explicitly anticipates and tests the omitted-refresh-token path for the same-account case.\r\n- Target execution is unavailable on this Windows host (no OS-enforced sandbox with empty allowlisted environment, disabled external networking, read-only target/toolchain mounts, scratch-only writes, and CPU/memory/process/file-size/disk/wall-clock limits; no trusted parent-side no-follow artifact promotion), so no bounded Django test could run exchange_code with a mocked second Google account and observe the reused row, stale gallery listing, cache-served old previews, skipped revocation, and orphaned delete behavior.\r\n- Google provider behavior is external and must not be contacted: whether files().get(old drive_folder_id, new account credentials) returns 404 (fall-through to rediscover) or 403 (mapped PermissionDenied leaving stale drive_folder_id), and whether the previous refresh-token grant remains active/listed after local overwrite, require dummy-account provider observation or Google documentation.\r\n- Deployed persistence is outside source: whether MEDIA_ROOT/DRIVE_PREVIEW_CACHE_DIR (default MEDIA_ROOT/drive-cache; compose api-media volume) survives across instances/restarts and how long old cached bytes remain available determines the post-rebind disclosure window.\r\n\r\n## Validation plan\r\n\r\n**Bounded local check (requires OS-enforced sandbox):** In an OS-enforced sandbox, seed user haruki with a GoogleDriveConnection bound to sub=g-OLD and refresh token rt-OLD. Run GET /api/auth/google/login/ then GET /api/auth/google/callback/ with FakeFlow returning a token response for sub=g-NEW, email=new@example.com, and refresh_token=None. Assert google_account_id is g-NEW while connection.get_refresh_token() is still rt-OLD; then expire token_expiry and call services.get_credentials with a fake Credentials recording its refresh_token argument, asserting it refreshes with rt-OLD. Regression expectation: switching Google accounts clears or revokes the prior refresh token before saving. Parallel path: In an OS-enforced sandbox, run a bounded Django test with a fresh SQLite DB and all Google calls mocked: create a user with a GalleryMember and GoogleDriveConnection (sub='g-old', email='old@example.com', drive_folder_id='folder-old'), upload/make one Screenshot for 'file-old' and seed its cache via store_cached_drive_bytes, plus a Collection with cover_drive_file_id and an UploadRecord/ImageLocation on the connection. Patch Flow.fetch_token, Flow.credentials, id_token.verify_oauth2_token to return sub='g-new'/email='new@example.com', and urllib.request.urlopen to record any revoke calls. Run exchange_code for the same user and assert: the same connection pk now has 'g-new'; the old Screenshot remains in gallery_screenshots_for for both members and serializes source_google_account_id='g-new'; a preview request for 'file-old' is served from the stale cache; cover_drive_file_id/UploadRecord/ImageLocation still reference the rebound row; no _REVOKE_URL call was made for the old refresh token; drive_folder_id handling follows the mocked 404/403 behavior. Repeat with sub='g-old' to compare same-account reconnect. Use dummy ids and no network.\r\n\r\n**Owner-observed deployment check:** Parallel path: On non-production dummy Google accounts, owner should check Google Account third-party access before and after switching the app's connected account to confirm whether the old grant stayed authorized, and inspect the deployed MEDIA_ROOT/drive-cache volume retention plus gallery source_google_email/source_google_account_id values for frames uploaded by the previous account.\r\n\r\n## Suggested fix\r\n\r\nReject connecting a different Google account to an existing connected row unless the operator explicitly disconnects first, or treat it as a full rebind: revoke the old grant, clear/remap `drive_folder_id`, Screenshot rows, ImageLocation/StorageAccount references, collection cover file ids, UploadRecord links, and preview-cache entries, and never carry a refresh token across a different `google_account_id`. Keep same-account refresh-token preservation only for the same verified subject. Add tests for same-account omitted refresh token and different-account reconnect cleanup/rejection.\r\n\r\n## Acceptance criteria\r\n\r\n- [ ] Different-account reconnect either fails or performs complete old-account revocation and artifact cleanup/re-keying.\r\n- [ ] A refresh token is preserved only when the verified `google_account_id` matches the existing connection.\r\n- [ ] Gallery/preview/delete operations after a rebind cannot reference or serve old-account artifacts.\r\n- [ ] Tests cover same-account reconnect and cross-account reconnect with mocked Google tokens.\r\n\r\n## Fingerprints\r\n\r\n- `gdrive.services.exchange_code.reconnect_preserves_old_account_refresh_token`\r\n- `backend/gdrive/services.py:exchange_code:account-rebind-stale-drive-artifacts` (merged duplicate root cause)\r\n<!-- aa-fingerprint: gdrive.services.exchange_code.reconnect_preserves_old_account_refresh_token -->\r\n<!-- aa-fingerprint: backend/gdrive/services.py:exchange_code:account-rebind-stale-drive-artifacts -->\r\n",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/60/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/60/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "assignee": {
-          "login": "Aswanidev-vs",
-          "id": 178192591,
-          "node_id": "U_kgDOCp8Azw",
-          "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-          "gravatar_id": "",
-          "url": "https://api.github.com/users/Aswanidev-vs",
-          "html_url": "https://github.com/Aswanidev-vs",
-          "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-          "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-          "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-          "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-          "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-          "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-          "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-          "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-          "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-          "type": "User",
-          "user_view_type": "public",
-          "site_admin": false
-        },
-        "assignees": [
-          {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-20T11:15:58Z"
-    },
-    {
-      "id": "24144023155",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "assigned",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/70",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/70/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/70/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/70/events",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/70",
-          "id": 7134497062,
-          "node_id": "I_kwDOUtx2Jc8AAAABqT_JJg",
-          "number": 70,
-          "title": "Admin workflows deferred from #43 (collection visibility, in-app series/episode CRUD, backup console)",
-          "user": {
-            "login": "agniveshtm",
-            "id": 192241934,
-            "node_id": "U_kgDOC3VhDg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/agniveshtm",
-            "html_url": "https://github.com/agniveshtm",
-            "followers_url": "https://api.github.com/users/agniveshtm/followers",
-            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-            "repos_url": "https://api.github.com/users/agniveshtm/repos",
-            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 12394690693,
-              "node_id": "LA_kwDOUtx2Jc8AAAAC4sf4hQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/enhancement",
-              "name": "enhancement",
-              "color": "a2eeef",
-              "default": true,
-              "description": "New feature or request",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [
-            {
-              "login": "agniveshtm",
-              "id": 192241934,
-              "node_id": "U_kgDOC3VhDg",
-              "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/agniveshtm",
-              "html_url": "https://github.com/agniveshtm",
-              "followers_url": "https://api.github.com/users/agniveshtm/followers",
-              "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-              "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-              "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-              "repos_url": "https://api.github.com/users/agniveshtm/repos",
-              "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-              "type": "User",
-              "user_view_type": "public",
-              "site_admin": false
-            }
-          ],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-20T09:04:40Z",
-          "updated_at": "2026-12-22T06:28:04Z",
-          "closed_at": "2026-12-22T06:28:04Z",
-          "assignee": {
-            "login": "agniveshtm",
-            "id": 192241934,
-            "node_id": "U_kgDOC3VhDg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/agniveshtm",
-            "html_url": "https://github.com/agniveshtm",
-            "followers_url": "https://api.github.com/users/agniveshtm/followers",
-            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-            "repos_url": "https://api.github.com/users/agniveshtm/repos",
-            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Context\n\nFeasibility study for #43 (2026-12-20) settled on a hybrid: Django admin stays the back-office for model CRUD, and the archive gets a read-only Admin overview page plus a few workflow actions. These items from the original #43 proposal were deliberately deferred; all four are now implemented (2026-12-21).\n\n## Status (2026-12-21) — all items implemented\n\n### Collection visibility (owner-only)\n\n`private` means only the signed-in owner can list, open or edit a collection; everyone else (including anonymous requests) sees shared/ownerless shelves only.\n\n- API: `visibility` is part of the collection contract; `CollectionQuerySet.visible_to(user)` scopes list/detail/actions, `collectionId` screenshot filters, search, export and the admin overview count (non-owners get 404). Creating or switching to private needs a signed-in owner (400 otherwise); an ownerless shared shelf is claimed by the member who makes it private; a member cannot privatise someone else's shelf. Import keeps private collections for a signed-in importer, downgrades anonymous private rows to shared with a warning, and never matches hidden private shelves by name.\n- UI: Shared/Private selector in the collection create/edit modals (Private disabled with a sign-in hint when anonymous), Private badges on cards and the detail header.\n- Tests: 14 `CollectionVisibilityTests` in `backend/archive/tests.py`.\n\n### In-app series / episode CRUD\n\n- API: `AnimeViewSet` and `EpisodeViewSet` are writable (`create`, `patch`, `delete`). Series write fields: `title` (unique case-insensitively, trimmed, non-blank), `altTitle`, `mediaType`, `description`, `coverUrl`, `coverImageId`, `favourite`. Episode write fields: `animeId`, `season` (default 1), `number`, `title`, `airDate`; `(anime, season, number)` is unique with the error on `number`, and an episode cannot move to another series. Deleting a series removes its cuts through `remove_image` (Drive + local bytes); deleting an episode keeps its cuts unfiled (`Image.episode` SET_NULL). Episodes now serialize `airDate`.\n- UI: \"New series\" modal on the anime library; series detail page gains Edit series / Delete series (confirmed) and an Episodes management panel with Add / Edit / Delete episode modals.\n- Tests: 11 `AnimeEpisodeCrudTests` in `backend/archive/tests.py`.\n\n### Backup / Drive sync console\n\n- API: `GET /api/admin/overview/` now includes recent Drive-sync rows (`driveSyncs`, with `errorDetails`) and backup-job rows (`backups.jobs`). New staff-only endpoints (`IsAuthenticated` + `IsAdminUser`): `POST /api/admin/backups/requeue/` re-queues failed backup jobs (all, or `{\"ids\": [...]}`; mirrors the Django admin action — status queued, error cleared, completion cleared) and `POST /api/admin/drive/sync/` runs `gdrive.services.sync_connection` for the calling member's own connection (`{\"syncType\": \"full\"|\"incremental\"}`, default `full`).\n- UI: `/admin` page has a Drive sync console (Sync now, recent sync rows, sign-in/connect hints) and a Backup jobs console (summary, job rows with per-job Re-queue and Re-queue failed jobs).\n- Note: re-queued jobs still wait for the future backup worker; the console lists and re-queues them today.\n- Tests: covered by `AdminConsoleTests` and the extended `AdminOverviewTests` in `backend/archive/tests.py`.\n\n### Member / role management UI\n\n- API: `GET /api/admin/members/` lists member profiles with Drive state; `PATCH /api/admin/members/<public_id>/` edits `role` (`owner`/`collaborator`), display `name` and `isStaff` — both staff-only. Guards: the last owner cannot be demoted, you cannot remove your own staff access, at least one staff member must remain.\n- UI: `/admin` Members card gains an Edit action (signed-in staff only) opening a modal for display name, role and admin access.\n- Tests: 5 `AdminConsoleTests` in `backend/archive/tests.py`.\n\n## Docs\n\nREADME, `docs/ARCHITECTURE.md`, `docs/PRD.md`, `docs/DECISIONS.md` (2026-12-21 ADRs), `docs/timeline.md`, `docs/index.html` and `MEMORY.md` updated for collection visibility, series/episode CRUD and the admin console actions.\n",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/70/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/70/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "assignee": {
-          "login": "agniveshtm",
-          "id": 192241934,
-          "node_id": "U_kgDOC3VhDg",
-          "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-          "gravatar_id": "",
-          "url": "https://api.github.com/users/agniveshtm",
-          "html_url": "https://github.com/agniveshtm",
-          "followers_url": "https://api.github.com/users/agniveshtm/followers",
-          "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-          "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-          "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-          "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-          "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-          "repos_url": "https://api.github.com/users/agniveshtm/repos",
-          "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-          "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-          "type": "User",
-          "user_view_type": "public",
-          "site_admin": false
-        },
-        "assignees": [
-          {
-            "login": "agniveshtm",
-            "id": 192241934,
-            "node_id": "U_kgDOC3VhDg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/agniveshtm",
-            "html_url": "https://github.com/agniveshtm",
-            "followers_url": "https://api.github.com/users/agniveshtm/followers",
-            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-            "repos_url": "https://api.github.com/users/agniveshtm/repos",
-            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-20T11:15:30Z"
-    },
-    {
-      "id": "24143982506",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "assigned",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/59",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/59/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/59/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/59/events",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/59",
-          "id": 7107531270,
-          "node_id": "I_kwDOUtx2Jc8AAAABp6RSBg",
-          "number": 59,
-          "title": "security: stop anonymous archive writes from inheriting the owner profile and Drive connection",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13533433989,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQhQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/security",
-              "name": "security",
-              "color": "B60205",
-              "default": false,
-              "description": "Security issue",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13533434080,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQ4A",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/needs-validation",
-              "name": "needs-validation",
-              "color": "FBCA04",
-              "default": false,
-              "description": "Needs owner/local validation",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [
-            {
-              "login": "agniveshtm",
-              "id": 192241934,
-              "node_id": "U_kgDOC3VhDg",
-              "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/agniveshtm",
-              "html_url": "https://github.com/agniveshtm",
-              "followers_url": "https://api.github.com/users/agniveshtm/followers",
-              "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-              "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-              "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-              "repos_url": "https://api.github.com/users/agniveshtm/repos",
-              "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-              "type": "User",
-              "user_view_type": "public",
-              "site_admin": false
-            }
-          ],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-18T17:26:21Z",
-          "updated_at": "2026-12-21T12:08:38Z",
-          "closed_at": "2026-12-21T12:08:38Z",
-          "assignee": {
-            "login": "agniveshtm",
-            "id": 192241934,
-            "node_id": "U_kgDOC3VhDg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/agniveshtm",
-            "html_url": "https://github.com/agniveshtm",
-            "followers_url": "https://api.github.com/users/agniveshtm/followers",
-            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-            "repos_url": "https://api.github.com/users/agniveshtm/repos",
-            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Summary\r\n\r\nUnder default open archive permissions, screenshot, collection, and import write handlers use `request.user or default_uploader()`. `default_uploader()` picks the owner profile, so anonymous uploads are attributed to the owner and `ingest_image`/`apply_cover` use the owner's connected Google Drive, writing attacker-supplied bytes into the owner's Drive and consuming their quota.\r\n\r\n## Affected code\r\n\r\n### Trace\r\n- `backend/archive/views.py:143` (entrypoint, ImageViewSet.create): An anonymous POST /api/screenshots/ reaches uploader=request.user or default_uploader(); with AllowAny and UNAUTHENTICATED_USER=None, request.user is None.\r\n- `backend/archive/ingest.py:41` (propagation, default_uploader): The fallback selects the first Profile with role OWNER (Haruki) and returns that owner User as the uploader identity.\r\n- `backend/archive/ingest.py:147` (propagation, _drive_connection_for): The synthesized owner user is passed to get_user_connection, resolving the owner's connected GoogleDriveConnection and OAuth grant.\r\n- `backend/archive/ingest.py:231` (propagation, ingest_image): upload_screenshot is called with the owner's connection, owner user, attacker-supplied file bytes, and attacker-chosen series name; _drive_account at line 259 also binds the GDrive StorageAccount to that owner uploader.\r\n- `backend/gdrive/services.py:1047` (sink, upload_screenshot): Drive files().create(...).execute() uploads attacker-supplied bytes into the owner's Google Drive and creates UploadRecord and Screenshot rows attributed to the owner.\r\n### Evidence\r\n- `backend/config/settings.py:150` — API_REQUIRE_AUTH defaults to False.\r\n- `backend/config/settings.py:159` — Default DRF permission class is AllowAny when API_REQUIRE_AUTH is false.\r\n- `backend/config/settings.py:174` — UNAUTHENTICATED_USER is None, making request.user falsy on anonymous requests so request.user or default_uploader() executes.\r\n- `backend/archive/views.py:143` — Screenshot upload uses request.user or default_uploader() as uploader.\r\n- `backend/archive/views.py:376` — Collection create uses request.user or default_uploader(); partial_update does the same at line 399, and create saves owner=uploader at line 378.\r\n- `backend/archive/views.py:728` — Archive import passes request.user or default_uploader() as the user/owner.\r\n- `backend/archive/ingest.py:41` — default_uploader selects Profile.objects.filter(role=OWNER) and falls back to the first profile.\r\n- `backend/archive/ingest.py:147` — _drive_connection_for(uploader) calls get_user_connection(uploader), selecting the fallback owner's Drive connection.\r\n- `backend/archive/ingest.py:231` — ingest_image calls gdrive.services.upload_screenshot with the fallback user's connection as the upload destination.\r\n- `backend/archive/ingest.py:156` — _drive_account uses get_or_create(provider=GDRIVE, account_label=connection.google_email...) with owner=uploader and credentials_reference bound to the owner's connection.\r\n- `backend/archive/covers.py:146` — apply_cover resolves _drive_connection_for(uploader) and uploads collection covers into the fallback owner's Drive at line 155.\r\n- `backend/archive/importer.py:553` — import_archive computes owner from the supplied user or default_uploader() and creates new collections with owner=owner at line 477.\r\n- `backend/gdrive/services.py:1017` — upload_screenshot creates UploadRecord with user=user (the fallback owner) and creates the Screenshot with uploaded_by=user at line 1060.\r\n- `backend/gdrive/views.py:12` — The gdrive views module states uploads always use the requesting user's own connection and are never written into another member's Drive.\r\n- `README.md:58` — README states uploads go to the uploader's own Drive and are never redirected to the other member's Drive.\r\n\r\n## Root cause\r\n\r\ndefault_uploader() synthesizes the OWNER profile user for unauthenticated writes, and callers treat that user as the real requesting uploader when selecting the GoogleDriveConnection, uploading files, and assigning ownership instead of requiring an authenticated principal bound to the connection.\r\n\r\n## Impact and conditions\r\n\r\nSource-grounded candidate; **not locally confirmed** in this run because no OS-enforced sandbox/promotion harness or deployment observation was available. Verdict remains `needs_validation`; no severity is assigned.\r\n\r\nIn the default configuration API_REQUIRE_AUTH is false, DRF uses AllowAny, and UNAUTHENTICATED_USER is None, so request.user is None for anonymous requests. The screenshot, collection, and import write endpoints then use request.user or default_uploader(), and default_uploader returns the user behind the OWNER Profile (Haruki). ingest_image resolves that user's own GoogleDriveConnection via _drive_connection_for and passes it to gdrive.services.upload_screenshot, so an unauthenticated request with an image causes files and folders to be created in the owner's personal Google Drive under ScreenshotLibrary/<attacker-chosen series>, consumes the owner's Drive quota, creates UploadRecord/Screenshot/StorageAccount rows attributed to the owner, and records Image.uploaded_by=owner. POST/PATCH /api/collections/ assigns collection.owner=owner and uploads collection covers into the owner's Drive, and POST /api/import/ creates collections owned by the owner. This contradicts the project's stated policy that originals go to the uploader's own Drive and that uploads are never redirected to the other member's Drive. Conditions: default API_REQUIRE_AUTH=false deployment (settings.py and docker-compose default; when API_REQUIRE_AUTH=true anonymous requests are rejected), an existing OWNER Profile, and a connected GoogleDriveConnection for that owner.\r\n\r\n## Validation status / blocker\r\n\r\n**Verdict: needs_validation** (source-grounded; not confirmed).\r\n\r\n- Target execution is unavailable on this Windows host: there is no OS-enforced sandbox (no empty allowlisted environment, no network isolation, no read-only target/toolchain mounts, no scratch-only write confinement, and no CPU/memory/process/file-size/disk/wall-clock limits) and trusted parent-side no-follow scratch promotion is unavailable (predeclared allowlist empty, per-file and cumulative limit 0 bytes), so no Django APIClient plus mocked-Drive reproduction could be executed.\r\n- The write path only falls back to the owner when the deployed archive API is open; confirming exploitability on a specific deployment requires observing that API_REQUIRE_AUTH is false (the source and Compose default) and that the owner Profile has a connected GoogleDriveConnection (OAuth state and deployed env are outside source).\r\n\r\n## Validation plan\r\n\r\n**Bounded local check (requires OS-enforced sandbox):** In an isolated sandbox, run Django's test runner against an in-memory SQLite DB with override_settings(MEDIA_ROOT=<scratch temp dir>) using the existing ArchiveBase fixtures: create owner (role=OWNER, public_id='u1') and collaborator profiles and an owner GoogleDriveConnection(is_connected=True); monkeypatch gdrive.services.upload_screenshot to capture (connection, user) and create a DriveScreenshot row without network. Send anonymous APIClient requests: multipart POST /api/screenshots/ with a small generated PNG and seriesName, multipart POST /api/collections/ with a small PNG cover, and POST /api/import/ with a collections section. Assert the responses succeed and that the captured Drive connection/user, collection.owner, Image.uploaded_by, UploadRecord.user, and StorageAccount.owner all equal the owner profile's user, not an anonymous identity. No live Google credentials or external calls are needed.\r\n\r\n**Owner-observed deployment check:** Owner-observed check: inspect the deployed API service environment for API_REQUIRE_AUTH (default false in settings.py and docker-compose.yml) and the database for the owner's connected GoogleDriveConnection; if API_REQUIRE_AUTH is false anonymous archive writes can reach the owner's Drive, whereas setting it true makes anonymous POSTs return 401.\r\n\r\n## Suggested fix\r\n\r\nRequire an authenticated user for any write that persists ownership or selects a member's Drive connection; remove the anonymous `default_uploader()` fallback from Drive-backed ingest, cover, and import paths (or force unauthenticated writes to a non-member local-only path with no owner attribution if anonymous local uploads are required). Add regression tests that anonymous requests cannot select or write through the owner's `GoogleDriveConnection`, and that authenticated uploads still use only the requester's own connection.\r\n\r\n## Acceptance criteria\r\n\r\n- [x] Anonymous archive writes cannot resolve the owner profile's Drive connection or create Drive files in it.\r\n- [x] Ownership fields are attributed only to an authenticated principal (or explicit anonymous handling not tied to a member).\r\n- [x] Tests cover anonymous and authenticated screenshot/cover/import paths against a dummy connected owner Drive.\r\n\r\n## Tests\n\nRegression coverage lives in `backend/tests/test_security.py` (run `uv run python manage.py test tests` from `backend/`, or the full suite with `uv run python manage.py test`).\n\n## Fingerprints\r\n\r\n- `archive:ingest:default-uploader-owner-drive-binding`\r\n<!-- aa-fingerprint: archive:ingest:default-uploader-owner-drive-binding -->\r\n\n\n",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/59/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/59/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "assignee": {
-          "login": "agniveshtm",
-          "id": 192241934,
-          "node_id": "U_kgDOC3VhDg",
-          "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-          "gravatar_id": "",
-          "url": "https://api.github.com/users/agniveshtm",
-          "html_url": "https://github.com/agniveshtm",
-          "followers_url": "https://api.github.com/users/agniveshtm/followers",
-          "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-          "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-          "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-          "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-          "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-          "repos_url": "https://api.github.com/users/agniveshtm/repos",
-          "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-          "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-          "type": "User",
-          "user_view_type": "public",
-          "site_admin": false
-        },
-        "assignees": [
-          {
-            "login": "agniveshtm",
-            "id": 192241934,
-            "node_id": "U_kgDOC3VhDg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/agniveshtm",
-            "html_url": "https://github.com/agniveshtm",
-            "followers_url": "https://api.github.com/users/agniveshtm/followers",
-            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-            "repos_url": "https://api.github.com/users/agniveshtm/repos",
-            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-20T11:14:45Z"
-    },
-    {
-      "id": "24143982502",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "assigned",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/58",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/58/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/58/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/58/events",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/58",
-          "id": 7107530647,
-          "node_id": "I_kwDOUtx2Jc8AAAABp6RPlw",
-          "number": 58,
-          "title": "security: reject cross-origin anonymous simple-form mutations on open archive routes",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13533433989,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQhQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/security",
-              "name": "security",
-              "color": "B60205",
-              "default": false,
-              "description": "Security issue",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13533434080,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQ4A",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/needs-validation",
-              "name": "needs-validation",
-              "color": "FBCA04",
-              "default": false,
-              "description": "Needs owner/local validation",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [
-            {
-              "login": "agniveshtm",
-              "id": 192241934,
-              "node_id": "U_kgDOC3VhDg",
-              "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/agniveshtm",
-              "html_url": "https://github.com/agniveshtm",
-              "followers_url": "https://api.github.com/users/agniveshtm/followers",
-              "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-              "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-              "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-              "repos_url": "https://api.github.com/users/agniveshtm/repos",
-              "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-              "type": "User",
-              "user_view_type": "public",
-              "site_admin": false
-            }
-          ],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-18T17:26:19Z",
-          "updated_at": "2026-12-21T12:08:39Z",
-          "closed_at": "2026-12-21T12:08:39Z",
-          "assignee": {
-            "login": "agniveshtm",
-            "id": 192241934,
-            "node_id": "U_kgDOC3VhDg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/agniveshtm",
-            "html_url": "https://github.com/agniveshtm",
-            "followers_url": "https://api.github.com/users/agniveshtm/followers",
-            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-            "repos_url": "https://api.github.com/users/agniveshtm/repos",
-            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Summary\r\n\r\nWith `API_REQUIRE_AUTH=false`, archive mutations are `AllowAny` and accept form/multipart bodies; DRF does not enforce CSRF for anonymous requests. A malicious page can submit a simple cross-origin form POST with no preflight or custom headers to endpoints such as `toggle_favourite` or collection `add_image`, using a victim browser as the network client to mutate shared archive state when the API is reachable over a private network.\r\n\r\n## Affected code\r\n\r\n### Trace\r\n- `backend/archive/urls.py:19` (entrypoint, router.register screenshots): DefaultRouter exposes ImageViewSet POST actions, and the same router at line 22 exposes CollectionViewSet actions.\r\n- `backend/config/settings.py:150` (propagation, API_REQUIRE_AUTH env_bool default): API_REQUIRE_AUTH defaults to False in settings and docker-compose.yml line 35 also defaults it to false.\r\n- `backend/config/settings.py:157` (propagation, REST_FRAMEWORK DEFAULT_PERMISSION_CLASSES): The selected permission class is AllowAny when API_REQUIRE_AUTH is false; line 174 sets UNAUTHENTICATED_USER to None.\r\n- `backend/api_access/authentication.py:26` (propagation, ApiTokenAuthentication.authenticate): A request with no bearer or X-API-Key credential returns None and falls through without establishing a user for CSRF enforcement.\r\n- `backend/archive/views.py:84` (propagation, ImageViewSet.parser_classes): JSONParser is supplemented by MultiPartParser and FormParser, so simple urlencoded and multipart POST bodies are accepted; CollectionViewSet repeats this at line 360 and ArchiveImportView at line 675.\r\n- `backend/archive/views.py:255` (propagation, ImageViewSet.toggle_favourite): The POST action needs no custom header or body field beyond the screenshot id in the route.\r\n- `backend/archive/views.py:258` (sink, ImageViewSet.toggle_favourite): The favourite flag is saved as the state-change sink before any Origin or anonymous CSRF decision visible in this path.\r\n### Evidence\r\n- `backend/config/settings.py:150` — API_REQUIRE_AUTH defaults to False.\r\n- `backend/config/settings.py:159` — AllowAny is selected when API_REQUIRE_AUTH is false.\r\n- `backend/config/settings.py:174` — UNAUTHENTICATED_USER is None.\r\n- `backend/config/settings.py:163` — Default parsers include MultiPartParser and FormParser.\r\n- `backend/api_access/authentication.py:26` — No token header returns None rather than authenticating the request.\r\n- `backend/archive/views.py:360` — CollectionViewSet also accepts JSON, multipart, and form parsers.\r\n- `backend/archive/views.py:378` — Collection create saves a collection in the same anonymous parser path, using request.user or default_uploader().\r\n- `backend/archive/views.py:428` — Collection add_image accepts an imageId from request.data and creates the membership row.\r\n- `docker-compose.yml:35` — Compose defaults API_REQUIRE_AUTH to false.\r\n- `app/services/api/http.ts:107` — The legitimate SPA sends X-CSRFToken on unsafe methods, contrasting with a cross-origin simple form that cannot read or supply the token.\r\n- `README.md:225` — The README documents the API as open by default for the private two-person tool and warns to enable auth before public exposure.\r\n\r\n## Root cause\r\n\r\nbackend/config/settings.py selects AllowAny when API_REQUIRE_AUTH is false and sets UNAUTHENTICATED_USER to None, api_access authentication returns None when no bearer or API-key header is present, and the mutating DRF views accept Form/MultiPart parsers. No permission_classes, Origin or Referer validation, or anonymous CSRF check is visible in backend/archive/views.py. The CORS origin allowlist controls response readability and preflight for non-simple requests; it does not itself stop a simple request from reaching the view.\r\n\r\n## Impact and conditions\r\n\r\nSource-grounded candidate; **not locally confirmed** in this run because no OS-enforced sandbox/promotion harness or deployment observation was available. Verdict remains `needs_validation`; no severity is assigned.\r\n\r\nWith API_REQUIRE_AUTH=false, the archive permission default is AllowAny. Image and Collection viewsets also accept FormParser and MultiPartParser, so a browser on an untrusted origin that can reach a loopback, LAN, or otherwise private API can submit a no-preflight urlencoded or multipart POST with no Authorization header, session cookie, or X-CSRFToken. POST actions needing only route or simple form fields, including toggle_favourite, collection add_image, and collection create, are therefore candidate blind mutations even when the attacker cannot read the response. This is distinct from direct unauthenticated network access already covered elsewhere: the claimed path uses a victim browser as the network-reachable client. An authenticated session request is a separate variant because DRF session authentication is expected to enforce CSRF for an active user; the anonymous path has no such user enforcement in the application code.\r\n\r\n## Validation status / blocker\r\n\r\n**Verdict: needs_validation** (source-grounded; not confirmed).\r\n\r\n- Target execution is unavailable in this run: the Windows host has no OS-enforced sandbox with an empty allowlisted environment, disabled external networking, read-only target/toolchain mounts, scratch-only writes, resource limits, or trusted no-follow scratch promotion, so no bounded local request was observed.\r\n- The deployed API_REQUIRE_AUTH value, published ports, LAN or loopback reachability, reverse-proxy or WAF Origin checks, and browser Private Network Access and SameSite behaviour for cross-site simple POSTs are not visible in the repository.\r\n- DRF 3.18.3 SessionAuthentication behaviour for anonymous users is library code outside the repository and still needs a pinned-version local check.\r\n\r\n## Validation plan\r\n\r\n**Bounded local check (requires OS-enforced sandbox):** In the approved OS-enforced sandbox with pinned dependencies, dummy records, and API_REQUIRE_AUTH unset or false, send a Django test-client or isolated loopback request with Origin http<local-path> no Authorization, cookie, or X-CSRFToken: POST urlencoded to toggle_favourite and POST imageId to collections add_image. Record status and dummy state, then repeat with API_REQUIRE_AUTH=true and a logged-in session without X-CSRFToken as the authenticated control.\r\n\r\n**Owner-observed deployment check:** On staging, the owner should confirm the effective API_REQUIRE_AUTH, exposed ports, and any proxy or WAF Origin rules, then use a dummy untrusted-origin browser page to determine whether a simple form POST reaches the private API and changes a dummy favourite, without testing wipe or import.\r\n\r\n## Suggested fix\r\n\r\nPrefer closing the default boundary by requiring authentication for archive mutations (`API_REQUIRE_AUTH=true` or explicit `IsAuthenticated` on mutation viewsets). If the open private-network posture is intentionally retained, add an explicit CSRF/Origin/Referer gate for browser-originated mutation requests (or restrict mutation endpoints to non-simple JSON requests with required CSRF tokens) and reject simple form/multipart cross-origin mutations before state change. Add tests that an anonymous cross-origin form POST with `Origin: http<local-path>` is rejected while normal same-origin/authenticated flows still work.\r\n\r\n## Acceptance criteria\r\n\r\n- [x] Cross-origin simple form/multipart POSTs to archive mutation endpoints do not change state by default.\r\n- [x] Unauthenticated mutation behavior matches the documented deployment security posture.\r\n- [x] Tests cover simple-form, JSON, multipart, and authenticated-session requests including CSRF checks.\r\n\r\n## Tests\n\nRegression coverage lives in `backend/tests/test_security.py` (run `uv run python manage.py test tests` from `backend/`, or the full suite with `uv run python manage.py test`).\n\n## Fingerprints\r\n\r\n- `archive-rest-anonymous-simple-form-mutations`\r\n<!-- aa-fingerprint: archive-rest-anonymous-simple-form-mutations -->\r\n\n\n",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/58/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/58/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "assignee": {
-          "login": "agniveshtm",
-          "id": 192241934,
-          "node_id": "U_kgDOC3VhDg",
-          "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-          "gravatar_id": "",
-          "url": "https://api.github.com/users/agniveshtm",
-          "html_url": "https://github.com/agniveshtm",
-          "followers_url": "https://api.github.com/users/agniveshtm/followers",
-          "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-          "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-          "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-          "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-          "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-          "repos_url": "https://api.github.com/users/agniveshtm/repos",
-          "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-          "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-          "type": "User",
-          "user_view_type": "public",
-          "site_admin": false
-        },
-        "assignees": [
-          {
-            "login": "agniveshtm",
-            "id": 192241934,
-            "node_id": "U_kgDOC3VhDg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/agniveshtm",
-            "html_url": "https://github.com/agniveshtm",
-            "followers_url": "https://api.github.com/users/agniveshtm/followers",
-            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-            "repos_url": "https://api.github.com/users/agniveshtm/repos",
-            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-20T11:14:45Z"
-    },
-    {
-      "id": "24143982498",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "assigned",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/57",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/57/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/57/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/57/events",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/57",
-          "id": 7107530042,
-          "node_id": "I_kwDOUtx2Jc8AAAABp6RNOg",
-          "number": 57,
-          "title": "security: protect local media and move derived Drive preview cache out of public /media",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13533433989,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQhQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/security",
-              "name": "security",
-              "color": "B60205",
-              "default": false,
-              "description": "Security issue",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13533434080,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQ4A",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/needs-validation",
-              "name": "needs-validation",
-              "color": "FBCA04",
-              "default": false,
-              "description": "Needs owner/local validation",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [
-            {
-              "login": "agniveshtm",
-              "id": 192241934,
-              "node_id": "U_kgDOC3VhDg",
-              "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/agniveshtm",
-              "html_url": "https://github.com/agniveshtm",
-              "followers_url": "https://api.github.com/users/agniveshtm/followers",
-              "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-              "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-              "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-              "repos_url": "https://api.github.com/users/agniveshtm/repos",
-              "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-              "type": "User",
-              "user_view_type": "public",
-              "site_admin": false
-            }
-          ],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-18T17:26:17Z",
-          "updated_at": "2026-12-21T12:08:39Z",
-          "closed_at": "2026-12-21T12:08:39Z",
-          "assignee": {
-            "login": "agniveshtm",
-            "id": 192241934,
-            "node_id": "U_kgDOC3VhDg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/agniveshtm",
-            "html_url": "https://github.com/agniveshtm",
-            "followers_url": "https://api.github.com/users/agniveshtm/followers",
-            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-            "repos_url": "https://api.github.com/users/agniveshtm/repos",
-            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Summary\r\n\r\nThe `/media/<path>` route serves all of `MEDIA_ROOT` without authentication and with public immutable caching, while the default Drive preview cache is stored at `MEDIA_ROOT/drive-cache/<sha256(file_id)>`. Because `google_file_id` is exposed in preview URLs, an expired signed preview link can be converted into a direct unauthenticated `/media/...` request that bypasses signature expiry and membership.\r\n\r\n## Affected code\r\n\r\n### Trace\r\n- `backend/config/urls.py:27` (entrypoint, urlpatterns media route): GET /media/<path> is routed to _media_serve with document_root set to settings.MEDIA_ROOT.\r\n- `backend/config/urls.py:24` (propagation, _media_serve): _media_serve wraps serve in cache_control(public=True, max_age=31536000, immutable=True), advertising private media for shared caching and one-year immutability.\r\n- `backend/gdrive/services.py:180` (propagation, _preview_cache_dir): When DRIVE_PREVIEW_CACHE_DIR is unset, the Drive preview cache directory defaults to Path(settings.MEDIA_ROOT) / 'drive-cache'.\r\n- `backend/gdrive/services.py:185` (propagation, _preview_cache_path): Cache files are addressed deterministically as <cache_dir>/<sha256(file_id)[:2]>/<sha256(file_id)>.\r\n- `backend/config/urls.py:27` (sink, django.views.static.serve): serve opens and returns any existing file under MEDIA_ROOT, including cached Drive bytes and local originals/covers, without checking a session, signed token, or expiry.\r\n### Evidence\r\n- `backend/config/urls.py:24` — _media_serve adds public, max-age=31536000, immutable cache directives.\r\n- `backend/config/urls.py:27` — The unauthenticated media route serves every path beneath settings.MEDIA_ROOT.\r\n- `backend/config/settings.py:137` — MEDIA_ROOT is the local directory holding uploaded originals, thumbnails, covers, and the default Drive cache.\r\n- `backend/config/settings.py:220` — DRIVE_PREVIEW_CACHE_DIR defaults to empty, selecting MEDIA_ROOT/drive-cache.\r\n- `backend/gdrive/services.py:180` — Default Drive preview cache directory is MEDIA_ROOT/drive-cache.\r\n- `backend/gdrive/services.py:184` — The cache path digest is a plain SHA-256 of google_file_id.\r\n- `backend/gdrive/services.py:185` — The deterministic cache path is cache_dir/<digest[:2]>/<digest>.\r\n- `backend/gdrive/views.py:462` — The signed Drive preview endpoint validates a signature bound to the file id and expiry.\r\n- `backend/gdrive/views.py:483` — Without a valid signature, preview falls back to authenticated gallery membership.\r\n- `backend/archive/ingest.py:204` — Locally stored originals are written under MEDIA_ROOT and can be addressed by the public media route.\r\n- `backend/archive/models.py:16` — Local media object keys use random UUIDs rather than signatures, so a leaked URL is an unexpiring capability.\r\n- `README.md:226` — README documents that operators must protect /admin/ and /media/ with a private network or reverse proxy.\r\n- `README.md:231` — README confirms /media/ is served directly by Django in all modes and cached as immutable.\r\n\r\n## Root cause\r\n\r\nThe media route serves the entire MEDIA_ROOT without authentication or signed-reference binding and advertises public immutable caching, while the default Drive preview cache is placed beneath that same publicly served root at a deterministic SHA-256 path.\r\n\r\n## Impact and conditions\r\n\r\nSource-grounded candidate; **not locally confirmed** in this run because no OS-enforced sandbox/promotion harness or deployment observation was available. Verdict remains `needs_validation`; no severity is assigned.\r\n\r\nThe root URLconf maps GET /media/<path> to Django's development serve view over all of MEDIA_ROOT, wrapped in cache_control(public=True, max_age=31536000, immutable=True) and with no authentication or signed capability check. This serves local originals, thumbnails, and collection covers, and by default MEDIA_ROOT/drive-cache whose entries are stored at drive-cache/<first2>/<sha256(google_file_id)>. DriveFilePreviewView separately requires a valid file-bound signature or an authenticated gallery member, but anyone who learns a local media URL or Drive file id (including from an expired signed preview URL) can request the deterministic /media path, and shared caches may retain the public immutable response for a year. README states operators must keep /media behind a private network or reverse proxy, so exploitability depends on the deployed network and cache controls.\r\n\r\n## Validation status / blocker\r\n\r\n**Verdict: needs_validation** (source-grounded; not confirmed).\r\n\r\n- The repository does not include the deployed reverse proxy, CDN, or network policy; whether unauthenticated clients can reach /media and whether a shared cache stores responses carrying public, immutable directives are deployment facts.\r\n- Runtime proof (unauthenticated GET returning local bytes and cache headers, plus a Drive-cache hit after signature expiry) is blocked by the unavailable OS-enforced sandbox and absent parent-side no-follow scratch promotion.\r\n\r\n## Validation plan\r\n\r\n**Bounded local check (requires OS-enforced sandbox):** In an OS-enforced sandbox with read-only target, temporary MEDIA_ROOT, empty environment, no external network, scratch-only writes, and strict resource limits, create a dummy file under originals/<anime_id>/ and a dummy drive-cache/<sha256[:2]>/<sha256> file for a dummy google_file_id. Issue unauthenticated requests through Django's test client for /media/originals/... and the derived /media/drive-cache/... path, and verify 200 responses, file bytes, and Cache-Control public/max-age/immutable headers; verify the Drive preview endpoint rejects the same file id without a valid signature or session. Also verify safe_join blocks traversal paths.\r\n\r\n**Owner-observed deployment check:** Owner should inspect reverse-proxy and private-network rules protecting /media, whether a shared CDN or proxy cache honors Cache-Control: public/immutable for those responses, whether DRIVE_PREVIEW_CACHE_DIR overrides the default MEDIA_ROOT/drive-cache location, and whether direct API port 8000 is reachable from untrusted networks.\r\n\r\n## Suggested fix\r\n\r\nMove the default `DRIVE_PREVIEW_CACHE_DIR` outside `MEDIA_ROOT` (for example under a private data/cache volume not exposed by a static route) and stop serving local originals/thumbnails/covers with an unauthenticated public `/media/` route: use an authenticated or signed media view with `Cache-Control: private` (or require an owner-configured private reverse proxy). Keep local uploads working through the SPA by minting signed local media URLs or gating `/media` behind session/member auth. Add regression tests that direct `/media/drive-cache/...` access is unavailable/denied and that expired signed preview URLs cannot reach cached bytes.\r\n\r\n## Acceptance criteria\r\n\r\n- [x] Default preview cache location is not under the publicly served media root.\r\n- [x] Local media is served only through an authenticated or signed endpoint, with private cache headers.\r\n- [x] Regression test confirms cached Drive bytes cannot be fetched via /media after signature expiry or without authorization.\r\n- [x] Docs describe the required media protection and cache-directory override for deployments.\r\n\r\n## Tests\n\nRegression coverage lives in `backend/tests/test_security.py` (run `uv run python manage.py test tests` from `backend/`, or the full suite with `uv run python manage.py test`).\n\n## Fingerprints\r\n\r\n- `config.urls.media_route_public_media_and_drive_cache`\r\n- `gdrive/preview-cache-under-public-media-root` (merged duplicate root cause)\r\n<!-- aa-fingerprint: config.urls.media_route_public_media_and_drive_cache -->\r\n<!-- aa-fingerprint: gdrive/preview-cache-under-public-media-root -->\r\n\n\n",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/57/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/57/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "assignee": {
-          "login": "agniveshtm",
-          "id": 192241934,
-          "node_id": "U_kgDOC3VhDg",
-          "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-          "gravatar_id": "",
-          "url": "https://api.github.com/users/agniveshtm",
-          "html_url": "https://github.com/agniveshtm",
-          "followers_url": "https://api.github.com/users/agniveshtm/followers",
-          "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-          "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-          "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-          "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-          "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-          "repos_url": "https://api.github.com/users/agniveshtm/repos",
-          "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-          "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-          "type": "User",
-          "user_view_type": "public",
-          "site_admin": false
-        },
-        "assignees": [
-          {
-            "login": "agniveshtm",
-            "id": 192241934,
-            "node_id": "U_kgDOC3VhDg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/agniveshtm",
-            "html_url": "https://github.com/agniveshtm",
-            "followers_url": "https://api.github.com/users/agniveshtm/followers",
-            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-            "repos_url": "https://api.github.com/users/agniveshtm/repos",
-            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-20T11:14:45Z"
     }
   ],
   "releases": [
@@ -9796,9 +8634,9 @@
     "Perl": 438,
     "PowerShell": 12947,
     "Procfile": 88,
-    "Python": 863784,
+    "Python": 869474,
     "Shell": 34404,
-    "TypeScript": 2017794,
-    "Vue": 2199449
+    "TypeScript": 2047620,
+    "Vue": 2214629
   }
 }
