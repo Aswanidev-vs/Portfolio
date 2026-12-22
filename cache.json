@@ -1,5 +1,5 @@
 {
-  "ts": 1797880666567,
+  "ts": 1797903413787,
   "user": {
     "login": "Aswanidev-vs",
     "name": "Aswanidev vs",
@@ -17,7 +17,7 @@
       "description": "A premium, private anime screenshot archive built with Nuxt 4. Preserve moments, organise memories, and revisit frames with collaborative collections.",
       "html_url": "https://github.com/Aswanidev-vs/AnimeArchive",
       "homepage": "https://animearchive-web.wasmer.app/",
-      "pushed_at": "2026-12-21T18:39:01Z",
+      "pushed_at": "2026-12-21T20:57:15Z",
       "created_at": "2026-09-27T05:23:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -30,7 +30,7 @@
       "languages": {
         "edges": [
           {
-            "size": 360363,
+            "size": 368138,
             "node": {
               "name": "Vue",
               "color": "#41b883"
@@ -44,14 +44,14 @@
             }
           },
           {
-            "size": 62599,
+            "size": 63719,
             "node": {
               "name": "TypeScript",
               "color": "#3178c6"
             }
           },
           {
-            "size": 748340,
+            "size": 771089,
             "node": {
               "name": "Python",
               "color": "#3572A5"
@@ -921,7 +921,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Aswanidev-vs",
       "homepage": null,
-      "pushed_at": "2026-12-21T03:48:06Z",
+      "pushed_at": "2026-12-21T20:44:30Z",
       "created_at": "2025-07-06T07:36:50Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -938,7 +938,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Portfolio",
       "homepage": "https://aswanidev-vs.github.io/Portfolio/",
-      "pushed_at": "2026-12-21T09:24:55Z",
+      "pushed_at": "2026-12-21T19:17:47Z",
       "created_at": "2025-09-03T16:31:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -2660,6 +2660,562 @@
     }
   ],
   "activity": [
+    {
+      "id": "24309094692",
+      "type": "IssuesEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "issue": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/94",
+          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/94/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/94/comments",
+          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/94/events",
+          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/94",
+          "id": 7166639635,
+          "node_id": "I_kwDOUtx2Jc8AAAABqyo-Ew",
+          "number": 94,
+          "title": "Add date and time to Activity log entries",
+          "user": {
+            "login": "Aswanidev-vs",
+            "id": 178192591,
+            "node_id": "U_kgDOCp8Azw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Aswanidev-vs",
+            "html_url": "https://github.com/Aswanidev-vs",
+            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [],
+          "state": "open",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2026-12-21T21:05:14Z",
+          "updated_at": "2026-12-21T21:05:14Z",
+          "closed_at": null,
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "## Summary\n\nThe Activity log (`/log`) currently shows only relative timestamps (e.g. \"today\", \"yesterday\", \"3 days ago\"), with the exact date only available as a hover tooltip. Add explicit date and time to each activity entry so uploads, Drive syncs and admin actions can be pinpointed.\n\n## Requirements\n\n- Display a readable date **and time** for each entry in the Activity log (e.g. `21 Dec 2026, 19:40` or `21 Dec 2026 · 19:40`).\n- Keep the existing relative time (`timeAgo`) if useful, but the exact date/time must be visible without hovering.\n- Include a machine-readable `datetime` attribute on the `<time>` element (already present) and keep the full timestamp accessible.\n- Use the viewer's local timezone consistently and tabular figures for alignment.\n- Handle narrow/mobile layouts without overflow (date/time can wrap or stack under the actor/status).\n\n## Acceptance criteria\n\n- Opening `/log` as a signed-in member shows both date and time on every entry (uploads, Drive syncs, admin actions).\n- The date/time is visible on desktop and mobile widths (360px–1280px) without horizontal overflow.\n- Hover tooltip remains accurate and consistent with the displayed local time.\n- No change to activity sorting, filters or pagination.\n",
+          "reactions": {
+            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/94/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/94/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null,
+          "pinned_comment": null
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-21T21:05:15Z"
+    },
+    {
+      "id": "24308222476",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 93,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/93",
+          "id": 5960731707,
+          "number": 93,
+          "head": {
+            "ref": "feature",
+            "sha": "b3a3708fcfd3b94e494865074de13d4a6d8202c5",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "7fd003b3063439955a013060bf93eae5ea17c449",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-21T20:57:15Z"
+    },
+    {
+      "id": "24308064946",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 93,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/93",
+          "id": 5960731707,
+          "number": 93,
+          "head": {
+            "ref": "feature",
+            "sha": "b3a3708fcfd3b94e494865074de13d4a6d8202c5",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "7fd003b3063439955a013060bf93eae5ea17c449",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-21T20:55:51Z"
+    },
+    {
+      "id": "24307422390",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 91,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/91",
+          "id": 5960611739,
+          "number": 91,
+          "head": {
+            "ref": "feature",
+            "sha": "5d61a2c6444a887f24b1ff70176a1cd0fbcda400",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "47ca5ca14ba223ad0a15dff4124899b4ccd19be2",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-21T20:49:56Z"
+    },
+    {
+      "id": "24307254280",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 91,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/91",
+          "id": 5960611739,
+          "number": 91,
+          "head": {
+            "ref": "feature",
+            "sha": "5d61a2c6444a887f24b1ff70176a1cd0fbcda400",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "47ca5ca14ba223ad0a15dff4124899b4ccd19be2",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-21T20:48:22Z"
+    },
+    {
+      "id": "24303287421",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 89,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/89",
+          "id": 5959957626,
+          "number": 89,
+          "head": {
+            "ref": "feature",
+            "sha": "f205b77544d15af1abbb4c44ff5291cdf8d63887",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "1dfbf286a7e44e2ed75311b7892afc13e23a7089",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-21T20:11:45Z"
+    },
+    {
+      "id": "24303026218",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 89,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/89",
+          "id": 5959957626,
+          "number": 89,
+          "head": {
+            "ref": "feature",
+            "sha": "f205b77544d15af1abbb4c44ff5291cdf8d63887",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "1dfbf286a7e44e2ed75311b7892afc13e23a7089",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-21T20:09:20Z"
+    },
+    {
+      "id": "24301643670",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 88,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/88",
+          "id": 5959689235,
+          "number": 88,
+          "head": {
+            "ref": "feature",
+            "sha": "1066f96c7e31f8d648a25e074332d236406f94dd",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "b74efa3c94acb3f9152ec8d8e273215e68e56bd1",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-21T19:56:32Z"
+    },
+    {
+      "id": "24301315411",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 88,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/88",
+          "id": 5959689235,
+          "number": 88,
+          "head": {
+            "ref": "feature",
+            "sha": "1066f96c7e31f8d648a25e074332d236406f94dd",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "b74efa3c94acb3f9152ec8d8e273215e68e56bd1",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-21T19:53:34Z"
+    },
+    {
+      "id": "24299943407",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 87,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/87",
+          "id": 5959445905,
+          "number": 87,
+          "head": {
+            "ref": "feature",
+            "sha": "ff44a3a34b6af06a0f36dbb6cae97710ce09c1e5",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "23ca616c3df06dbb768c0e2745cb746c804a32db",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-21T19:40:42Z"
+    },
+    {
+      "id": "24299757946",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 87,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/87",
+          "id": 5959445905,
+          "number": 87,
+          "head": {
+            "ref": "feature",
+            "sha": "ff44a3a34b6af06a0f36dbb6cae97710ce09c1e5",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "23ca616c3df06dbb768c0e2745cb746c804a32db",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-21T19:38:55Z"
+    },
     {
       "id": "24293361583",
       "type": "PullRequestEvent",
@@ -7489,7 +8045,7 @@
           "milestone": null,
           "comments": 0,
           "created_at": "2026-12-20T09:04:40Z",
-          "updated_at": "2026-12-21T15:54:05Z",
+          "updated_at": "2026-12-21T20:51:56Z",
           "closed_at": null,
           "assignee": {
             "login": "agniveshtm",
@@ -9245,641 +9801,6 @@
       },
       "public": true,
       "created_at": "2026-12-19T16:10:36Z"
-    },
-    {
-      "id": "30606759542",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "repository_id": 1390179877,
-        "push_id": 55321407416,
-        "ref": "refs/heads/feature",
-        "head": "9018d20b6301a5d095708bcc36f8ec9ae6537fb7",
-        "before": "6569b2a11903555f619522109500b2c46b638d6f"
-      },
-      "public": true,
-      "created_at": "2026-12-18T08:40:59Z"
-    },
-    {
-      "id": "30605988208",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "repository_id": 1390179877,
-        "push_id": 55320529961,
-        "ref": "refs/heads/feature",
-        "head": "6569b2a11903555f619522109500b2c46b638d6f",
-        "before": "01ea82f9910e55df2250a2258e1ff8b5bcc2b526"
-      },
-      "public": true,
-      "created_at": "2026-12-18T08:33:16Z"
-    },
-    {
-      "id": "30603433263",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "repository_id": 1390179877,
-        "push_id": 55317994361,
-        "ref": "refs/heads/feature",
-        "head": "01ea82f9910e55df2250a2258e1ff8b5bcc2b526",
-        "before": "11818e358ba23375827af711ae82629158786026"
-      },
-      "public": true,
-      "created_at": "2026-12-18T08:10:59Z"
-    },
-    {
-      "id": "30599032584",
-      "type": "CreateEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "ref": "feature",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/feature",
-        "master_branch": "main",
-        "description": "A premium, private anime screenshot archive built with Nuxt 4. Preserve moments, organise memories, and revisit frames with collaborative collections.",
-        "pusher_type": "user"
-      },
-      "public": true,
-      "created_at": "2026-12-18T07:29:20Z"
-    },
-    {
-      "id": "30573799430",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "repository_id": 1390179877,
-        "push_id": 55315476543,
-        "ref": "refs/heads/feature",
-        "head": "11818e358ba23375827af711ae82629158786026",
-        "before": "86c2139c1f207f23699d4186fd5948b47b0fd045"
-      },
-      "public": true,
-      "created_at": "2026-12-18T07:48:35Z"
-    },
-    {
-      "id": "30566503771",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "repository_id": 1390179877,
-        "push_id": 55229134237,
-        "ref": "refs/heads/feature",
-        "head": "38796915d51a5856937b03a447c87efdd5b0da73",
-        "before": "4e6574ca2551221d788b5a87da005a3f7cb51aed"
-      },
-      "public": true,
-      "created_at": "2026-12-17T18:28:40Z"
-    },
-    {
-      "id": "24009221557",
-      "type": "WatchEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 787076358,
-        "name": "firecrawl/firecrawl",
-        "url": "https://api.github.com/repos/firecrawl/firecrawl"
-      },
-      "payload": {
-        "action": "started"
-      },
-      "public": true,
-      "created_at": "2026-12-18T19:06:24Z",
-      "org": {
-        "id": 135057108,
-        "login": "firecrawl",
-        "gravatar_id": "",
-        "url": "https://api.github.com/orgs/firecrawl",
-        "avatar_url": "https://avatars.githubusercontent.com/u/135057108?"
-      }
-    },
-    {
-      "id": "23999789865",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "merged",
-        "number": 65,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/65",
-          "id": 5911867298,
-          "number": 65,
-          "head": {
-            "ref": "feature",
-            "sha": "9018d20b6301a5d095708bcc36f8ec9ae6537fb7",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "6907849846a76461973779fdd7147727b5c9428d",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-18T17:32:43Z"
-    },
-    {
-      "id": "23999612757",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "opened",
-        "number": 65,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/65",
-          "id": 5911867298,
-          "number": 65,
-          "head": {
-            "ref": "feature",
-            "sha": "9018d20b6301a5d095708bcc36f8ec9ae6537fb7",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "6907849846a76461973779fdd7147727b5c9428d",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-18T17:31:04Z"
-    },
-    {
-      "id": "23999138237",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "labeled",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/64",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/64/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/64/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/64/events",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/64",
-          "id": 7107534438,
-          "node_id": "I_kwDOUtx2Jc8AAAABp6ReZg",
-          "number": 64,
-          "title": "security: add frame-ancestors/X-Frame-Options headers to the Nuxt app",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13533433989,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQhQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/security",
-              "name": "security",
-              "color": "B60205",
-              "default": false,
-              "description": "Security issue",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13533434080,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQ4A",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/needs-validation",
-              "name": "needs-validation",
-              "color": "FBCA04",
-              "default": false,
-              "description": "Needs owner/local validation",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [
-            {
-              "login": "Aswanidev-vs",
-              "id": 178192591,
-              "node_id": "U_kgDOCp8Azw",
-              "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/Aswanidev-vs",
-              "html_url": "https://github.com/Aswanidev-vs",
-              "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-              "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-              "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-              "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-              "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-              "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-              "type": "User",
-              "user_view_type": "public",
-              "site_admin": false
-            }
-          ],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-18T17:26:32Z",
-          "updated_at": "2026-12-20T11:47:01Z",
-          "closed_at": "2026-12-20T11:47:01Z",
-          "assignee": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Summary\r\n\r\nThe Nuxt/Nitro server serves `/settings` and `/gallery` without `Content-Security-Policy: frame-ancestors` or `X-Frame-Options`, and the SPA has no top-frame guard. An attacker page can frame these pages and overlay clicks on state-changing controls (bulk delete, wipe, disconnect, token actions); under default open API permissions several archive mutations require no session cookie.\r\n\r\n## Affected code\r\n\r\n### Trace\r\n- `app/components/gallery/GalleryImageCard.vue:39` (entrypoint, GalleryImageCard.vue selection checkbox): The /gallery page renders per-card selection checkboxes whose change event emits toggle-select; a framing page can steer clicks onto this checkbox, the one-click favourite button (line 30), or the open button (line 8) because the HTML document carries no anti-framing policy.\r\n- `app/pages/gallery.vue:15` (propagation, Gallery selection toolbar Delete button): After a cut is selected, the header Delete button sets confirmBulkDelete = true; ConfirmationDialog (gallery.vue lines 55-62, confirm button at ConfirmationDialog.vue:6) invokes runBulkDelete via @confirm at gallery.vue:61.\r\n- `app/pages/gallery.vue:115` (propagation, runBulkDelete()): runBulkDelete calls api.bulkDeleteScreenshots(ids) with the selected ids; no handler checks window.top/window.self or requires a trusted top-level gesture beyond the click.\r\n- `app/services/api/client.ts:388` (propagation, api.bulkDeleteScreenshots): Builds a JSON POST to /screenshots/bulk_delete/ through request(); the browser sends Origin from the framed app's own origin (htt<local-path> which is in CORS_ALLOWED_ORIGINS defaults at backend/config/settings.py:180-183), so the framed app can call the API normally.\r\n- `app/services/api/http.ts:116` (propagation, request()): request() sends credentials: 'include' and echoes X-CSRFToken from document.cookie (lines 97-109); the archive mutation endpoints are AllowAny under default API_REQUIRE_AUTH=false, so the request does not depend on the session cookie.\r\n- `app/layouts/default.vue:1` (propagation, default layout template): The app shell renders the page with no top-frame check or clickjacking UI isolation; no frame-busting code exists anywhere under app/.\r\n- `nuxt.config.ts:3` (propagation, defineNuxtConfig({...})): The Nuxt config declares no routeRules, Nitro server middleware, or header injection; app.head (lines 44-72) sets only charset/description/viewport meta, a theme script, and font/icon links, so no Content-Security-Policy frame-ancestors or X-Frame-Options is configured for /settings or /gallery.\r\n- `Dockerfile.frontend:14` (propagation, runtime stage CMD): The production container runs node .output/server/index.mjs directly, and docker-compose.yml:52 publishes 3000:3000 with no reverse proxy, so no repository component adds framing headers to the Nuxt HTML responses.\r\n- `backend/archive/views.py:271` (sink, _delete_many()): The anonymous-capable bulk_delete action (line 282) reaches _delete_many and calls remove_image(image), deleting each selected cut plus its files and Drive objects; repository tests confirm anonymous bulk delete and wipe succeed (backend/archive/tests.py:1826, 1878).\r\n### Evidence\r\n- `nuxt.config.ts:3` — defineNuxtConfig object has no routeRules, nitro, or server middleware; the only head entries (lines 44-72) are meta/link/script, so no frame-ancestors or X-Frame-Options response header is configured.\r\n- `Dockerfile.frontend:14` — Runtime CMD is [\"node\", \".output/server/index.mjs\"] with no nginx/proxy or header middleware.\r\n- `docker-compose.yml:52` — web service publishes 3000:3000 directly; no reverse proxy or ingress service exists in Compose.\r\n- `package.json:17` — Dependencies (lines 13-20) list nuxt, vue, vue-router, tailwindcss, lucide, and vue-query only; no security-headers module is installed.\r\n- `app/pages/settings.vue:122` — Single-click Disconnect Google Drive button (@click=\"disconnectGoogle\") POSTs /api/auth/google/disconnect/ via line 749 without a confirmation dialog; Sign out (line 48), token create (line 218), and token revoke (line 302) are similar controls.\r\n- `app/pages/settings.vue:384` — Delete all cuts button (@click=\"wipeArchive\") and Export/Import (lines 329, 354) render in the Data management section (lines 315-391) even when sessionUser is null.\r\n- `app/pages/gallery.vue:115` — Bulk delete confirmation calls api.bulkDeleteScreenshots(ids); the selection Delete button is line 15 and the confirmation handler is line 61.\r\n- `app/components/gallery/GalleryImageCard.vue:30` — Per-card favourite button toggles a cut with one click; selection checkbox is line 39 and open button is line 8.\r\n- `app/components/viewer/ImageViewer.vue:411` — Viewer Delete cut -> Delete flow (lines 200, 218) calls api.deleteScreenshot(id) at line 411.\r\n- `app/layouts/default.vue:1` — Default layout renders the app shell without any window.top/window.self frame check.\r\n- `app/services/api/http.ts:116` — request() sends credentials: 'include' and attaches X-CSRFToken on unsafe methods (lines 97-109).\r\n- `app/services/api/http.ts:21` — Comment documents that with the frontend and API on different sites SameSite=Lax session cookies are withheld from fetch calls, confirming the default Lax session-cookie posture.\r\n- `backend/config/settings.py:68` — Django XFrameOptionsMiddleware protects Django /api and /admin responses only, not the separate Nuxt HTML server on port 3000.\r\n- `backend/config/settings.py:150` — API_REQUIRE_AUTH defaults to false, selecting AllowAny at lines 157-159 for archive endpoints.\r\n- `backend/gdrive/views.py:303` — GoogleDisconnectView requires IsAuthenticated, so that settings action depends on the session cookie; settings.py never overrides SESSION_COOKIE_SAMESITE, leaving Django's default Lax.\r\n- `backend/api_access/views.py:25` — ApiTokenListCreateView requires IsAuthenticated (ApiTokenDetailView line 47 likewise), so token management is session-gated.\r\n- `backend/archive/views.py:282` — bulk_delete action has no explicit permission override and inherits AllowAny; wipe (line 309), toggle_favourite (line 254), and perform_destroy (line 251) likewise.\r\n- `backend/archive/tests.py:1826` — DataManagementTests use an unauthenticated APIClient and successfully POST /api/screenshots/bulk_delete/; the anonymous wipe test is at line 1878.\r\n\r\n## Root cause\r\n\r\nFrontend HTML responses from the Nuxt/Nitro server omit Content-Security-Policy frame-ancestors and X-Frame-Options configuration, and the settings/gallery state-changing SPA controls implement no frame-isolation guard, allowing UI redressing of the archive's own same-origin API calls from an attacker-controlled page.\r\n\r\n## Impact and conditions\r\n\r\nSource-grounded candidate; **not locally confirmed** in this run because no OS-enforced sandbox/promotion harness or deployment observation was available. Verdict remains `needs_validation`; no severity is assigned.\r\n\r\nThe Nuxt/Nitro HTML document serving /settings and /gallery is configured by a nuxt.config.ts with no routeRules, Nitro server middleware, or security-header settings; the runtime image executes Nitro's Node server directly (Dockerfile.frontend:14) and docker-compose.yml publishes port 3000:3000 with no reverse proxy. The SPA layout and page handlers contain no top-frame check, so an attacker page can frame these pages and use transparent overlays to redirect user clicks onto state-changing controls: gallery bulk delete (select -> Delete -> confirm), per-card favourite toggle, viewer delete cut, metadata/collection edits, settings Google Drive Disconnect, Sign out, API token create/revoke, and Data management Export/Import and typed-phrase wipe. Under Compose's default API_REQUIRE_AUTH=false, archive endpoints use AllowAny and repository tests show anonymous bulk delete and wipe succeed, so framed archive mutations execute even from a cross-site frame where Django's default SameSite=Lax session cookie is withheld; session-gated settings actions can complete when the frame is same-site with the app. Actual deployed framing headers and in-frame click completion were not observed because target execution and browser testing are blocked.\r\n\r\n## Validation status / blocker\r\n\r\n**Verdict: needs_validation** (source-grounded; not confirmed).\r\n\r\n- Target execution and browser observation are blocked on this Windows host: it cannot enforce an empty allowlisted environment, disabled external network, read-only target/toolchain mounts, scratch-only writes, and CPU/memory/process/file-size/disk/wall-clock limits, and trusted no-follow scratch promotion is unavailable (empty allowlist, 0-byte limits), so the Nuxt build/server cannot be launched and framed click completion cannot be observed.\r\n- The deployed HTML response headers are not source-visible: any reverse proxy, CDN, or ingress in front of the Nuxt service could add Content-Security-Policy frame-ancestors or X-Frame-Options; Dockerfile.frontend and docker-compose.yml instead run/publish Nitro directly on port 3000, and Nitro's own built-in response headers exist only at runtime.\r\n- Whether session-gated settings controls (Google Drive disconnect, sign out, API token create/revoke) complete inside a frame depends on browser SameSite handling of Django's default Lax session cookie and on whether the framing origin is same-site with the app; no browser run was available. Anonymous-allowed archive mutations (gallery bulk delete/favourite, viewer delete, settings wipe with typed phrase) do not depend on the session cookie under default API_REQUIRE_AUTH=false.\r\n\r\n## Validation plan\r\n\r\n**Bounded local check (requires OS-enforced sandbox):** In an owner-approved OS-enforced sandbox with dummy SQLite data and no external network, build and run the Nuxt server (npm run build; node .output/server/index.mjs) alongside the Django API; (a) fetch /settings and /gallery and record whether Content-Security-Policy (frame-ancestors) or X-Frame-Options is present; (b) serve a fixture page from a second origin/port that frames /gallery, positions transparent overlays to click a card checkbox, the header Delete button, and the confirmation Delete, and assert the dummy image rows are deleted; repeat for one-click favourite toggle and viewer Delete; (c) with a dummy signed-in session in a same-site frame, click Disconnect Google Drive and assert the dummy connection is cleared.\r\n\r\n**Owner-observed deployment check:** Owner observes the deployed /settings and /gallery HTML document response headers (browser DevTools Network or curl -I against the deployed URL) to confirm whether Content-Security-Policy frame-ancestors or X-Frame-Options is present and whether a reverse proxy or ingress in front of the Nuxt service adds it; this is an owner-observed deployment check, not hunter probing.\r\n\r\n## Suggested fix\r\n\r\nConfigure framing isolation for all frontend HTML routes in `nuxt.config.ts` `routeRules` or a Nitro server middleware/plugin: `Content-Security-Policy: frame-ancestors 'none'` and `X-Frame-Options: DENY` (plus `X-Content-Type-Options: nosniff`), and ensure any reverse proxy preserves them. Optionally gate destructive settings controls on an authenticated session as defense-in-depth. Add a browser/header check for `/settings` and `/gallery`.\r\n\r\n## Acceptance criteria\r\n\r\n- [ ] HTML responses for `/settings` and `/gallery` include `frame-ancestors 'none'` and `X-Frame-Options: DENY`.\r\n- [ ] A cross-origin framing fixture cannot load/click the app controls.\r\n- [ ] Deployment docs note reverse proxies must not strip these headers.\r\n\r\n## Fingerprints\r\n\r\n- `nuxt.config.ts:missing-frame-ancestors-settings-gallery`\r\n<!-- aa-fingerprint: nuxt.config.ts:missing-frame-ancestors-settings-gallery -->\r\n",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/64/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/64/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "label": {
-          "id": 13533434080,
-          "node_id": "LA_kwDOUtx2Jc8AAAADJqfQ4A",
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/needs-validation",
-          "name": "needs-validation",
-          "color": "FBCA04",
-          "default": false,
-          "description": "Needs owner/local validation",
-          "archived_at": null,
-          "archived_by": null
-        },
-        "labels": [
-          {
-            "id": 13533433989,
-            "node_id": "LA_kwDOUtx2Jc8AAAADJqfQhQ",
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/security",
-            "name": "security",
-            "color": "B60205",
-            "default": false,
-            "description": "Security issue",
-            "archived_at": null,
-            "archived_by": null
-          },
-          {
-            "id": 13533434080,
-            "node_id": "LA_kwDOUtx2Jc8AAAADJqfQ4A",
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/needs-validation",
-            "name": "needs-validation",
-            "color": "FBCA04",
-            "default": false,
-            "description": "Needs owner/local validation",
-            "archived_at": null,
-            "archived_by": null
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-18T17:26:33Z"
-    },
-    {
-      "id": "23999138019",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/64",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/64/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/64/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/64/events",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/64",
-          "id": 7107534438,
-          "node_id": "I_kwDOUtx2Jc8AAAABp6ReZg",
-          "number": 64,
-          "title": "security: add frame-ancestors/X-Frame-Options headers to the Nuxt app",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13533433989,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQhQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/security",
-              "name": "security",
-              "color": "B60205",
-              "default": false,
-              "description": "Security issue",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13533434080,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQ4A",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/needs-validation",
-              "name": "needs-validation",
-              "color": "FBCA04",
-              "default": false,
-              "description": "Needs owner/local validation",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [
-            {
-              "login": "Aswanidev-vs",
-              "id": 178192591,
-              "node_id": "U_kgDOCp8Azw",
-              "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/Aswanidev-vs",
-              "html_url": "https://github.com/Aswanidev-vs",
-              "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-              "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-              "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-              "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-              "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-              "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-              "type": "User",
-              "user_view_type": "public",
-              "site_admin": false
-            }
-          ],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-18T17:26:32Z",
-          "updated_at": "2026-12-20T11:47:01Z",
-          "closed_at": "2026-12-20T11:47:01Z",
-          "assignee": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Summary\r\n\r\nThe Nuxt/Nitro server serves `/settings` and `/gallery` without `Content-Security-Policy: frame-ancestors` or `X-Frame-Options`, and the SPA has no top-frame guard. An attacker page can frame these pages and overlay clicks on state-changing controls (bulk delete, wipe, disconnect, token actions); under default open API permissions several archive mutations require no session cookie.\r\n\r\n## Affected code\r\n\r\n### Trace\r\n- `app/components/gallery/GalleryImageCard.vue:39` (entrypoint, GalleryImageCard.vue selection checkbox): The /gallery page renders per-card selection checkboxes whose change event emits toggle-select; a framing page can steer clicks onto this checkbox, the one-click favourite button (line 30), or the open button (line 8) because the HTML document carries no anti-framing policy.\r\n- `app/pages/gallery.vue:15` (propagation, Gallery selection toolbar Delete button): After a cut is selected, the header Delete button sets confirmBulkDelete = true; ConfirmationDialog (gallery.vue lines 55-62, confirm button at ConfirmationDialog.vue:6) invokes runBulkDelete via @confirm at gallery.vue:61.\r\n- `app/pages/gallery.vue:115` (propagation, runBulkDelete()): runBulkDelete calls api.bulkDeleteScreenshots(ids) with the selected ids; no handler checks window.top/window.self or requires a trusted top-level gesture beyond the click.\r\n- `app/services/api/client.ts:388` (propagation, api.bulkDeleteScreenshots): Builds a JSON POST to /screenshots/bulk_delete/ through request(); the browser sends Origin from the framed app's own origin (htt<local-path> which is in CORS_ALLOWED_ORIGINS defaults at backend/config/settings.py:180-183), so the framed app can call the API normally.\r\n- `app/services/api/http.ts:116` (propagation, request()): request() sends credentials: 'include' and echoes X-CSRFToken from document.cookie (lines 97-109); the archive mutation endpoints are AllowAny under default API_REQUIRE_AUTH=false, so the request does not depend on the session cookie.\r\n- `app/layouts/default.vue:1` (propagation, default layout template): The app shell renders the page with no top-frame check or clickjacking UI isolation; no frame-busting code exists anywhere under app/.\r\n- `nuxt.config.ts:3` (propagation, defineNuxtConfig({...})): The Nuxt config declares no routeRules, Nitro server middleware, or header injection; app.head (lines 44-72) sets only charset/description/viewport meta, a theme script, and font/icon links, so no Content-Security-Policy frame-ancestors or X-Frame-Options is configured for /settings or /gallery.\r\n- `Dockerfile.frontend:14` (propagation, runtime stage CMD): The production container runs node .output/server/index.mjs directly, and docker-compose.yml:52 publishes 3000:3000 with no reverse proxy, so no repository component adds framing headers to the Nuxt HTML responses.\r\n- `backend/archive/views.py:271` (sink, _delete_many()): The anonymous-capable bulk_delete action (line 282) reaches _delete_many and calls remove_image(image), deleting each selected cut plus its files and Drive objects; repository tests confirm anonymous bulk delete and wipe succeed (backend/archive/tests.py:1826, 1878).\r\n### Evidence\r\n- `nuxt.config.ts:3` — defineNuxtConfig object has no routeRules, nitro, or server middleware; the only head entries (lines 44-72) are meta/link/script, so no frame-ancestors or X-Frame-Options response header is configured.\r\n- `Dockerfile.frontend:14` — Runtime CMD is [\"node\", \".output/server/index.mjs\"] with no nginx/proxy or header middleware.\r\n- `docker-compose.yml:52` — web service publishes 3000:3000 directly; no reverse proxy or ingress service exists in Compose.\r\n- `package.json:17` — Dependencies (lines 13-20) list nuxt, vue, vue-router, tailwindcss, lucide, and vue-query only; no security-headers module is installed.\r\n- `app/pages/settings.vue:122` — Single-click Disconnect Google Drive button (@click=\"disconnectGoogle\") POSTs /api/auth/google/disconnect/ via line 749 without a confirmation dialog; Sign out (line 48), token create (line 218), and token revoke (line 302) are similar controls.\r\n- `app/pages/settings.vue:384` — Delete all cuts button (@click=\"wipeArchive\") and Export/Import (lines 329, 354) render in the Data management section (lines 315-391) even when sessionUser is null.\r\n- `app/pages/gallery.vue:115` — Bulk delete confirmation calls api.bulkDeleteScreenshots(ids); the selection Delete button is line 15 and the confirmation handler is line 61.\r\n- `app/components/gallery/GalleryImageCard.vue:30` — Per-card favourite button toggles a cut with one click; selection checkbox is line 39 and open button is line 8.\r\n- `app/components/viewer/ImageViewer.vue:411` — Viewer Delete cut -> Delete flow (lines 200, 218) calls api.deleteScreenshot(id) at line 411.\r\n- `app/layouts/default.vue:1` — Default layout renders the app shell without any window.top/window.self frame check.\r\n- `app/services/api/http.ts:116` — request() sends credentials: 'include' and attaches X-CSRFToken on unsafe methods (lines 97-109).\r\n- `app/services/api/http.ts:21` — Comment documents that with the frontend and API on different sites SameSite=Lax session cookies are withheld from fetch calls, confirming the default Lax session-cookie posture.\r\n- `backend/config/settings.py:68` — Django XFrameOptionsMiddleware protects Django /api and /admin responses only, not the separate Nuxt HTML server on port 3000.\r\n- `backend/config/settings.py:150` — API_REQUIRE_AUTH defaults to false, selecting AllowAny at lines 157-159 for archive endpoints.\r\n- `backend/gdrive/views.py:303` — GoogleDisconnectView requires IsAuthenticated, so that settings action depends on the session cookie; settings.py never overrides SESSION_COOKIE_SAMESITE, leaving Django's default Lax.\r\n- `backend/api_access/views.py:25` — ApiTokenListCreateView requires IsAuthenticated (ApiTokenDetailView line 47 likewise), so token management is session-gated.\r\n- `backend/archive/views.py:282` — bulk_delete action has no explicit permission override and inherits AllowAny; wipe (line 309), toggle_favourite (line 254), and perform_destroy (line 251) likewise.\r\n- `backend/archive/tests.py:1826` — DataManagementTests use an unauthenticated APIClient and successfully POST /api/screenshots/bulk_delete/; the anonymous wipe test is at line 1878.\r\n\r\n## Root cause\r\n\r\nFrontend HTML responses from the Nuxt/Nitro server omit Content-Security-Policy frame-ancestors and X-Frame-Options configuration, and the settings/gallery state-changing SPA controls implement no frame-isolation guard, allowing UI redressing of the archive's own same-origin API calls from an attacker-controlled page.\r\n\r\n## Impact and conditions\r\n\r\nSource-grounded candidate; **not locally confirmed** in this run because no OS-enforced sandbox/promotion harness or deployment observation was available. Verdict remains `needs_validation`; no severity is assigned.\r\n\r\nThe Nuxt/Nitro HTML document serving /settings and /gallery is configured by a nuxt.config.ts with no routeRules, Nitro server middleware, or security-header settings; the runtime image executes Nitro's Node server directly (Dockerfile.frontend:14) and docker-compose.yml publishes port 3000:3000 with no reverse proxy. The SPA layout and page handlers contain no top-frame check, so an attacker page can frame these pages and use transparent overlays to redirect user clicks onto state-changing controls: gallery bulk delete (select -> Delete -> confirm), per-card favourite toggle, viewer delete cut, metadata/collection edits, settings Google Drive Disconnect, Sign out, API token create/revoke, and Data management Export/Import and typed-phrase wipe. Under Compose's default API_REQUIRE_AUTH=false, archive endpoints use AllowAny and repository tests show anonymous bulk delete and wipe succeed, so framed archive mutations execute even from a cross-site frame where Django's default SameSite=Lax session cookie is withheld; session-gated settings actions can complete when the frame is same-site with the app. Actual deployed framing headers and in-frame click completion were not observed because target execution and browser testing are blocked.\r\n\r\n## Validation status / blocker\r\n\r\n**Verdict: needs_validation** (source-grounded; not confirmed).\r\n\r\n- Target execution and browser observation are blocked on this Windows host: it cannot enforce an empty allowlisted environment, disabled external network, read-only target/toolchain mounts, scratch-only writes, and CPU/memory/process/file-size/disk/wall-clock limits, and trusted no-follow scratch promotion is unavailable (empty allowlist, 0-byte limits), so the Nuxt build/server cannot be launched and framed click completion cannot be observed.\r\n- The deployed HTML response headers are not source-visible: any reverse proxy, CDN, or ingress in front of the Nuxt service could add Content-Security-Policy frame-ancestors or X-Frame-Options; Dockerfile.frontend and docker-compose.yml instead run/publish Nitro directly on port 3000, and Nitro's own built-in response headers exist only at runtime.\r\n- Whether session-gated settings controls (Google Drive disconnect, sign out, API token create/revoke) complete inside a frame depends on browser SameSite handling of Django's default Lax session cookie and on whether the framing origin is same-site with the app; no browser run was available. Anonymous-allowed archive mutations (gallery bulk delete/favourite, viewer delete, settings wipe with typed phrase) do not depend on the session cookie under default API_REQUIRE_AUTH=false.\r\n\r\n## Validation plan\r\n\r\n**Bounded local check (requires OS-enforced sandbox):** In an owner-approved OS-enforced sandbox with dummy SQLite data and no external network, build and run the Nuxt server (npm run build; node .output/server/index.mjs) alongside the Django API; (a) fetch /settings and /gallery and record whether Content-Security-Policy (frame-ancestors) or X-Frame-Options is present; (b) serve a fixture page from a second origin/port that frames /gallery, positions transparent overlays to click a card checkbox, the header Delete button, and the confirmation Delete, and assert the dummy image rows are deleted; repeat for one-click favourite toggle and viewer Delete; (c) with a dummy signed-in session in a same-site frame, click Disconnect Google Drive and assert the dummy connection is cleared.\r\n\r\n**Owner-observed deployment check:** Owner observes the deployed /settings and /gallery HTML document response headers (browser DevTools Network or curl -I against the deployed URL) to confirm whether Content-Security-Policy frame-ancestors or X-Frame-Options is present and whether a reverse proxy or ingress in front of the Nuxt service adds it; this is an owner-observed deployment check, not hunter probing.\r\n\r\n## Suggested fix\r\n\r\nConfigure framing isolation for all frontend HTML routes in `nuxt.config.ts` `routeRules` or a Nitro server middleware/plugin: `Content-Security-Policy: frame-ancestors 'none'` and `X-Frame-Options: DENY` (plus `X-Content-Type-Options: nosniff`), and ensure any reverse proxy preserves them. Optionally gate destructive settings controls on an authenticated session as defense-in-depth. Add a browser/header check for `/settings` and `/gallery`.\r\n\r\n## Acceptance criteria\r\n\r\n- [ ] HTML responses for `/settings` and `/gallery` include `frame-ancestors 'none'` and `X-Frame-Options: DENY`.\r\n- [ ] A cross-origin framing fixture cannot load/click the app controls.\r\n- [ ] Deployment docs note reverse proxies must not strip these headers.\r\n\r\n## Fingerprints\r\n\r\n- `nuxt.config.ts:missing-frame-ancestors-settings-gallery`\r\n<!-- aa-fingerprint: nuxt.config.ts:missing-frame-ancestors-settings-gallery -->\r\n",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/64/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/64/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-18T17:26:33Z"
     }
   ],
   "releases": [
@@ -9978,9 +9899,9 @@
     "Perl": 438,
     "PowerShell": 12947,
     "Procfile": 88,
-    "Python": 786244,
+    "Python": 808993,
     "Shell": 34404,
-    "TypeScript": 2012050,
-    "Vue": 2151252
+    "TypeScript": 2013170,
+    "Vue": 2159027
   }
 }
