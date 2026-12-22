@@ -1,5 +1,5 @@
 {
-  "ts": 1797903413787,
+  "ts": 1797926151803,
   "user": {
     "login": "Aswanidev-vs",
     "name": "Aswanidev vs",
@@ -17,7 +17,7 @@
       "description": "A premium, private anime screenshot archive built with Nuxt 4. Preserve moments, organise memories, and revisit frames with collaborative collections.",
       "html_url": "https://github.com/Aswanidev-vs/AnimeArchive",
       "homepage": "https://animearchive-web.wasmer.app/",
-      "pushed_at": "2026-12-21T20:57:15Z",
+      "pushed_at": "2026-12-22T07:46:13Z",
       "created_at": "2026-09-27T05:23:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -30,28 +30,28 @@
       "languages": {
         "edges": [
           {
-            "size": 368138,
+            "size": 408560,
             "node": {
               "name": "Vue",
               "color": "#41b883"
             }
           },
           {
-            "size": 13575,
+            "size": 13729,
             "node": {
               "name": "CSS",
               "color": "#663399"
             }
           },
           {
-            "size": 63719,
+            "size": 68343,
             "node": {
               "name": "TypeScript",
               "color": "#3178c6"
             }
           },
           {
-            "size": 771089,
+            "size": 825880,
             "node": {
               "name": "Python",
               "color": "#3572A5"
@@ -921,7 +921,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Aswanidev-vs",
       "homepage": null,
-      "pushed_at": "2026-12-21T20:44:30Z",
+      "pushed_at": "2026-12-22T05:22:42Z",
       "created_at": "2025-07-06T07:36:50Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -938,7 +938,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Portfolio",
       "homepage": "https://aswanidev-vs.github.io/Portfolio/",
-      "pushed_at": "2026-12-21T19:17:47Z",
+      "pushed_at": "2026-12-22T01:36:55Z",
       "created_at": "2025-09-03T16:31:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -2661,6 +2661,900 @@
   ],
   "activity": [
     {
+      "id": "24370601962",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 99,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/99",
+          "id": 5970138172,
+          "number": 99,
+          "head": {
+            "ref": "feature",
+            "sha": "8b6ec321c0e25ba8321d32de59a3bcef07bdbc0d",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "b83f7672a3bfdd0d4200e4adbcf90674f73300a0",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-22T07:46:13Z"
+    },
+    {
+      "id": "24370601196",
+      "type": "IssuesEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "closed",
+        "issue": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/96",
+          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/96/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/96/comments",
+          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/96/events",
+          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/96",
+          "id": 7177315484,
+          "node_id": "I_kwDOUtx2Jc8AAAABq80knA",
+          "number": 96,
+          "title": "Auto-fill episode titles from Jikan (with AniList fallback)",
+          "user": {
+            "login": "agniveshtm",
+            "id": 192241934,
+            "node_id": "U_kgDOC3VhDg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/agniveshtm",
+            "html_url": "https://github.com/agniveshtm",
+            "followers_url": "https://api.github.com/users/agniveshtm/followers",
+            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
+            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
+            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
+            "repos_url": "https://api.github.com/users/agniveshtm/repos",
+            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [],
+          "state": "closed",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2026-12-22T07:07:48Z",
+          "updated_at": "2026-12-22T07:46:14Z",
+          "closed_at": "2026-12-22T07:46:14Z",
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "## Summary\n\nAdd automatic episode-title lookup so uploaders don't have to type the \"Episode title\" field by hand. Use **Jikan v4 (MyAnimeList)** as the primary source because it has the complete episode library; use AniList `streamingEpisodes` only as a secondary fallback.\n\n## Context\n\n- The upload modal (`app/pages/upload.vue`) and viewer editor (`app/components/viewer/ImageViewer.vue`) already collect `Season`, `Episode`, and optional `Episode title`.\n- Series autocomplete already queries AniList GraphQL (`app/services/anilist.ts`) and returns the AniList `id` in `AnimeSeriesSuggestion`.\n- AniList `streamingEpisodes` only reflects streaming-site listings (e.g. Crunchyroll), so coverage is incomplete — many series/episodes have no entries. Jikan/MAL covers the full episode list.\n- Right now the episode title must be typed manually per cut.\n\n## Proposed sources\n\n1. **Jikan v4** (primary)\n   - `GET https://api.jikan.moe/v4/anime/{mal_id}/episodes` (paginated).\n   - Resolve `mal_id` by adding `idMal` to the existing AniList search/media query; if `idMal` is missing, look up Jikan by title search (`GET https://api.jikan.moe/v4/anime?q=...`) as a best-effort match.\n   - Free, no API key; respect rate limits (~3 req/s, 60 req/min).\n   - Returns episode `title`, `aired`, etc. for the full episode list.\n\n2. **AniList GraphQL `Media.streamingEpisodes`** (secondary fallback)\n   - Add `streamingEpisodes { title site url }` to a media lookup by AniList id.\n   - Titles come as e.g. `Episode 1 - To You, 2,000 Years in the Future - The Fall of Zhiganshina (1)`; parse the leading episode number and strip it for the display title.\n   - Only used when Jikan has no title for the requested episode.\n\n3. **Manual entry** (always-available fallback)\n   - The \"Episode title\" field stays a normal editable text input at all times.\n   - If lookup fails, is rate-limited, or no episode title is found in either API, show a subtle \"No episode title found — enter it manually\" hint and let the uploader type it themselves.\n   - Never block upload because a title could not be resolved; a title is optional.\n\n## Suggested UX\n\n- When a series suggestion is selected and the episode number changes, fetch the matching title and show it as a prefilled/suggested value in the \"Episode title\" field.\n- Never overwrite a manually edited title without confirmation; keep the field optional and editable.\n- Provide a clear manual-entry fallback state whenever no title is returned (lookup miss, API failure, offline/rate limit) so the uploader can always type the title themselves.\n- Cache lookups per `(series, season)` so switching between cuts/episodes doesn't refetch, and throttle Jikan requests to stay within its rate limits.\n- Fail soft: if both APIs fail or the episode isn't found, leave the field untouched (same philosophy as series autocomplete).\n\n## Acceptance criteria\n\n- [ ] Selecting an AniList series + episode number resolves the episode title from Jikan via `idMal` when available.\n- [ ] Falls back to title-based Jikan search when `idMal` is missing, and to AniList `streamingEpisodes` when Jikan lacks the episode title.\n- [ ] Episode titles are parsed/matched by episode number (incl. AniList `Episode N - Title` format).\n- [ ] Manual edits are preserved; lookup failures are non-blocking and visible as a subtle hint, not an error.\n- [ ] Manual entry fallback works when lookup returns nothing or fails: field remains editable, upload is never blocked, and a subtle \"enter it manually\" hint is shown.\n- [ ] Requests are cached client-side and rate-limit friendly (Jikan ~3 req/s).\n- [ ] Tests cover parsing/selection and fallback behavior (backend client tests if lookup moves server-side).\n",
+          "reactions": {
+            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/96/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/96/timeline",
+          "performed_via_github_app": null,
+          "state_reason": "completed",
+          "pinned_comment": null
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-22T07:46:15Z"
+    },
+    {
+      "id": "24369034431",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 99,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/99",
+          "id": 5970138172,
+          "number": 99,
+          "head": {
+            "ref": "feature",
+            "sha": "8b6ec321c0e25ba8321d32de59a3bcef07bdbc0d",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "b83f7672a3bfdd0d4200e4adbcf90674f73300a0",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-22T07:31:47Z"
+    },
+    {
+      "id": "24368721290",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "closed",
+        "number": 97,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/97",
+          "id": 5969976067,
+          "number": 97,
+          "head": {
+            "ref": "feat/episode-browser",
+            "sha": "836f34db065e960f9fc13028542fcfaab5643a2b",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "b83f7672a3bfdd0d4200e4adbcf90674f73300a0",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-22T07:24:05Z"
+    },
+    {
+      "id": "24368718731",
+      "type": "IssueCommentEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "created",
+        "issue": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/97",
+          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/97/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/97/comments",
+          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/97/events",
+          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/pull/97",
+          "id": 7177599927,
+          "node_id": "PR_kwDOUtx2Jc8AAAABY9abAw",
+          "number": 97,
+          "title": "feat(anime): replace episode list with capsule browser modal",
+          "user": {
+            "login": "Aswanidev-vs",
+            "id": 178192591,
+            "node_id": "U_kgDOCp8Azw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Aswanidev-vs",
+            "html_url": "https://github.com/Aswanidev-vs",
+            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [
+            {
+              "id": 13450002347,
+              "node_id": "LA_kwDOUtx2Jc8AAAADIa6_qw",
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/size:L",
+              "name": "size:L",
+              "color": "bfd4f2",
+              "default": false,
+              "description": "This PR changes 100-499 lines, ignoring generated files",
+              "archived_at": null,
+              "archived_by": null
+            }
+          ],
+          "state": "closed",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 5,
+          "created_at": "2026-12-22T07:22:04Z",
+          "updated_at": "2026-12-22T07:28:57Z",
+          "closed_at": "2026-12-22T07:28:53Z",
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "draft": false,
+          "pull_request": {
+            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/97",
+            "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/pull/97",
+            "diff_url": "https://github.com/Aswanidev-vs/AnimeArchive/pull/97.diff",
+            "patch_url": "https://github.com/Aswanidev-vs/AnimeArchive/pull/97.patch",
+            "merged_at": null
+          },
+          "body": "## **User description**\n## Summary\n\nCollapses the duplicated Reels chip row and full Episodes list on the anime detail page into one compact Episodes capsule + paginated episode browser modal, so long-running series no longer bloat the page.\n\n## Changes\n\n- Replace the Reels filter row and the full Episodes list with an Episodes capsule showing the total count and, when filtered, the active episode code/title (truncated).\n- Add an Episodes `AppModal` browser with:\n  - Search by episode number/code or title (`5`, `e5`, `ep5`, `episode 5`, `s1 e5` match the exact episode).\n  - 2-column responsive tile grid (auto-fill) with episode code, title, cut count, active check marker, and signed-in edit/delete actions.\n  - Fixed footer pagination (Previous / page x of y / Next, 12 per page) plus result range; page resets on search.\n  - `All cuts` action to clear the episode filter and close.\n- Selecting a tile filters the series cuts as before and closes the modal; reopening jumps to the page containing the active episode.\n- Edit/delete close the browser before opening the form/confirmation; existing episode management behavior preserved.\n- Remove now-unused reels/list CSS; keep Night Desk tokens, 44px touch targets, responsive wrapping and focus styles.\n\n## Testing\n\n- `bun run typecheck` -> clean\n- Playwright at 1280px and 360px with 150 episodes and long titles:\n  - Capsule renders `Episodes 150`, zero legacy rows/reels, 0 overflow\n  - Modal shows 12 tiles, `1–12 of 150 episodes`, `1 / 13`; Next/Previous move to page 2 (`S01 · E13`)\n  - Search `E5` returns exactly 1 tile; selecting filters cuts (`5 shown`) and capsule shows `S01 · E05 — title` truncated\n  - Reopen shows active tile; `All cuts` clears filter; 0 page errors\n\n\n___\n\n## **CodeAnt-AI Description**\n**Replace duplicated episode rows with a compact capsule and searchable browser modal on the anime detail page**\n\n### What Changed\n- Removed the Reels chip row and full Episodes list that each rendered every episode on the anime detail page\n- Added an Episodes capsule showing the total count and, when filtered, the active episode code and title\n- Clicking the capsule opens a browser with search by episode number, code, or title, 12 episodes per page, and Previous/Next paging\n- Selecting an episode tile filters the series cuts and closes the browser; All cuts clears the filter, and reopening jumps to the active episode\n- Signed-in users can edit or delete episodes from browser tiles, with the browser closing before the edit form or delete confirmation opens\n\n### Impact\n`✅ Shorter anime detail pages for long-running series`\n`✅ Faster episode lookup without scrolling a full episode list`\n`✅ Clearer view of the currently filtered episode`\n<details><summary><strong>💡 Usage Guide</strong></summary>\n\n### Checking Your Pull Request\nEvery time you make a pull request, our system automatically looks through it. We check for security issues, mistakes in how you're setting up your infrastructure, and common code problems. We do this to make sure your changes are solid and won't cause any trouble later.\n\n### Talking to CodeAnt AI\nGot a question or need a hand with something in your pull request? You can easily get in touch with CodeAnt AI right here. Just type the following in a comment on your pull request, and replace \"Your question here\" with whatever you want to ask:\n<pre>\n<code>@codeant-ai ask: Your question here</code>\n</pre>\nThis lets you have a chat with CodeAnt AI about your pull request, making it easier to understand and improve your code.\n\n#### Example\n<pre>\n<code>@codeant-ai ask: Can you suggest a safer alternative to storing this secret?</code>\n</pre>\n\n### Preserve Org Learnings with CodeAnt\nYou can record team preferences so CodeAnt AI applies them in future reviews. Reply directly to the specific CodeAnt AI suggestion (in the same thread) and replace \"Your feedback here\" with your input:\n<pre>\n<code>@codeant-ai: Your feedback here</code>\n</pre>\nThis helps CodeAnt AI learn and adapt to your team's coding style and standards.\n\n#### Example\n<pre>\n<code>@codeant-ai: Do not flag unused imports.</code>\n</pre>\n\n### Retrigger review\nAsk CodeAnt AI to review the PR again, by typing:\n<pre>\n<code>@codeant-ai: review</code>\n</pre>\n\n### Check Your Repository Health\nTo analyze the health of your code repository, visit our dashboard at [https://app.codeant.ai](https://app.codeant.ai). This tool helps you identify potential issues and areas for improvement in your codebase, ensuring your repository maintains high standards of code health.\n\n</details>\n",
+          "reactions": {
+            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/97/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/97/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null
+        },
+        "comment": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/comments/7941398049",
+          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/pull/97#issuecomment-7941398049",
+          "issue_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/97",
+          "id": 7941398049,
+          "node_id": "IC_kwDOUtx2Jc8AAAAB2VgeIQ",
+          "user": {
+            "login": "Aswanidev-vs",
+            "id": 178192591,
+            "node_id": "U_kgDOCp8Azw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Aswanidev-vs",
+            "html_url": "https://github.com/Aswanidev-vs",
+            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "created_at": "2026-12-22T07:28:52Z",
+          "updated_at": "2026-12-22T07:28:52Z",
+          "body": "Folded into the feature branch; reopening the same change as a PR from feature.",
+          "reactions": {
+            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/comments/7941398049/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "performed_via_github_app": null,
+          "minimized": null
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-22T07:28:52Z"
+    },
+    {
+      "id": "24367996663",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 97,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/97",
+          "id": 5969976067,
+          "number": 97,
+          "head": {
+            "ref": "feat/episode-browser",
+            "sha": "836f34db065e960f9fc13028542fcfaab5643a2b",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "b83f7672a3bfdd0d4200e4adbcf90674f73300a0",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-22T07:22:04Z"
+    },
+    {
+      "id": "24363575956",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 95,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/95",
+          "id": 5968853926,
+          "number": 95,
+          "head": {
+            "ref": "feature",
+            "sha": "cddaae77037592177ab5d9d96ace2adec03a323f",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "6c77238b966ba88f3a395af6e85c6a02f7e9804e",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-22T06:38:56Z"
+    },
+    {
+      "id": "24363575439",
+      "type": "IssuesEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "closed",
+        "issue": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/94",
+          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/94/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/94/comments",
+          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/94/events",
+          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/94",
+          "id": 7166639635,
+          "node_id": "I_kwDOUtx2Jc8AAAABqyo-Ew",
+          "number": 94,
+          "title": "Add date and time to Activity log entries",
+          "user": {
+            "login": "Aswanidev-vs",
+            "id": 178192591,
+            "node_id": "U_kgDOCp8Azw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Aswanidev-vs",
+            "html_url": "https://github.com/Aswanidev-vs",
+            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [],
+          "state": "closed",
+          "locked": false,
+          "assignees": [
+            {
+              "login": "Aswanidev-vs",
+              "id": 178192591,
+              "node_id": "U_kgDOCp8Azw",
+              "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/Aswanidev-vs",
+              "html_url": "https://github.com/Aswanidev-vs",
+              "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+              "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+              "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+              "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+              "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+              "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+              "type": "User",
+              "user_view_type": "public",
+              "site_admin": false
+            }
+          ],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2026-12-21T21:05:14Z",
+          "updated_at": "2026-12-22T06:38:57Z",
+          "closed_at": "2026-12-22T06:38:57Z",
+          "assignee": {
+            "login": "Aswanidev-vs",
+            "id": 178192591,
+            "node_id": "U_kgDOCp8Azw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Aswanidev-vs",
+            "html_url": "https://github.com/Aswanidev-vs",
+            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "## Summary\n\nThe Activity log (`/log`) currently shows only relative timestamps (e.g. \"today\", \"yesterday\", \"3 days ago\"), with the exact date only available as a hover tooltip. Add explicit date and time to each activity entry so uploads, Drive syncs and admin actions can be pinpointed.\n\n## Requirements\n\n- Display a readable date **and time** for each entry in the Activity log (e.g. `21 Dec 2026, 19:40` or `21 Dec 2026 · 19:40`).\n- Keep the existing relative time (`timeAgo`) if useful, but the exact date/time must be visible without hovering.\n- Include a machine-readable `datetime` attribute on the `<time>` element (already present) and keep the full timestamp accessible.\n- Use the viewer's local timezone consistently and tabular figures for alignment.\n- Handle narrow/mobile layouts without overflow (date/time can wrap or stack under the actor/status).\n\n## Acceptance criteria\n\n- Opening `/log` as a signed-in member shows both date and time on every entry (uploads, Drive syncs, admin actions).\n- The date/time is visible on desktop and mobile widths (360px–1280px) without horizontal overflow.\n- Hover tooltip remains accurate and consistent with the displayed local time.\n- No change to activity sorting, filters or pagination.\n",
+          "reactions": {
+            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/94/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/94/timeline",
+          "performed_via_github_app": null,
+          "state_reason": "completed",
+          "pinned_comment": null
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-22T06:38:58Z"
+    },
+    {
+      "id": "30932245242",
+      "type": "CreateEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "ref": "fix/security-60-64",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/fix/security-60-64",
+        "master_branch": "main",
+        "description": "A premium, private anime screenshot archive built with Nuxt 4. Preserve moments, organise memories, and revisit frames with collaborative collections.",
+        "pusher_type": "user"
+      },
+      "public": true,
+      "created_at": "2026-12-20T11:41:02Z"
+    },
+    {
+      "id": "24360900604",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 95,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/95",
+          "id": 5968853926,
+          "number": 95,
+          "head": {
+            "ref": "feature",
+            "sha": "cddaae77037592177ab5d9d96ace2adec03a323f",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "6c77238b966ba88f3a395af6e85c6a02f7e9804e",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-22T06:12:08Z"
+    },
+    {
+      "id": "24351344425",
+      "type": "IssuesEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "assigned",
+        "issue": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/94",
+          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/94/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/94/comments",
+          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/94/events",
+          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/94",
+          "id": 7166639635,
+          "node_id": "I_kwDOUtx2Jc8AAAABqyo-Ew",
+          "number": 94,
+          "title": "Add date and time to Activity log entries",
+          "user": {
+            "login": "Aswanidev-vs",
+            "id": 178192591,
+            "node_id": "U_kgDOCp8Azw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Aswanidev-vs",
+            "html_url": "https://github.com/Aswanidev-vs",
+            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [],
+          "state": "closed",
+          "locked": false,
+          "assignees": [
+            {
+              "login": "Aswanidev-vs",
+              "id": 178192591,
+              "node_id": "U_kgDOCp8Azw",
+              "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/Aswanidev-vs",
+              "html_url": "https://github.com/Aswanidev-vs",
+              "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+              "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+              "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+              "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+              "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+              "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+              "type": "User",
+              "user_view_type": "public",
+              "site_admin": false
+            }
+          ],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2026-12-21T21:05:14Z",
+          "updated_at": "2026-12-22T06:38:57Z",
+          "closed_at": "2026-12-22T06:38:57Z",
+          "assignee": {
+            "login": "Aswanidev-vs",
+            "id": 178192591,
+            "node_id": "U_kgDOCp8Azw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Aswanidev-vs",
+            "html_url": "https://github.com/Aswanidev-vs",
+            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "## Summary\n\nThe Activity log (`/log`) currently shows only relative timestamps (e.g. \"today\", \"yesterday\", \"3 days ago\"), with the exact date only available as a hover tooltip. Add explicit date and time to each activity entry so uploads, Drive syncs and admin actions can be pinpointed.\n\n## Requirements\n\n- Display a readable date **and time** for each entry in the Activity log (e.g. `21 Dec 2026, 19:40` or `21 Dec 2026 · 19:40`).\n- Keep the existing relative time (`timeAgo`) if useful, but the exact date/time must be visible without hovering.\n- Include a machine-readable `datetime` attribute on the `<time>` element (already present) and keep the full timestamp accessible.\n- Use the viewer's local timezone consistently and tabular figures for alignment.\n- Handle narrow/mobile layouts without overflow (date/time can wrap or stack under the actor/status).\n\n## Acceptance criteria\n\n- Opening `/log` as a signed-in member shows both date and time on every entry (uploads, Drive syncs, admin actions).\n- The date/time is visible on desktop and mobile widths (360px–1280px) without horizontal overflow.\n- Hover tooltip remains accurate and consistent with the displayed local time.\n- No change to activity sorting, filters or pagination.\n",
+          "reactions": {
+            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/94/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/94/timeline",
+          "performed_via_github_app": null,
+          "state_reason": "completed",
+          "pinned_comment": null
+        },
+        "assignee": {
+          "login": "Aswanidev-vs",
+          "id": 178192591,
+          "node_id": "U_kgDOCp8Azw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Aswanidev-vs",
+          "html_url": "https://github.com/Aswanidev-vs",
+          "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+          "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+          "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+          "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+          "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "assignees": [
+          {
+            "login": "Aswanidev-vs",
+            "id": 178192591,
+            "node_id": "U_kgDOCp8Azw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Aswanidev-vs",
+            "html_url": "https://github.com/Aswanidev-vs",
+            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          }
+        ]
+      },
+      "public": true,
+      "created_at": "2026-12-22T04:26:09Z"
+    },
+    {
+      "id": "30912321897",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "repository_id": 1390179877,
+        "push_id": 55796868394,
+        "ref": "refs/heads/main",
+        "head": "53f51c0bd376d91a116f4efbd9014e14d8650c1e",
+        "before": "7c213be208d7e05f91ce3fca68acdafe5aafa6c6"
+      },
+      "public": true,
+      "created_at": "2026-12-21T16:21:13Z"
+    },
+    {
       "id": "24309094692",
       "type": "IssuesEvent",
       "actor": {
@@ -2711,15 +3605,57 @@
             "site_admin": false
           },
           "labels": [],
-          "state": "open",
+          "state": "closed",
           "locked": false,
-          "assignees": [],
+          "assignees": [
+            {
+              "login": "Aswanidev-vs",
+              "id": 178192591,
+              "node_id": "U_kgDOCp8Azw",
+              "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/Aswanidev-vs",
+              "html_url": "https://github.com/Aswanidev-vs",
+              "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+              "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+              "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+              "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+              "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+              "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+              "type": "User",
+              "user_view_type": "public",
+              "site_admin": false
+            }
+          ],
           "milestone": null,
           "comments": 0,
           "created_at": "2026-12-21T21:05:14Z",
-          "updated_at": "2026-12-21T21:05:14Z",
-          "closed_at": null,
-          "assignee": null,
+          "updated_at": "2026-12-22T06:38:57Z",
+          "closed_at": "2026-12-22T06:38:57Z",
+          "assignee": {
+            "login": "Aswanidev-vs",
+            "id": 178192591,
+            "node_id": "U_kgDOCp8Azw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Aswanidev-vs",
+            "html_url": "https://github.com/Aswanidev-vs",
+            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
           "issue_field_values": [],
           "type": null,
           "active_lock_reason": null,
@@ -2749,7 +3685,7 @@
           },
           "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/94/timeline",
           "performed_via_github_app": null,
-          "state_reason": null,
+          "state_reason": "completed",
           "pinned_comment": null
         }
       },
@@ -8017,7 +8953,7 @@
               "archived_by": null
             }
           ],
-          "state": "open",
+          "state": "closed",
           "locked": false,
           "assignees": [
             {
@@ -8045,8 +8981,8 @@
           "milestone": null,
           "comments": 0,
           "created_at": "2026-12-20T09:04:40Z",
-          "updated_at": "2026-12-21T20:51:56Z",
-          "closed_at": null,
+          "updated_at": "2026-12-22T06:28:04Z",
+          "closed_at": "2026-12-22T06:28:04Z",
           "assignee": {
             "login": "agniveshtm",
             "id": 192241934,
@@ -8097,7 +9033,7 @@
           },
           "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/70/timeline",
           "performed_via_github_app": null,
-          "state_reason": null,
+          "state_reason": "completed",
           "pinned_comment": null
         },
         "assignee": {
@@ -8762,1045 +9698,6 @@
       },
       "public": true,
       "created_at": "2026-12-20T11:14:45Z"
-    },
-    {
-      "id": "24143981225",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "assigned",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/56",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/56/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/56/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/56/events",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/56",
-          "id": 7107529367,
-          "node_id": "I_kwDOUtx2Jc8AAAABp6RKlw",
-          "number": 56,
-          "title": "security: require explicit expiry on Drive preview signatures and remove legacy expiry bypass",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13533433989,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQhQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/security",
-              "name": "security",
-              "color": "B60205",
-              "default": false,
-              "description": "Security issue",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13533434080,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQ4A",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/needs-validation",
-              "name": "needs-validation",
-              "color": "FBCA04",
-              "default": false,
-              "description": "Needs owner/local validation",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [
-            {
-              "login": "agniveshtm",
-              "id": 192241934,
-              "node_id": "U_kgDOC3VhDg",
-              "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/agniveshtm",
-              "html_url": "https://github.com/agniveshtm",
-              "followers_url": "https://api.github.com/users/agniveshtm/followers",
-              "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-              "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-              "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-              "repos_url": "https://api.github.com/users/agniveshtm/repos",
-              "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-              "type": "User",
-              "user_view_type": "public",
-              "site_admin": false
-            }
-          ],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-18T17:26:15Z",
-          "updated_at": "2026-12-21T12:08:38Z",
-          "closed_at": "2026-12-21T12:08:38Z",
-          "assignee": {
-            "login": "agniveshtm",
-            "id": 192241934,
-            "node_id": "U_kgDOC3VhDg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/agniveshtm",
-            "html_url": "https://github.com/agniveshtm",
-            "followers_url": "https://api.github.com/users/agniveshtm/followers",
-            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-            "repos_url": "https://api.github.com/users/agniveshtm/repos",
-            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Summary\r\n\r\nCurrent preview signatures are plain `Signer` tokens over `file_id:expires` using the same salt and separator as the legacy `TimestampSigner` path. When a client omits the `exp` query parameter, the legacy verifier decodes the decimal expiry as a base62 timestamp; current tokens therefore verify indefinitely instead of expiring.\r\n\r\n## Affected code\r\n\r\n### Trace\r\n- `backend/gdrive/views.py:459` (entrypoint, DriveFilePreviewView.get): Reads exp via request.query_params.get('exp'); when a request supplies only sig (or strips exp from a previously issued URL), expires_param is None and line 463 selects the legacy verify_drive_preview call at line 464 instead of the explicit-exp branch at line 465.\r\n- `backend/gdrive/services.py:139` (propagation, sign_drive_preview): Mints the token with signing.Signer(salt='gdrive.preview').sign(f'{google_file_id}:{expires}'), producing 'file_id:expires:hmac' with the same salt and separator as TimestampSigner and no format marker.\r\n- `backend/gdrive/services.py:149` (propagation, verify_drive_preview): With expires_at=None, calls signing.TimestampSigner(salt='gdrive.preview').unsign(token, max_age=60*60*24). In pinned Django 6.1.4, Signer.unsign validates the HMAC over 'file_id:expires', then TimestampSigner splits at the last ':' and base62-decodes the decimal expiry as a timestamp, yielding a far-future timestamp whose age is negative so max_age passes.\r\n- `backend/gdrive/services.py:154` (propagation, verify_drive_preview): Returns signed == google_file_id, which is True because TimestampSigner.unsign returned the file_id prefix; the explicit expiry check at line 159 is never reached.\r\n- `backend/gdrive/views.py:479` (sink, DriveFilePreviewView.get): Treats the expired token as verified, loads the available Screenshot row, and streams its bytes via _screenshot_stream_response (served from the local preview cache when present, otherwise from the member's Drive connection).\r\n### Evidence\r\n- `backend/gdrive/services.py:139` — Current token format is Signer(salt='gdrive.preview').sign(f'{google_file_id}:{expires}'), creating three colon-separated fields accepted by both signers.\r\n- `backend/gdrive/services.py:147` — verify_drive_preview selects the legacy branch when expires_at is None, i.e. whenever exp is absent from the request.\r\n- `backend/gdrive/services.py:149` — Legacy branch uses TimestampSigner with the identical salt gdrive.preview and max_age 24h.\r\n- `backend/gdrive/services.py:154` — Legacy branch returns True when the TimestampSigner-decoded value equals google_file_id, which holds for current Signer tokens.\r\n- `backend/gdrive/services.py:159` — The only server-side expiry check (expires <= int(time.time())) executes only in the explicit-exp branch.\r\n- `backend/gdrive/views.py:459` — exp is an optional query parameter; its absence sends execution to the legacy verify branch.\r\n- `backend/gdrive/views.py:463` — Branches on expires_param is None versus explicit verify_drive_preview(..., expires_at=expires_param).\r\n- `backend/uv.lock:371` — Pins Django 6.1.4 whose signing.py implements TimestampSigner.unsign by Signer.unsign then rsplit(':', 1) and b62_decode(timestamp), checking only age > max_age; a future-decoded timestamp always passes.\r\n- `backend/gdrive/tests/test_services.py:488` — Existing expired-token test passes expires_at=past explicitly and never exercises verify_drive_preview(..., expires_at=None), leaving the bypass untested.\r\n- `README.md:229` — Documents signed preview URLs as capability URLs valid until their expiry, establishing the intended invariant.\r\n\r\n## Root cause\r\n\r\nsign_drive_preview and verify_drive_preview reuse the salt 'gdrive.preview' and default Signer separator without a format/version tag, and verify_drive_preview treats expires_at=None as implicit permission to use TimestampSigner. A current Signer token is syntactically valid TimestampSigner input whose decimal expiry decodes as a base62 future timestamp, defeating both the documented expiry and the 24-hour legacy max_age.\r\n\r\n## Impact and conditions\r\n\r\nSource-grounded candidate; **not locally confirmed** in this run because no OS-enforced sandbox/promotion harness or deployment observation was available. Verdict remains `needs_validation`; no severity is assigned.\r\n\r\nCurrent signed preview URLs are minted as Django Signer tokens over '{google_file_id}:{expires}' using the same salt ('gdrive.preview') and ':' separator as the legacy TimestampSigner fallback. When a holder of an expired signed URL drops the exp query parameter, verify_drive_preview takes the TimestampSigner branch with expires_at=None. TimestampSigner.unsign first verifies the HMAC (valid because the token was minted by this exact Signer contract), then splits the verified value at the last ':' and base62-decodes the decimal expiry string as a timestamp. The decoded value (around 10^16 for any current epoch expiry) is far in the future, so age is negative and the max_age=86400 check passes; it returns the google_file_id prefix and verification succeeds. The explicit server-time expiry check is skipped entirely, so any copied signed preview URL remains usable indefinitely for the Drive file while the screenshot stays available, and cached originals make it work even without a live Drive connection.\r\n\r\n## Validation status / blocker\r\n\r\n**Verdict: needs_validation** (source-grounded; not confirmed).\r\n\r\n- Target execution is unavailable: the Windows host has no OS-enforced sandbox to enforce an empty allowlisted environment, disable external network, mount target/tools read-only, restrict writes to scratch, and apply CPU/memory/process/file-size/disk/wall-clock limits, so the Django sign/verify and preview-view test cannot be run.\r\n- Trusted parent-side no-follow scratch promotion is unavailable and the promotion allowlist is empty with 0-byte per-file/cumulative limits, so no local HTTP/assertion artifact can be retained as execution evidence.\r\n\r\n## Validation plan\r\n\r\n**Bounded local check (requires OS-enforced sandbox):** In an OS-enforced sandbox with dummy SQLite data and temp MEDIA_ROOT/DRIVE_PREVIEW_CACHE_DIR, run a minimal Django TestCase: create a dummy Screenshot with status='available' (or seed cache via store_cached_drive_bytes('dummy-file-id', b'dummy-bytes')), set expired = int(time.time()) - 60, token = services.sign_drive_preview('dummy-file-id', expires_at=expired), assert services.verify_drive_preview('dummy-file-id', token, expires_at=expired) is False while services.verify_drive_preview('dummy-file-id', token) is True, then GET /api/drive/files/dummy-file-id/preview/?sig=<urlencoded token> with no exp parameter and record the HTTP status and returned dummy bytes. No external network or real credentials are needed.\r\n\r\n## Suggested fix\r\n\r\nRequire an explicit `exp` query parameter and explicit-expiry verification for preview URLs, or use a distinct salt/format/prefix for current tokens and remove/separate the legacy `TimestampSigner` fallback so a current token cannot be interpreted as a legacy token. Reject missing/empty `exp` in `DriveFilePreviewView.get` and add tests covering expired tokens with and without `exp`, plus a current token whose `exp` parameter is stripped.\r\n\r\n## Acceptance criteria\r\n\r\n- [x] A preview URL with an expired `exp` is rejected.\r\n- [x] Removing the `exp` query parameter from a current signed URL is rejected.\r\n- [x] Legacy and current signature formats are domain-separated or the legacy path is removed.\r\n- [x] Tests cover expired, stripped-`exp`, tampered, and valid preview signatures.\r\n\r\n## Tests\n\nRegression coverage lives in `backend/tests/test_security.py` (run `uv run python manage.py test tests` from `backend/`, or the full suite with `uv run python manage.py test`).\n\n## Fingerprints\r\n\r\n- `gdrive/preview-signature-expiry-bypass-legacy-timestamp-signer`\r\n<!-- aa-fingerprint: gdrive/preview-signature-expiry-bypass-legacy-timestamp-signer -->\r\n\n\n",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/56/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/56/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "assignee": {
-          "login": "agniveshtm",
-          "id": 192241934,
-          "node_id": "U_kgDOC3VhDg",
-          "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-          "gravatar_id": "",
-          "url": "https://api.github.com/users/agniveshtm",
-          "html_url": "https://github.com/agniveshtm",
-          "followers_url": "https://api.github.com/users/agniveshtm/followers",
-          "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-          "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-          "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-          "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-          "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-          "repos_url": "https://api.github.com/users/agniveshtm/repos",
-          "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-          "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-          "type": "User",
-          "user_view_type": "public",
-          "site_admin": false
-        },
-        "assignees": [
-          {
-            "login": "agniveshtm",
-            "id": 192241934,
-            "node_id": "U_kgDOC3VhDg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/agniveshtm",
-            "html_url": "https://github.com/agniveshtm",
-            "followers_url": "https://api.github.com/users/agniveshtm/followers",
-            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-            "repos_url": "https://api.github.com/users/agniveshtm/repos",
-            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-20T11:14:43Z"
-    },
-    {
-      "id": "24143981204",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "assigned",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/55",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/55/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/55/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/55/events",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/55",
-          "id": 7107528784,
-          "node_id": "I_kwDOUtx2Jc8AAAABp6RIUA",
-          "number": 55,
-          "title": "security: reject known default Django signing keys that forge preview capabilities",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13533433989,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQhQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/security",
-              "name": "security",
-              "color": "B60205",
-              "default": false,
-              "description": "Security issue",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13533434080,
-              "node_id": "LA_kwDOUtx2Jc8AAAADJqfQ4A",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/needs-validation",
-              "name": "needs-validation",
-              "color": "FBCA04",
-              "default": false,
-              "description": "Needs owner/local validation",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [
-            {
-              "login": "agniveshtm",
-              "id": 192241934,
-              "node_id": "U_kgDOC3VhDg",
-              "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/agniveshtm",
-              "html_url": "https://github.com/agniveshtm",
-              "followers_url": "https://api.github.com/users/agniveshtm/followers",
-              "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-              "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-              "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-              "repos_url": "https://api.github.com/users/agniveshtm/repos",
-              "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-              "type": "User",
-              "user_view_type": "public",
-              "site_admin": false
-            }
-          ],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-18T17:26:13Z",
-          "updated_at": "2026-12-21T12:08:38Z",
-          "closed_at": "2026-12-21T12:08:38Z",
-          "assignee": {
-            "login": "agniveshtm",
-            "id": 192241934,
-            "node_id": "U_kgDOC3VhDg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/agniveshtm",
-            "html_url": "https://github.com/agniveshtm",
-            "followers_url": "https://api.github.com/users/agniveshtm/followers",
-            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-            "repos_url": "https://api.github.com/users/agniveshtm/repos",
-            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Summary\r\n\r\nCompose and Django settings fall back to publicly known static signing keys when `DJANGO_SECRET_KEY` is unset. Because Drive preview capability URLs are signed with Django's default signing key, anyone who knows the static default can forge a valid `exp`/`sig` pair for a known Drive file id and fetch its bytes without a session.\r\n\r\n## Affected code\r\n\r\n### Trace\r\n- `docker-compose.yml:11` (entrypoint, services.api.environment.DJANGO_SECRET_KEY): Compose sets DJANGO_SECRET_KEY to ${DJANGO_SECRET_KEY:-a known placeholder default}, so a deployment that does not override the variable uses a source-known static key.\r\n- `backend/config/settings.py:35` (propagation, SECRET_KEY): Django settings use the environment value or the committed fallback 'django-insecure-<committed fallback value>' without rejecting static defaults.\r\n- `backend/gdrive/services.py:139` (propagation, sign_drive_preview): signing.Signer(salt='gdrive.preview') signs the file id and expiry using Django's default key material, which is settings.SECRET_KEY.\r\n- `backend/archive/serializers.py:246` (propagation, ImageSerializer._drive_preview_url): The archive serializer mints signed Drive preview paths for Drive-backed cuts, showing the capability is part of normal gallery responses.\r\n- `backend/gdrive/views.py:465` (propagation, DriveFilePreviewView.get): The preview view has permission_classes=[AllowAny] and verifies only the supplied sig/exp against verify_drive_preview before treating the request as authorized.\r\n- `backend/gdrive/views.py:479` (sink, DriveFilePreviewView.get): After signature verification the view looks up Screenshot by google_file_id without checking user membership and streams its bytes through _screenshot_stream_response.\r\n### Evidence\r\n- `docker-compose.yml:11` — Static DJANGO_SECRET_KEY default 'a known placeholder default' is active when the variable is unset.\r\n- `backend/.env.example:11` — The documented environment template ships DJANGO_SECRET_KEY=a known placeholder default.\r\n- `backend/config/settings.py:35` — Committed static fallback secret used when DJANGO_SECRET_KEY is absent.\r\n- `README.md:82` — Quick-start instructions copy the env template and only mention filling DATABASE_URL and GOOGLE_* values.\r\n- `backend/gdrive/services.py:139` — Django Signer with salt gdrive.preview signs the file id and expiry using the default SECRET_KEY.\r\n- `backend/gdrive/views.py:455` — Preview view uses AllowAny and trusts a verified token without a session, checking only Screenshot status at line 473.\r\n- `backend/archive/serializers.py:246` — Archive responses expose signed preview paths generated with the same Signer.\r\n\r\n## Root cause\r\n\r\nThe deployment configuration defaults DJANGO_SECRET_KEY to a public static value in docker-compose.yml line 11, the env template ships 'a known placeholder default', and settings.py line 35 falls back to a committed static key when the variable is absent, with no startup validation rejecting known keys; gdrive/services.py line 139 then signs preview capabilities with Django's Signer using that predictable SECRET_KEY, while gdrive/views.py lines 455-481 accept valid signatures unauthenticated.\r\n\r\n## Impact and conditions\r\n\r\nSource-grounded candidate; **not locally confirmed** in this run because no OS-enforced sandbox/promotion harness or deployment observation was available. Verdict remains `needs_validation`; no severity is assigned.\r\n\r\ndocker-compose.yml and backend/config/settings.py supply publicly known static DJANGO_SECRET_KEY defaults ('a known placeholder default', 'a known placeholder default' in the env template, and a committed django-insecure- fallback). Django's Signer for gdrive preview capabilities derives its HMAC key from settings.SECRET_KEY, and DriveFilePreviewView accepts a signature-only capability without a session for any available gdrive Screenshot row. An attacker who can reach the preview route and knows or obtains a Drive google_file_id can forge a valid exp/sig pair using the source-known key and stream the gallery image bytes without authenticating or belonging to the shared gallery.\r\n\r\n## Validation status / blocker\r\n\r\n**Verdict: needs_validation** (source-grounded; not confirmed).\r\n\r\n- Target execution is unavailable: the local Windows host cannot enforce an empty allowlisted environment, no external network, read-only target/toolchain mounts, scratch-only writes, or explicit CPU/memory/process/file-size/disk/wall-clock limits, and trusted parent-side no-follow scratch promotion is unavailable with an empty promotion allowlist.\r\n- Actual exposure depends on operator-provided deployment configuration (whether DJANGO_SECRET_KEY is overridden); observing a real deployment env is owner-observed and cannot be done from source alone.\r\n\r\n## Validation plan\r\n\r\n**Bounded local check (requires OS-enforced sandbox):** In an OS-enforced sandbox with an empty allowlisted environment and read-only target, create a dummy gdrive Screenshot row with status='available' and a dummy google_file_id in a scratch SQLite test database, override SECRET_KEY='a known placeholder default', compute django.core.signing.Signer(salt='gdrive.preview').sign(f'{file_id}:{future_exp}'), and issue an unauthenticated Django test-client GET to /api/drive/files/<file_id>/preview/?exp=...&sig=...; assert 200 with dummy bytes, then repeat with a random SECRET_KEY and assert 403. Use no real Drive or credentials.\r\n\r\n**Owner-observed deployment check:** Owner renders docker compose config against the actual deployment env file without starting services and verifies DJANGO_SECRET_KEY is a unique random value rather than unset, 'a known placeholder default', or 'a known placeholder default'; rotate any static key and restart so old signatures are invalidated.\r\n\r\n## Suggested fix\r\n\r\nRemove committed `SECRET_KEY` fallbacks from `backend/config/settings.py` and `docker-compose.yml` (and replace the template placeholder in `backend/.env.example` with an instruction to generate a unique secret). Fail startup with a clear configuration error when `DJANGO_SECRET_KEY` is missing, empty, a placeholder, or one of the previous defaults; rotate any deployed key that used a static fallback. Derive preview signing keys from the configured secret with a dedicated salt (already done) and add a regression test asserting a preview signed under a known default is rejected once defaults are disallowed.\r\n\r\n## Acceptance criteria\r\n\r\n- [x] Application startup fails closed when DJANGO_SECRET_KEY is unset or set to a known placeholder/default value.\r\n- [x] No Dockerfile, Compose file, settings file, or env example contains an active static signing-key fallback.\r\n- [x] Regression test verifies signatures made with a different/default key are rejected by preview verification.\r\n- [x] Deployment docs explain generating and rotating a unique DJANGO_SECRET_KEY (and note old signed URLs become invalid).\r\n\r\n## Tests\n\nRegression coverage lives in `backend/tests/test_security.py` (run `uv run python manage.py test tests` from `backend/`, or the full suite with `uv run python manage.py test`).\n\n## Fingerprints\r\n\r\n- `deployment:default-django-secret-key-forges-signed-previews`\r\n<!-- aa-fingerprint: deployment:default-django-secret-key-forges-signed-previews -->\r\n\n\n",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/55/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/55/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "assignee": {
-          "login": "agniveshtm",
-          "id": 192241934,
-          "node_id": "U_kgDOC3VhDg",
-          "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-          "gravatar_id": "",
-          "url": "https://api.github.com/users/agniveshtm",
-          "html_url": "https://github.com/agniveshtm",
-          "followers_url": "https://api.github.com/users/agniveshtm/followers",
-          "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-          "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-          "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-          "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-          "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-          "repos_url": "https://api.github.com/users/agniveshtm/repos",
-          "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-          "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-          "type": "User",
-          "user_view_type": "public",
-          "site_admin": false
-        },
-        "assignees": [
-          {
-            "login": "agniveshtm",
-            "id": 192241934,
-            "node_id": "U_kgDOC3VhDg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/agniveshtm",
-            "html_url": "https://github.com/agniveshtm",
-            "followers_url": "https://api.github.com/users/agniveshtm/followers",
-            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-            "repos_url": "https://api.github.com/users/agniveshtm/repos",
-            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-20T11:14:43Z"
-    },
-    {
-      "id": "24143981190",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "assigned",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/43",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/43/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/43/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/43/events",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/43",
-          "id": 7071853069,
-          "node_id": "I_kwDOUtx2Jc8AAAABpYPqDQ",
-          "number": 43,
-          "title": "Build a full-scale admin panel (dashboard and management workflows beyond stock Django admin)",
-          "user": {
-            "login": "agniveshtm",
-            "id": 192241934,
-            "node_id": "U_kgDOC3VhDg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/agniveshtm",
-            "html_url": "https://github.com/agniveshtm",
-            "followers_url": "https://api.github.com/users/agniveshtm/followers",
-            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-            "repos_url": "https://api.github.com/users/agniveshtm/repos",
-            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 12394690693,
-              "node_id": "LA_kwDOUtx2Jc8AAAAC4sf4hQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/enhancement",
-              "name": "enhancement",
-              "color": "a2eeef",
-              "default": true,
-              "description": "New feature or request",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [
-            {
-              "login": "agniveshtm",
-              "id": 192241934,
-              "node_id": "U_kgDOC3VhDg",
-              "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/agniveshtm",
-              "html_url": "https://github.com/agniveshtm",
-              "followers_url": "https://api.github.com/users/agniveshtm/followers",
-              "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-              "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-              "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-              "repos_url": "https://api.github.com/users/agniveshtm/repos",
-              "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-              "type": "User",
-              "user_view_type": "public",
-              "site_admin": false
-            }
-          ],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-17T07:07:43Z",
-          "updated_at": "2026-12-20T17:24:37Z",
-          "closed_at": "2026-12-20T17:24:37Z",
-          "assignee": {
-            "login": "agniveshtm",
-            "id": 192241934,
-            "node_id": "U_kgDOC3VhDg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/agniveshtm",
-            "html_url": "https://github.com/agniveshtm",
-            "followers_url": "https://api.github.com/users/agniveshtm/followers",
-            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-            "repos_url": "https://api.github.com/users/agniveshtm/repos",
-            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Decision (2026-12-20) — hybrid: in-app overview + Django admin back-office\n\nA feasibility study of the codebase (issue #42 had just made Django admin fully usable for members) settled on a hybrid instead of a standalone admin panel:\n\n- **Django admin stays the back-office** for model CRUD — member group permissions, gdrive read-only, secrets excluded (#42). Re-implementing generic forms for ~19 models in the SPA is not worth it for two members who are both admins.\n- **The archive gets one read-only Admin overview page** — `/admin` in the Nuxt app, backed by `GET /api/admin/overview/`: totals, storage headroom, each member's Drive connection state, recent uploads, and Drive sync / backup status only when rows exist. No secrets, no write paths.\n- **Missing workflows land where they belong** — the gallery selection bar gets bulk favourite and bulk tag (bulk delete already exists), rather than a new panel.\n- Deferred items are tracked in #70.\n\n## In scope\n\n- [x] `GET /api/admin/overview/` — read-only: counts (cuts, series, episodes, collections, favourites, members), storage summary, per-member Drive connection status (never tokens), recent uploads, latest Drive sync record and backup-job status only when rows exist.\n- [x] `POST /api/screenshots/bulk_favourite/` — set or clear favourite on a list of cuts.\n- [x] `POST /api/screenshots/bulk_tag/` — add or remove tags on a list of cuts.\n- [x] `/admin` page in the Nuxt app + sidebar entry: tallies, storage, members, recent uploads, deep links into Django admin.\n- [x] Gallery selection bar: Favourite toggle + Tag modal.\n\n## Out of scope (see #70)\n\n- Collection visibility UI, in-app series/episode CRUD, backup/sync console, member/role management UI.\n\n## Original proposal (kept for context)\n\n> The stock Django admin gives per-model CRUD for the archive and storage tables, but there is no proper management panel: no dashboard, no bulk workflows, no overview of the Drive/backup side. Day-to-day management of a growing two-person archive needs more than raw model forms.\n\n- Dashboard — counts, recent uploads, storage usage, last Drive sync / backup job status.\n- Series & episodes — inline episode management, media type, covers, search.\n- Cuts — filter/search, bulk actions (favourite, tag, delete incl. Drive file removal).\n- Collections — members, visibility, covers.\n- Storage & Drive — per-member connections, connection status / reauth state, quota, `ImageLocation` overview, backup jobs with retry.\n- Members — accounts, roles, permissions.\n",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/43/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/43/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "assignee": {
-          "login": "agniveshtm",
-          "id": 192241934,
-          "node_id": "U_kgDOC3VhDg",
-          "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-          "gravatar_id": "",
-          "url": "https://api.github.com/users/agniveshtm",
-          "html_url": "https://github.com/agniveshtm",
-          "followers_url": "https://api.github.com/users/agniveshtm/followers",
-          "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-          "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-          "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-          "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-          "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-          "repos_url": "https://api.github.com/users/agniveshtm/repos",
-          "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-          "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-          "type": "User",
-          "user_view_type": "public",
-          "site_admin": false
-        },
-        "assignees": [
-          {
-            "login": "agniveshtm",
-            "id": 192241934,
-            "node_id": "U_kgDOC3VhDg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/agniveshtm",
-            "html_url": "https://github.com/agniveshtm",
-            "followers_url": "https://api.github.com/users/agniveshtm/followers",
-            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-            "repos_url": "https://api.github.com/users/agniveshtm/repos",
-            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-20T11:14:43Z"
-    },
-    {
-      "id": "24143981172",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "assigned",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/42",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/42/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/42/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/42/events",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/42",
-          "id": 7071618411,
-          "node_id": "I_kwDOUtx2Jc8AAAABpYBVaw",
-          "number": 42,
-          "title": "Django admin appears empty for members (staff accounts have no permissions; gdrive models unregistered)",
-          "user": {
-            "login": "agniveshtm",
-            "id": 192241934,
-            "node_id": "U_kgDOC3VhDg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/agniveshtm",
-            "html_url": "https://github.com/agniveshtm",
-            "followers_url": "https://api.github.com/users/agniveshtm/followers",
-            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-            "repos_url": "https://api.github.com/users/agniveshtm/repos",
-            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 12394690620,
-              "node_id": "LA_kwDOUtx2Jc8AAAAC4sf4PA",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/bug",
-              "name": "bug",
-              "color": "d73a4a",
-              "default": true,
-              "description": "Something isn't working",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [
-            {
-              "login": "agniveshtm",
-              "id": 192241934,
-              "node_id": "U_kgDOC3VhDg",
-              "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/agniveshtm",
-              "html_url": "https://github.com/agniveshtm",
-              "followers_url": "https://api.github.com/users/agniveshtm/followers",
-              "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-              "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-              "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-              "repos_url": "https://api.github.com/users/agniveshtm/repos",
-              "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-              "type": "User",
-              "user_view_type": "public",
-              "site_admin": false
-            }
-          ],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-17T06:52:18Z",
-          "updated_at": "2026-12-20T17:24:37Z",
-          "closed_at": "2026-12-20T17:24:37Z",
-          "assignee": {
-            "login": "agniveshtm",
-            "id": 192241934,
-            "node_id": "U_kgDOC3VhDg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/agniveshtm",
-            "html_url": "https://github.com/agniveshtm",
-            "followers_url": "https://api.github.com/users/agniveshtm/followers",
-            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-            "repos_url": "https://api.github.com/users/agniveshtm/repos",
-            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Problem\n\nSigning in to `/admin/` as `haruki` or `miyu` shows Django's \"You don't have permission to view or edit anything.\" — the admin looks completely empty.\n\n## Why\n\n- Both members are `is_staff = True` but **`is_superuser = False`**, with **0 user permissions** and no groups, so the admin index lists no models for them.\n- Separate gap: the `gdrive` app has **no `admin.py`**, so its models (`GoogleDriveConnection`, `Screenshot`, `UploadRecord`, `DriveStorageSnapshot`, `DriveSyncRecord`, `Gallery`, `GalleryMember`, `OAuthState`) are invisible in the admin even for a superuser.\n\nCurrently registered: `archive` (Anime, Collection, Episode, Image, Profile, Tag), `storage` (BackupJob, ImageLocation, StorageAccount), `auth` (User with the custom UserAdmin, Group).\n\n## Possible fixes\n\n- Make both members superusers, or put them in a group granted the archive/storage model permissions (the admin pages themselves are already written and only need permissions to show).\n- Add `backend/gdrive/admin.py` registering the Drive models — read-only, never exposing token fields.\n",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/42/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/42/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "assignee": {
-          "login": "agniveshtm",
-          "id": 192241934,
-          "node_id": "U_kgDOC3VhDg",
-          "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-          "gravatar_id": "",
-          "url": "https://api.github.com/users/agniveshtm",
-          "html_url": "https://github.com/agniveshtm",
-          "followers_url": "https://api.github.com/users/agniveshtm/followers",
-          "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-          "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-          "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-          "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-          "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-          "repos_url": "https://api.github.com/users/agniveshtm/repos",
-          "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-          "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-          "type": "User",
-          "user_view_type": "public",
-          "site_admin": false
-        },
-        "assignees": [
-          {
-            "login": "agniveshtm",
-            "id": 192241934,
-            "node_id": "U_kgDOC3VhDg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/192241934?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/agniveshtm",
-            "html_url": "https://github.com/agniveshtm",
-            "followers_url": "https://api.github.com/users/agniveshtm/followers",
-            "following_url": "https://api.github.com/users/agniveshtm/following{/other_user}",
-            "gists_url": "https://api.github.com/users/agniveshtm/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/agniveshtm/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/agniveshtm/subscriptions",
-            "organizations_url": "https://api.github.com/users/agniveshtm/orgs",
-            "repos_url": "https://api.github.com/users/agniveshtm/repos",
-            "events_url": "https://api.github.com/users/agniveshtm/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/agniveshtm/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-20T11:14:43Z"
-    },
-    {
-      "id": "30743171018",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1297710346,
-        "name": "Aswanidev-vs/Miku",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Miku"
-      },
-      "payload": {
-        "repository_id": 1297710346,
-        "push_id": 55474965465,
-        "ref": "refs/heads/main",
-        "head": "06f57b9f08f788ea8388f36d472da10e49feff58",
-        "before": "f5d9d0db3d7dd4169ccfd3e0c8ae02035ae2d86b"
-      },
-      "public": true,
-      "created_at": "2026-12-19T08:53:19Z"
-    },
-    {
-      "id": "30743095672",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1297710346,
-        "name": "Aswanidev-vs/Miku",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Miku"
-      },
-      "payload": {
-        "repository_id": 1297710346,
-        "push_id": 55474890195,
-        "ref": "refs/heads/main",
-        "head": "a562b4beb948d411d37232150557470e7c1de301",
-        "before": "7048a30f6841c9f0eb67a38c8ab4e44125fd088d"
-      },
-      "public": true,
-      "created_at": "2026-12-19T08:52:23Z"
-    },
-    {
-      "id": "30726100245",
-      "type": "CreateEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "ref": "feature",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/feature",
-        "master_branch": "main",
-        "description": "A premium, private anime screenshot archive built with Nuxt 4. Preserve moments, organise memories, and revisit frames with collaborative collections.",
-        "pusher_type": "user"
-      },
-      "public": true,
-      "created_at": "2026-12-19T16:50:58Z"
-    },
-    {
-      "id": "30671426148",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "repository_id": 1390179877,
-        "push_id": 55389232338,
-        "ref": "refs/heads/main",
-        "head": "d9861111d375301c0efe150460954ab25f1b04ba",
-        "before": "6907849846a76461973779fdd7147727b5c9428d"
-      },
-      "public": true,
-      "created_at": "2026-12-18T17:32:45Z"
-    },
-    {
-      "id": "24091732471",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "merged",
-        "number": 68,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/68",
-          "id": 5926384069,
-          "number": 68,
-          "head": {
-            "ref": "feature",
-            "sha": "d2f4f9d61bd1b3ea9eda8f5037fe9154cfeb9698",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "f50d64e1f27d5047af58e4c3b7892aed82bf7deb",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-19T17:48:28Z"
-    },
-    {
-      "id": "24091219568",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "opened",
-        "number": 68,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/68",
-          "id": 5926384069,
-          "number": 68,
-          "head": {
-            "ref": "feature",
-            "sha": "d2f4f9d61bd1b3ea9eda8f5037fe9154cfeb9698",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "f50d64e1f27d5047af58e4c3b7892aed82bf7deb",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-19T17:39:42Z"
-    },
-    {
-      "id": "24086008485",
-      "type": "WatchEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 10721619,
-        "name": "hajimehoshi/ebiten",
-        "url": "https://api.github.com/repos/hajimehoshi/ebiten"
-      },
-      "payload": {
-        "action": "started"
-      },
-      "public": true,
-      "created_at": "2026-12-19T16:11:55Z"
-    },
-    {
-      "id": "24085927875",
-      "type": "WatchEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 80191982,
-        "name": "gen2brain/raylib-go",
-        "url": "https://api.github.com/repos/gen2brain/raylib-go"
-      },
-      "payload": {
-        "action": "started"
-      },
-      "public": true,
-      "created_at": "2026-12-19T16:10:36Z"
     }
   ],
   "releases": [
@@ -9880,7 +9777,7 @@
   "languageBytes": {
     "Batchfile": 807,
     "C": 2910,
-    "CSS": 744030,
+    "CSS": 744184,
     "Dockerfile": 13716,
     "GLSL": 3334,
     "Go": 8203910,
@@ -9899,9 +9796,9 @@
     "Perl": 438,
     "PowerShell": 12947,
     "Procfile": 88,
-    "Python": 808993,
+    "Python": 863784,
     "Shell": 34404,
-    "TypeScript": 2013170,
-    "Vue": 2159027
+    "TypeScript": 2017794,
+    "Vue": 2199449
   }
 }
