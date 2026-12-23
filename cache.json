@@ -1,5 +1,5 @@
 {
-  "ts": 1797988413179,
+  "ts": 1798010239590,
   "user": {
     "login": "Aswanidev-vs",
     "name": "Aswanidev vs",
@@ -17,7 +17,7 @@
       "description": "Sharing - high-speed, private, cross-platform device-to-device file transfer. Finance - local expense tracking, budgets, debts and savings. All other utilities were removed to keep Light focused on these two jobs.",
       "html_url": "https://github.com/Aswanidev-vs/light",
       "homepage": "https://aswanidev-vs.github.io/light/",
-      "pushed_at": "2026-12-22T20:32:50Z",
+      "pushed_at": "2026-12-23T06:59:38Z",
       "created_at": "2026-08-07T08:26:18Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -79,7 +79,7 @@
             }
           },
           {
-            "size": 104717,
+            "size": 105763,
             "node": {
               "name": "TypeScript",
               "color": "#3178c6"
@@ -93,7 +93,7 @@
             }
           },
           {
-            "size": 108637,
+            "size": 115068,
             "node": {
               "name": "Vue",
               "color": "#41b883"
@@ -110,7 +110,7 @@
       "description": "A premium, private anime screenshot archive built with Nuxt 4. Preserve moments, organise memories, and revisit frames with collaborative collections.",
       "html_url": "https://github.com/Aswanidev-vs/AnimeArchive",
       "homepage": "https://animearchive-web.wasmer.app/",
-      "pushed_at": "2026-12-22T19:27:00Z",
+      "pushed_at": "2026-12-23T05:02:22Z",
       "created_at": "2026-09-27T05:23:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -123,14 +123,14 @@
       "languages": {
         "edges": [
           {
-            "size": 425304,
+            "size": 437099,
             "node": {
               "name": "Vue",
               "color": "#41b883"
             }
           },
           {
-            "size": 13729,
+            "size": 13767,
             "node": {
               "name": "CSS",
               "color": "#663399"
@@ -144,7 +144,7 @@
             }
           },
           {
-            "size": 831570,
+            "size": 844574,
             "node": {
               "name": "Python",
               "color": "#3572A5"
@@ -1014,7 +1014,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Aswanidev-vs",
       "homepage": null,
-      "pushed_at": "2026-12-22T18:41:44Z",
+      "pushed_at": "2026-12-23T04:38:42Z",
       "created_at": "2025-07-06T07:36:50Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -1031,7 +1031,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Portfolio",
       "homepage": "https://aswanidev-vs.github.io/Portfolio/",
-      "pushed_at": "2026-12-22T21:00:12Z",
+      "pushed_at": "2026-12-23T01:13:34Z",
       "created_at": "2025-09-03T16:31:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -2661,6 +2661,320 @@
   ],
   "activity": [
     {
+      "id": "31030501605",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "repository_id": 1390179877,
+        "push_id": 55915617906,
+        "ref": "refs/heads/feature",
+        "head": "8b6ec321c0e25ba8321d32de59a3bcef07bdbc0d",
+        "before": "836f34db065e960f9fc13028542fcfaab5643a2b"
+      },
+      "public": true,
+      "created_at": "2026-12-22T07:44:46Z"
+    },
+    {
+      "id": "24534776036",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1326406301,
+        "name": "Aswanidev-vs/light",
+        "url": "https://api.github.com/repos/Aswanidev-vs/light"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 64,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/light/pulls/64",
+          "id": 5995919356,
+          "number": 64,
+          "head": {
+            "ref": "feature",
+            "sha": "fd3c1a7cc4a0a43f98c7e2fe04234f746db8a282",
+            "repo": {
+              "id": 1326406301,
+              "url": "https://api.github.com/repos/Aswanidev-vs/light",
+              "name": "light"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "1f58b56527cc1f8685aed7a3b72efdbac93e9a70",
+            "repo": {
+              "id": 1326406301,
+              "url": "https://api.github.com/repos/Aswanidev-vs/light",
+              "name": "light"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-23T06:59:38Z"
+    },
+    {
+      "id": "24534747374",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1326406301,
+        "name": "Aswanidev-vs/light",
+        "url": "https://api.github.com/repos/Aswanidev-vs/light"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 64,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/light/pulls/64",
+          "id": 5995919356,
+          "number": 64,
+          "head": {
+            "ref": "feature",
+            "sha": "fd3c1a7cc4a0a43f98c7e2fe04234f746db8a282",
+            "repo": {
+              "id": 1326406301,
+              "url": "https://api.github.com/repos/Aswanidev-vs/light",
+              "name": "light"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "1f58b56527cc1f8685aed7a3b72efdbac93e9a70",
+            "repo": {
+              "id": 1326406301,
+              "url": "https://api.github.com/repos/Aswanidev-vs/light",
+              "name": "light"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-23T06:59:30Z"
+    },
+    {
+      "id": "24528903344",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1326406301,
+        "name": "Aswanidev-vs/light",
+        "url": "https://api.github.com/repos/Aswanidev-vs/light"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 63,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/light/pulls/63",
+          "id": 5995007217,
+          "number": 63,
+          "head": {
+            "ref": "feature",
+            "sha": "8cdec2c744308a56d6dcfdf2d1f7638d893812c4",
+            "repo": {
+              "id": 1326406301,
+              "url": "https://api.github.com/repos/Aswanidev-vs/light",
+              "name": "light"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "0f895f94f1d933dc18de3ed478170b34b8e3a544",
+            "repo": {
+              "id": 1326406301,
+              "url": "https://api.github.com/repos/Aswanidev-vs/light",
+              "name": "light"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-23T06:03:07Z"
+    },
+    {
+      "id": "24528873412",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1326406301,
+        "name": "Aswanidev-vs/light",
+        "url": "https://api.github.com/repos/Aswanidev-vs/light"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 63,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/light/pulls/63",
+          "id": 5995007217,
+          "number": 63,
+          "head": {
+            "ref": "feature",
+            "sha": "8cdec2c744308a56d6dcfdf2d1f7638d893812c4",
+            "repo": {
+              "id": 1326406301,
+              "url": "https://api.github.com/repos/Aswanidev-vs/light",
+              "name": "light"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "0f895f94f1d933dc18de3ed478170b34b8e3a544",
+            "repo": {
+              "id": 1326406301,
+              "url": "https://api.github.com/repos/Aswanidev-vs/light",
+              "name": "light"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-23T06:02:51Z"
+    },
+    {
+      "id": "31014871635",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1326406301,
+        "name": "Aswanidev-vs/light",
+        "url": "https://api.github.com/repos/Aswanidev-vs/light"
+      },
+      "payload": {
+        "repository_id": 1326406301,
+        "push_id": 56030169669,
+        "ref": "refs/heads/feature",
+        "head": "f07d20c08ec809f2f240e61de2b9cdfd12c9aa8e",
+        "before": "58254c732cfaabbf9e69fb0d27e4169034fb0629"
+      },
+      "public": true,
+      "created_at": "2026-12-22T19:09:13Z"
+    },
+    {
+      "id": "31012970280",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "repository_id": 1390179877,
+        "push_id": 56032886628,
+        "ref": "refs/heads/feature",
+        "head": "8f40f969ccdf4808f6fb31d55248b4a6a40f7e93",
+        "before": "66d4952a40733ee830455bc3369aabd547e0a84c"
+      },
+      "public": true,
+      "created_at": "2026-12-22T19:25:34Z"
+    },
+    {
+      "id": "31010858960",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1326406301,
+        "name": "Aswanidev-vs/light",
+        "url": "https://api.github.com/repos/Aswanidev-vs/light"
+      },
+      "payload": {
+        "repository_id": 1326406301,
+        "push_id": 56024082451,
+        "ref": "refs/heads/main",
+        "head": "dec5d0de8cbf66f6287d0b073e4ea3016c53e6b3",
+        "before": "aa1b8f4105cb16fae182d8c1a38fae6b078143b5"
+      },
+      "public": true,
+      "created_at": "2026-12-22T18:33:09Z"
+    },
+    {
+      "id": "31007357505",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1326406301,
+        "name": "Aswanidev-vs/light",
+        "url": "https://api.github.com/repos/Aswanidev-vs/light"
+      },
+      "payload": {
+        "repository_id": 1326406301,
+        "push_id": 56026989478,
+        "ref": "refs/heads/feature",
+        "head": "c082d58b193f7b026e3d967387fb04b3ab5ce8aa",
+        "before": "11f9dda59c09da3c7e8d51e32448ab5509212287"
+      },
+      "public": true,
+      "created_at": "2026-12-22T18:50:30Z"
+    },
+    {
       "id": "30987795434",
       "type": "PushEvent",
       "actor": {
@@ -2829,14 +3143,14 @@
             "site_admin": false
           },
           "labels": [],
-          "state": "open",
+          "state": "closed",
           "locked": false,
           "assignees": [],
           "milestone": null,
           "comments": 0,
           "created_at": "2026-12-22T20:02:34Z",
-          "updated_at": "2026-12-22T20:02:34Z",
-          "closed_at": null,
+          "updated_at": "2026-12-23T04:56:05Z",
+          "closed_at": "2026-12-23T04:56:05Z",
           "assignee": null,
           "issue_field_values": [],
           "type": null,
@@ -2867,7 +3181,7 @@
           },
           "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/103/timeline",
           "performed_via_github_app": null,
-          "state_reason": null,
+          "state_reason": "completed",
           "pinned_comment": null
         }
       },
@@ -7355,244 +7669,14 @@
       },
       "public": true,
       "created_at": "2026-12-21T06:43:52Z"
-    },
-    {
-      "id": "24211699917",
-      "type": "WatchEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1500399727,
-        "name": "jonathanmuller/NoModem",
-        "url": "https://api.github.com/repos/jonathanmuller/NoModem"
-      },
-      "payload": {
-        "action": "started"
-      },
-      "public": true,
-      "created_at": "2026-12-21T05:47:14Z"
-    },
-    {
-      "id": "30813134845",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1221010957,
-        "name": "Aswanidev-vs/Mai",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
-      },
-      "payload": {
-        "repository_id": 1221010957,
-        "push_id": 55476688754,
-        "ref": "refs/heads/v1",
-        "head": "3d51fec84f13bbd16a64ee01c5cacf7153f76eb5",
-        "before": "af588809584e2faf3ed83adb14e77747730024e4"
-      },
-      "public": true,
-      "created_at": "2026-12-19T09:13:58Z"
-    },
-    {
-      "id": "30806253898",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1221010957,
-        "name": "Aswanidev-vs/Mai",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
-      },
-      "payload": {
-        "repository_id": 1221010957,
-        "push_id": 55478979635,
-        "ref": "refs/heads/v1",
-        "head": "0ed088dddcc9bbe96ef6139658704c4a4f793a94",
-        "before": "51b6c8899f238a19be783c9d84d7fb5e7f9521d5"
-      },
-      "public": true,
-      "created_at": "2026-12-19T09:41:32Z"
-    },
-    {
-      "id": "30803326271",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "repository_id": 1390179877,
-        "push_id": 55521044079,
-        "ref": "refs/heads/feature",
-        "head": "d2f4f9d61bd1b3ea9eda8f5037fe9154cfeb9698",
-        "before": "b1f1233625a442913cc9891de25cb1d305f2fa8a"
-      },
-      "public": true,
-      "created_at": "2026-12-19T17:21:21Z"
-    },
-    {
-      "id": "30802634450",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1297710346,
-        "name": "Aswanidev-vs/Miku",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Miku"
-      },
-      "payload": {
-        "repository_id": 1297710346,
-        "push_id": 55475005733,
-        "ref": "refs/heads/dependabot/npm_and_yarn/frontend/vue-router-5.7.1",
-        "head": "1b45fd2ee703386e7b79766a5292e71587bd2e1e",
-        "before": "46b35a31c44c858c38ded9207b7aa9d82849733e"
-      },
-      "public": true,
-      "created_at": "2026-12-19T08:53:50Z"
-    },
-    {
-      "id": "30796651407",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1221010957,
-        "name": "Aswanidev-vs/Mai",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
-      },
-      "payload": {
-        "repository_id": 1221010957,
-        "push_id": 55480099881,
-        "ref": "refs/heads/v1",
-        "head": "673888a9c62dc7e8c926d3e683ca83156b9c7382",
-        "before": "0ed088dddcc9bbe96ef6139658704c4a4f793a94"
-      },
-      "public": true,
-      "created_at": "2026-12-19T09:55:07Z"
-    },
-    {
-      "id": "30791062525",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1297710346,
-        "name": "Aswanidev-vs/Miku",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Miku"
-      },
-      "payload": {
-        "repository_id": 1297710346,
-        "push_id": 55474945655,
-        "ref": "refs/heads/main",
-        "head": "f5d9d0db3d7dd4169ccfd3e0c8ae02035ae2d86b",
-        "before": "a562b4beb948d411d37232150557470e7c1de301"
-      },
-      "public": true,
-      "created_at": "2026-12-19T08:53:05Z"
-    },
-    {
-      "id": "30761783306",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1221010957,
-        "name": "Aswanidev-vs/Mai",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
-      },
-      "payload": {
-        "repository_id": 1221010957,
-        "push_id": 55478575774,
-        "ref": "refs/heads/v1",
-        "head": "68ce2a2276525eedbca711052cd69f3b2cae5f52",
-        "before": "3d51fec84f13bbd16a64ee01c5cacf7153f76eb5"
-      },
-      "public": true,
-      "created_at": "2026-12-19T09:36:40Z"
-    },
-    {
-      "id": "30761088171",
-      "type": "PushEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1221010957,
-        "name": "Aswanidev-vs/Mai",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Mai"
-      },
-      "payload": {
-        "repository_id": 1221010957,
-        "push_id": 55503150383,
-        "ref": "refs/heads/v1",
-        "head": "ce2f1e74b2ff4e3a1f024d62f6a856297c5cd777",
-        "before": "673888a9c62dc7e8c926d3e683ca83156b9c7382"
-      },
-      "public": true,
-      "created_at": "2026-12-19T14:16:38Z"
     }
   ],
   "releases": [
     {
       "name": "light",
-      "tag": "v1.0.0",
-      "date": "2026-12-22T18:45:44Z",
-      "url": "https://github.com/Aswanidev-vs/light/releases/tag/v1.0.0"
+      "tag": "v1.0.2",
+      "date": "2026-12-23T07:01:16Z",
+      "url": "https://github.com/Aswanidev-vs/light/releases/tag/v1.0.2"
     },
     {
       "name": "Gocut",
@@ -7664,7 +7748,7 @@
   "languageBytes": {
     "Batchfile": 807,
     "C": 2910,
-    "CSS": 744184,
+    "CSS": 744222,
     "Dockerfile": 13716,
     "GLSL": 3334,
     "Go": 8203827,
@@ -7683,9 +7767,9 @@
     "Perl": 438,
     "PowerShell": 12947,
     "Procfile": 88,
-    "Python": 869474,
+    "Python": 882478,
     "Shell": 34404,
-    "TypeScript": 2060350,
-    "Vue": 2249068
+    "TypeScript": 2061396,
+    "Vue": 2267294
   }
 }
