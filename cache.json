@@ -1,5 +1,5 @@
 {
-  "ts": 1798072911783,
+  "ts": 1798094733239,
   "user": {
     "login": "Aswanidev-vs",
     "name": "Aswanidev vs",
@@ -110,7 +110,7 @@
       "description": "A premium, private anime screenshot archive built with Nuxt 4. Preserve moments, organise memories, and revisit frames with collaborative collections.",
       "html_url": "https://github.com/Aswanidev-vs/AnimeArchive",
       "homepage": "https://animearchive-web.wasmer.app/",
-      "pushed_at": "2026-12-23T18:23:56Z",
+      "pushed_at": "2026-12-24T06:38:13Z",
       "created_at": "2026-09-27T05:23:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -123,7 +123,7 @@
       "languages": {
         "edges": [
           {
-            "size": 444472,
+            "size": 452721,
             "node": {
               "name": "Vue",
               "color": "#41b883"
@@ -137,14 +137,14 @@
             }
           },
           {
-            "size": 109673,
+            "size": 123423,
             "node": {
               "name": "TypeScript",
               "color": "#3178c6"
             }
           },
           {
-            "size": 844574,
+            "size": 907294,
             "node": {
               "name": "Python",
               "color": "#3572A5"
@@ -1014,7 +1014,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Aswanidev-vs",
       "homepage": null,
-      "pushed_at": "2026-12-23T18:36:46Z",
+      "pushed_at": "2026-12-24T04:43:49Z",
       "created_at": "2025-07-06T07:36:50Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -1031,7 +1031,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Portfolio",
       "homepage": "https://aswanidev-vs.github.io/Portfolio/",
-      "pushed_at": "2026-12-23T20:29:51Z",
+      "pushed_at": "2026-12-24T00:41:52Z",
       "created_at": "2025-09-03T16:31:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -2661,6 +2661,593 @@
   ],
   "activity": [
     {
+      "id": "24682474120",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 121,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/121",
+          "id": 6019206375,
+          "number": 121,
+          "head": {
+            "ref": "fix/export-confirm-modal",
+            "sha": "0455b204137682252aeb6979aba9f0d6b63ed9da",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "3408a5fee53e88a4492b1ccc9205560b10b72632",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-24T04:21:55Z"
+    },
+    {
+      "id": "24682200126",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 120,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/120",
+          "id": 6019173744,
+          "number": 120,
+          "head": {
+            "ref": "feature",
+            "sha": "505bb3af2772db9bfcde94162a1458dc8c21d662",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "3408a5fee53e88a4492b1ccc9205560b10b72632",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-24T04:18:40Z"
+    },
+    {
+      "id": "24682199120",
+      "type": "IssuesEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "closed",
+        "issue": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/118",
+          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/118/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/118/comments",
+          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/118/events",
+          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/118",
+          "id": 7225305210,
+          "node_id": "I_kwDOUtx2Jc8AAAABrqloeg",
+          "number": 118,
+          "title": "new feature",
+          "user": {
+            "login": "Aswanidev-vs",
+            "id": 178192591,
+            "node_id": "U_kgDOCp8Azw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Aswanidev-vs",
+            "html_url": "https://github.com/Aswanidev-vs",
+            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [],
+          "state": "closed",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2026-12-23T18:58:54Z",
+          "updated_at": "2026-12-24T04:18:41Z",
+          "closed_at": "2026-12-24T04:18:41Z",
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "add multiple theme changer like light,dark,system,custom theme",
+          "reactions": {
+            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/118/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/118/timeline",
+          "performed_via_github_app": null,
+          "state_reason": "completed",
+          "pinned_comment": null
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-24T04:18:41Z"
+    },
+    {
+      "id": "24681785297",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 121,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/121",
+          "id": 6019206375,
+          "number": 121,
+          "head": {
+            "ref": "fix/export-confirm-modal",
+            "sha": "0455b204137682252aeb6979aba9f0d6b63ed9da",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "3408a5fee53e88a4492b1ccc9205560b10b72632",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-24T04:14:06Z"
+    },
+    {
+      "id": "24681586983",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 120,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/120",
+          "id": 6019173744,
+          "number": 120,
+          "head": {
+            "ref": "feature",
+            "sha": "505bb3af2772db9bfcde94162a1458dc8c21d662",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "3408a5fee53e88a4492b1ccc9205560b10b72632",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-24T04:11:53Z"
+    },
+    {
+      "id": "24681057985",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 119,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/119",
+          "id": 6019016153,
+          "number": 119,
+          "head": {
+            "ref": "feature",
+            "sha": "9bcf122d072b5c02506975fcede14af7ce32fcd5",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "1d2a02644b19634b13bcce84c086d4d44a6dfc98",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-24T04:06:05Z"
+    },
+    {
+      "id": "24681056596",
+      "type": "IssuesEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "closed",
+        "issue": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/113",
+          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/113/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/113/comments",
+          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/113/events",
+          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/113",
+          "id": 7218977143,
+          "node_id": "I_kwDOUtx2Jc8AAAABrkjZdw",
+          "number": 113,
+          "title": "Add full-archive export (images + metadata) with re-import to a new Gmail/Drive",
+          "user": {
+            "login": "Aswanidev-vs",
+            "id": 178192591,
+            "node_id": "U_kgDOCp8Azw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Aswanidev-vs",
+            "html_url": "https://github.com/Aswanidev-vs",
+            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [],
+          "state": "closed",
+          "locked": false,
+          "assignees": [
+            {
+              "login": "Aswanidev-vs",
+              "id": 178192591,
+              "node_id": "U_kgDOCp8Azw",
+              "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/Aswanidev-vs",
+              "html_url": "https://github.com/Aswanidev-vs",
+              "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+              "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+              "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+              "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+              "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+              "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+              "type": "User",
+              "user_view_type": "public",
+              "site_admin": false
+            }
+          ],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2026-12-23T14:39:40Z",
+          "updated_at": "2026-12-24T04:06:06Z",
+          "closed_at": "2026-12-24T04:06:06Z",
+          "assignee": {
+            "login": "Aswanidev-vs",
+            "id": 178192591,
+            "node_id": "U_kgDOCp8Azw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Aswanidev-vs",
+            "html_url": "https://github.com/Aswanidev-vs",
+            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "## Summary\n\nAdd a second export mode — a **full archive bundle** containing the uploaded images plus all metadata — so a member who connects a **new Gmail account** can import the bundle and get their archive back as it was (images re-uploaded into the new Drive, series/episodes/collections/tags restored), instead of today's metadata-only snapshot with broken/blank images.\n\n## Context (current behavior)\n\n- `GET /api/export/` streams a metadata-only JSON document (`exportedAt` + `anime`, `episodes`, `tags`, `collections`, `images` sections). No bytes, no provider credentials; ids are internal snapshots.\n- `POST /api/import/` (`backend/archive/importer.py`) is metadata-only and idempotent: creates/updates rows by natural keys, commits or rolls back as one DB transaction, and **intentionally ignores image bytes and source URLs** (`thumbUrl`/`originalUrl` can be instance-local or expiring signed Drive URLs, so imported cuts render placeholders).\n- Settings → Data management exposes a single **Export archive** (JSON download) and **Import archive** (JSON file) action.\n- Images normally live in the uploader's own Google Drive `ScreenshotLibrary/<series>` (or local disk when no Drive is connected), with local thumbnails + preview cache on the server volume.\n\nConsequence today: switching Gmail accounts loses access to every Drive-backed image even if the member has a metadata export.\n\n## Proposed export modes (Settings → Data management)\n\n1. **Metadata only (.json)** — current behavior, unchanged and still the default.\n2. **Full archive (.zip)** — everything needed to rebuild the archive elsewhere:\n   - `manifest.json` — same sections as the JSON export, plus per-image file reference (`path`, `checksum_sha256`, mime type, size) and collection-cover references.\n   - `files/` — the original image bytes for every cut (and collection-cover bytes where readable).\n   - Related info already in the metadata sections: series, episodes (incl. titles), tags, collections + membership, favourites, notes/timecodes/descriptions, uploaders mapped by username.\n   - Thumbnails: either bundled or regenerated on import (see open questions — prefer regenerate via the existing ingest path unless bundle size argues otherwise).\n\n### Explicitly excluded from the bundle\n\n- Google Drive access/refresh tokens, OAuth states/verifiers, session cookies/data\n- API token raw values (hashes are not portable), app secrets/encryption keys, `.env` content\n- Signed/expiring URLs (regenerated on import for the new environment)\n\nExport stays staff-only (`STAFF_PERMISSIONS`, like today) and the UI should warn that the ZIP contains all private images and treat it like a backup (confirm before download, show estimated file count/size).\n\n## Proposed import behavior\n\n- Accept both `.json` (existing path, unchanged) and `.zip` (new) in the same Import picker (auto-detect by extension/content).\n- For ZIP imports:\n  - Validate manifest structure and per-file checksums before ingest; reject zip-slip paths; decode-check images with Pillow like normal uploads (never trust extensions).\n  - Restore metadata with today's idempotent natural-key logic.\n  - For each image not already present (dedupe by `checksum_sha256` + series/season/episode/title), upload the bytes to the **importing user's own** connected Drive `ScreenshotLibrary/<series>` (never anyone else's; if no Drive is connected, fall back to local storage or clearly block image restore while still allowing metadata-only import — decide in implementation and surface it in the UI).\n  - Recreate locations, seed the preview cache, and generate local thumbnails through the existing ingest helpers (`ingest_image`, `covers.apply_cover` for covers) so imported cuts behave exactly like fresh uploads.\n  - Re-importing the same bundle is a no-op for already-present images (no duplicates).\n- Failure semantics need care: Drive uploads are external side effects, so a single all-or-nothing DB transaction (today's metadata model) does not directly apply. Import per-file with per-file warning reporting (include failed files in the result summary), and delete any Drive file whose DB write rolls back (same compensation pattern as upload ingest).\n- Large bundles may exceed single-request time limits on hosted/WASIX deployments — either cap/document supported sizes for the synchronous path or defer to an async job with status polling (see open questions).\n\n## Acceptance criteria\n\n- [ ] Settings offers both export modes; metadata JSON export is byte-for-byte the current behavior.\n- [ ] Full ZIP export contains manifest + all original images (+ related metadata) and **no** tokens, secrets, signed URLs, or session data.\n- [ ] Importing the ZIP with a newly connected Gmail restores series/episodes/tags/collections and re-uploads images into the new account's Drive, browsable in gallery/viewer without placeholders.\n- [ ] Re-importing the same ZIP creates no duplicate series, episodes, cuts, or Drive files.\n- [ ] Corrupt/mismatched-checksum files, zip-slip entries, and non-image files are skipped with warnings; valid files still import.\n- [ ] Import without a connected Drive (for ZIP) gives a clear, non-destructive outcome (metadata restored, image step skipped or local — per implementation decision noted in PR).\n- [ ] Tests cover: ZIP export structure and secret absence, ZIP import into a fresh archive with fake Drive (files land in `ScreenshotLibrary/<series>`, locations/thumbnails created), dedupe on re-import, checksum/path-traversal rejection, and JSON back-compat.\n\n## Open questions\n\n- Bundle thumbnails, or regenerate on import via existing ingest (preferred default)?\n- Synchronous import with a documented size cap, or async job + polling for large archives?\n- Include profile avatars / member profiles (roles), or content data only?\n- Uploader attribution when the importing account set differs from the export's (map by username, else importing user)?\n\n",
+          "reactions": {
+            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/113/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/113/timeline",
+          "performed_via_github_app": null,
+          "state_reason": "completed",
+          "pinned_comment": null
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-24T04:06:07Z"
+    },
+    {
+      "id": "24680562116",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 119,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/119",
+          "id": 6019016153,
+          "number": 119,
+          "head": {
+            "ref": "feature",
+            "sha": "9bcf122d072b5c02506975fcede14af7ce32fcd5",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "1d2a02644b19634b13bcce84c086d4d44a6dfc98",
+            "repo": {
+              "id": 1390179877,
+              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
+              "name": "AnimeArchive"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-24T04:00:36Z"
+    },
+    {
+      "id": "31114909857",
+      "type": "DeleteEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1326406301,
+        "name": "Aswanidev-vs/light",
+        "url": "https://api.github.com/repos/Aswanidev-vs/light"
+      },
+      "payload": {
+        "ref": "v1.0.1",
+        "ref_type": "tag",
+        "full_ref": "refs/tags/v1.0.1",
+        "pusher_type": "user"
+      },
+      "public": true,
+      "created_at": "2026-12-23T06:07:58Z"
+    },
+    {
+      "id": "31108465520",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1326406301,
+        "name": "Aswanidev-vs/light",
+        "url": "https://api.github.com/repos/Aswanidev-vs/light"
+      },
+      "payload": {
+        "repository_id": 1326406301,
+        "push_id": 56133169177,
+        "ref": "refs/heads/main",
+        "head": "6f250b8ed802ddfba1bf485c08c6ba4342884b27",
+        "before": "1f58b56527cc1f8685aed7a3b72efdbac93e9a70"
+      },
+      "public": true,
+      "created_at": "2026-12-23T06:59:39Z"
+    },
+    {
+      "id": "31108373882",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1326406301,
+        "name": "Aswanidev-vs/light",
+        "url": "https://api.github.com/repos/Aswanidev-vs/light"
+      },
+      "payload": {
+        "repository_id": 1326406301,
+        "push_id": 56133056810,
+        "ref": "refs/heads/feature",
+        "head": "fd3c1a7cc4a0a43f98c7e2fe04234f746db8a282",
+        "before": "f88898272b7958ee8002e9afb5372fea058666f2"
+      },
+      "public": true,
+      "created_at": "2026-12-23T06:58:51Z"
+    },
+    {
       "id": "31100728004",
       "type": "PushEvent",
       "actor": {
@@ -2867,14 +3454,14 @@
             "site_admin": false
           },
           "labels": [],
-          "state": "open",
+          "state": "closed",
           "locked": false,
           "assignees": [],
           "milestone": null,
           "comments": 0,
           "created_at": "2026-12-23T18:58:54Z",
-          "updated_at": "2026-12-23T18:58:54Z",
-          "closed_at": null,
+          "updated_at": "2026-12-24T04:18:41Z",
+          "closed_at": "2026-12-24T04:18:41Z",
           "assignee": null,
           "issue_field_values": [],
           "type": null,
@@ -2905,7 +3492,7 @@
           },
           "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/118/timeline",
           "performed_via_github_app": null,
-          "state_reason": null,
+          "state_reason": "completed",
           "pinned_comment": null
         }
       },
@@ -2940,7 +3527,7 @@
           "id": 7225161859,
           "node_id": "I_kwDOUtx2Jc8AAAABrqc4gw",
           "number": 117,
-          "title": "ui fix up",
+          "title": "Fix oversized mobile cut-card controls and viewer panel corner gap",
           "user": {
             "login": "Aswanidev-vs",
             "id": 178192591,
@@ -2963,7 +3550,7 @@
             "site_admin": false
           },
           "labels": [],
-          "state": "open",
+          "state": "closed",
           "locked": false,
           "assignees": [
             {
@@ -2991,8 +3578,8 @@
           "milestone": null,
           "comments": 0,
           "created_at": "2026-12-23T18:52:53Z",
-          "updated_at": "2026-12-23T18:53:34Z",
-          "closed_at": null,
+          "updated_at": "2026-12-24T06:22:52Z",
+          "closed_at": "2026-12-24T06:22:52Z",
           "assignee": {
             "login": "agniveshtm",
             "id": 192241934,
@@ -3028,7 +3615,7 @@
             "blocking": 0,
             "total_blocking": 0
           },
-          "body": "<img width=\"315\" height=\"304\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8afbc599-ba72-4621-99f3-9c85b566b581\" />\n\n\n<img width=\"303\" height=\"407\" alt=\"image\" src=\"https://github.com/user-attachments/assets/2c7b6393-d292-41ca-af07-b891a52a9f8a\" />\n\n\n<img width=\"352\" height=\"420\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ea2c6197-25fa-45b6-a28f-1fa2ec9a4fc0\" />\n\n\nin the first 2 images are the issues where in the mobile ui remove the checkbox and heart button  in the 3rd image is how it should look like on the mobile ui there are similar issue in the in multiple sections ",
+          "body": "<img width=\"315\" height=\"304\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8afbc599-ba72-4621-99f3-9c85b566b581\" />\n\n\n<img width=\"303\" height=\"407\" alt=\"image\" src=\"https://github.com/user-attachments/assets/2c7b6393-d292-41ca-af07-b891a52a9f8a\" />\n\n\n<img width=\"352\" height=\"420\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ea2c6197-25fa-45b6-a28f-1fa2ec9a4fc0\" />\n\n## Summary\n\nTwo related mobile-responsiveness defects when the site is opened on a phone / narrow touch screen:\n\n1. **Cut cards** — the favourite (heart) button, and the selection checkbox where shown, become grossly oversized relative to the shrunken mobile card and cover the artwork.\n2. **Opened cut (viewer)** — the details panel moving below the image keeps its wide-screen rounded corners, so the junction between the image area and the details area is mismatched and shows corner gaps.\n\nDesktop / wide-screen layout is not the problem and should not change.\n\n## Screenshot guide (images above, in order)\n\n- **Image 1** — problem: cut cards where **both** overlay controls are rendered (favourite heart, top-right, plus selection checkbox, top-left). Each control is a large dark square occupying a big share of the small mobile thumbnail.\n- **Image 2** — problem: cut cards where only the **favourite heart** is rendered (Anime Library → a series), again far too large for the mobile card.\n- **Image 3** — expected mobile look for the same cards as Image 2: clean thumbnails with only the title overlay at the bottom, no oversized checkbox/heart squares on the card.\n\n## Bug 1 — Oversized overlay controls on cut cards (mobile)\n\n### Where it happens\n\n- **Anime Library → open a series → “Cuts in this series”** (`/anime/[id]`): each cut card shows the favourite heart. This view is selection-off, so only the heart appears — but at mobile width it is disproportionately huge.\n- **Collections → open a collection** (`/collections/[id]`): each cut shows **two** overlay buttons — the favourite heart and the selection checkbox (used to select cuts for bulk actions such as remove-from-shelf).\n- The same cut card is reused elsewhere (Gallery, Home recent cuts, Favourites, Recently added), so the same defect should be checked in every section that renders these cards — the original report notes similar issues in multiple sections.\n\n### Current behaviour\n\n- On touch devices the controls are always visible (no hover to reveal them) at a fixed large size (44×44 px; `GalleryImageCard.vue`, `.plate__fav` / `.plate__select` under `@media (hover: none)`).\n- On mobile the masonry grid drops to two columns, so each card/thumbnail shrinks — but the buttons do not shrink with it. The result (Images 1–2) is that a single button covers a large fraction of the thumbnail, and with two buttons they together dominate the card and obscure the artwork.\n\n### Expected behaviour\n\n- On mobile / small touch cards, the resting card should look like **Image 3**: thumbnail plus title overlay only, with no oversized checkbox or heart square covering the image.\n- Desktop behaviour stays as-is: controls reveal on hover/focus, and favourited/selected state remains visible.\n- Hiding the on-card overlays on mobile must not silently delete the underlying actions:\n  - Favouriting remains available by opening the cut (the viewer's own favourite button is properly sized).\n  - Where a page relies on the selection checkbox (Gallery bulk actions, Collections remove-from-shelf), selection must remain reachable on mobile through an explicit affordance (e.g. a selection mode) rather than the always-on corner boxes — the resting mobile card itself must match Image 3 either way.\n\n## Bug 2 — Viewer details-panel corner mismatch when stacked (mobile)\n\n### Where it happens\n\nOpen any cut to full view (`ImageViewer.vue`: image/stage plus the “Moment details” sidebar/panel) on a narrow/mobile screen.\n\n### Current behaviour\n\n- Wide screen: image/stage on the left, details panel as a right-hand sidebar — this layout is fine.\n- Mobile: the layout correctly stacks — cut on top, metadata/details panel below it. That stacking decision itself is good and should be kept.\n- The defect is purely the corners at the junction: the details panel retains its rounded-corner (card/sidebar) treatment on its top corners, while the bottom of the image/stage area above it is completely flat/square. The mismatched junction leaves small corner gaps/notches (background showing between the rounded panel corners and the square stage edge) and reads as unfinished.\n\nLikely cause to check: the viewer aside uses the global `.panel` class (`app/assets/css/base.css`, `border-radius: var(--radius-panel)`), and the stacked breakpoint in `ImageViewer.vue` (`@media (max-width: 1023px)`) moves the panel under the stage without resetting that radius.\n\n### Expected behaviour\n\n- Keep the stacked mobile layout (image top, details below).\n- At the stacked breakpoint the panel's top corners must be square/flush with the bottom of the stage area: one continuous, edge-to-edge junction with a single divider line and **no corner gaps**.\n- Wide-screen side-by-side layout unchanged.\n\n## Acceptance criteria\n\n- [ ] Anime Library → series detail on a mobile-width/touch viewport: resting cut cards match Image 3 — no oversized heart overlay covering the thumbnail.\n- [ ] Collections → collection detail on mobile: resting cut cards show neither an oversized heart nor an oversized selection checkbox (Image 1 → Image 3 state); artwork is unobstructed; two-button cards no longer dominate the thumbnail.\n- [ ] All other sections rendering the same cut card (Gallery, Home, Favourites, Recently added) checked on mobile — no section left with oversized always-visible card controls.\n- [ ] Mobile functionality preserved: a cut can still be favourited from the opened cut/viewer, and bulk selection (where the page uses it) is still reachable on mobile via an explicit affordance — hiding the resting overlay does not remove the feature.\n- [ ] Desktop/hover unchanged: favourite/selection controls still reveal on hover/focus, favourited/selected state still visible, keyboard focus still visible.\n- [ ] Opened cut on mobile: details panel stacked below the image with square top corners flush against the stage — continuous junction, no corner gaps/notches.\n- [ ] Opened cut on wide screen: side-by-side image + details sidebar unchanged, no visual regression.\n- [ ] Verified in a real browser at mobile and desktop widths (signed-in, since the controls are auth-gated), with no console errors.\n\n## Out of scope\n\n- No desktop redesign of the cut card or viewer.\n- No change to the mobile layouts themselves (two-column card grid and stacked viewer stay); this issue is only the oversized card controls and the viewer panel corners.\n- Anonymous/read-only behaviour unchanged (controls already hidden for signed-out visitors).\n",
           "reactions": {
             "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/117/reactions",
             "total_count": 0,
@@ -3043,7 +3630,7 @@
           },
           "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/117/timeline",
           "performed_via_github_app": null,
-          "state_reason": null,
+          "state_reason": "completed",
           "pinned_comment": null
         },
         "assignee": {
@@ -3122,7 +3709,7 @@
           "id": 7225161859,
           "node_id": "I_kwDOUtx2Jc8AAAABrqc4gw",
           "number": 117,
-          "title": "ui fix up",
+          "title": "Fix oversized mobile cut-card controls and viewer panel corner gap",
           "user": {
             "login": "Aswanidev-vs",
             "id": 178192591,
@@ -3145,7 +3732,7 @@
             "site_admin": false
           },
           "labels": [],
-          "state": "open",
+          "state": "closed",
           "locked": false,
           "assignees": [
             {
@@ -3173,8 +3760,8 @@
           "milestone": null,
           "comments": 0,
           "created_at": "2026-12-23T18:52:53Z",
-          "updated_at": "2026-12-23T18:53:34Z",
-          "closed_at": null,
+          "updated_at": "2026-12-24T06:22:52Z",
+          "closed_at": "2026-12-24T06:22:52Z",
           "assignee": {
             "login": "agniveshtm",
             "id": 192241934,
@@ -3210,7 +3797,7 @@
             "blocking": 0,
             "total_blocking": 0
           },
-          "body": "<img width=\"315\" height=\"304\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8afbc599-ba72-4621-99f3-9c85b566b581\" />\n\n\n<img width=\"303\" height=\"407\" alt=\"image\" src=\"https://github.com/user-attachments/assets/2c7b6393-d292-41ca-af07-b891a52a9f8a\" />\n\n\n<img width=\"352\" height=\"420\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ea2c6197-25fa-45b6-a28f-1fa2ec9a4fc0\" />\n\n\nin the first 2 images are the issues where in the mobile ui remove the checkbox and heart button  in the 3rd image is how it should look like on the mobile ui there are similar issue in the in multiple sections ",
+          "body": "<img width=\"315\" height=\"304\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8afbc599-ba72-4621-99f3-9c85b566b581\" />\n\n\n<img width=\"303\" height=\"407\" alt=\"image\" src=\"https://github.com/user-attachments/assets/2c7b6393-d292-41ca-af07-b891a52a9f8a\" />\n\n\n<img width=\"352\" height=\"420\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ea2c6197-25fa-45b6-a28f-1fa2ec9a4fc0\" />\n\n## Summary\n\nTwo related mobile-responsiveness defects when the site is opened on a phone / narrow touch screen:\n\n1. **Cut cards** — the favourite (heart) button, and the selection checkbox where shown, become grossly oversized relative to the shrunken mobile card and cover the artwork.\n2. **Opened cut (viewer)** — the details panel moving below the image keeps its wide-screen rounded corners, so the junction between the image area and the details area is mismatched and shows corner gaps.\n\nDesktop / wide-screen layout is not the problem and should not change.\n\n## Screenshot guide (images above, in order)\n\n- **Image 1** — problem: cut cards where **both** overlay controls are rendered (favourite heart, top-right, plus selection checkbox, top-left). Each control is a large dark square occupying a big share of the small mobile thumbnail.\n- **Image 2** — problem: cut cards where only the **favourite heart** is rendered (Anime Library → a series), again far too large for the mobile card.\n- **Image 3** — expected mobile look for the same cards as Image 2: clean thumbnails with only the title overlay at the bottom, no oversized checkbox/heart squares on the card.\n\n## Bug 1 — Oversized overlay controls on cut cards (mobile)\n\n### Where it happens\n\n- **Anime Library → open a series → “Cuts in this series”** (`/anime/[id]`): each cut card shows the favourite heart. This view is selection-off, so only the heart appears — but at mobile width it is disproportionately huge.\n- **Collections → open a collection** (`/collections/[id]`): each cut shows **two** overlay buttons — the favourite heart and the selection checkbox (used to select cuts for bulk actions such as remove-from-shelf).\n- The same cut card is reused elsewhere (Gallery, Home recent cuts, Favourites, Recently added), so the same defect should be checked in every section that renders these cards — the original report notes similar issues in multiple sections.\n\n### Current behaviour\n\n- On touch devices the controls are always visible (no hover to reveal them) at a fixed large size (44×44 px; `GalleryImageCard.vue`, `.plate__fav` / `.plate__select` under `@media (hover: none)`).\n- On mobile the masonry grid drops to two columns, so each card/thumbnail shrinks — but the buttons do not shrink with it. The result (Images 1–2) is that a single button covers a large fraction of the thumbnail, and with two buttons they together dominate the card and obscure the artwork.\n\n### Expected behaviour\n\n- On mobile / small touch cards, the resting card should look like **Image 3**: thumbnail plus title overlay only, with no oversized checkbox or heart square covering the image.\n- Desktop behaviour stays as-is: controls reveal on hover/focus, and favourited/selected state remains visible.\n- Hiding the on-card overlays on mobile must not silently delete the underlying actions:\n  - Favouriting remains available by opening the cut (the viewer's own favourite button is properly sized).\n  - Where a page relies on the selection checkbox (Gallery bulk actions, Collections remove-from-shelf), selection must remain reachable on mobile through an explicit affordance (e.g. a selection mode) rather than the always-on corner boxes — the resting mobile card itself must match Image 3 either way.\n\n## Bug 2 — Viewer details-panel corner mismatch when stacked (mobile)\n\n### Where it happens\n\nOpen any cut to full view (`ImageViewer.vue`: image/stage plus the “Moment details” sidebar/panel) on a narrow/mobile screen.\n\n### Current behaviour\n\n- Wide screen: image/stage on the left, details panel as a right-hand sidebar — this layout is fine.\n- Mobile: the layout correctly stacks — cut on top, metadata/details panel below it. That stacking decision itself is good and should be kept.\n- The defect is purely the corners at the junction: the details panel retains its rounded-corner (card/sidebar) treatment on its top corners, while the bottom of the image/stage area above it is completely flat/square. The mismatched junction leaves small corner gaps/notches (background showing between the rounded panel corners and the square stage edge) and reads as unfinished.\n\nLikely cause to check: the viewer aside uses the global `.panel` class (`app/assets/css/base.css`, `border-radius: var(--radius-panel)`), and the stacked breakpoint in `ImageViewer.vue` (`@media (max-width: 1023px)`) moves the panel under the stage without resetting that radius.\n\n### Expected behaviour\n\n- Keep the stacked mobile layout (image top, details below).\n- At the stacked breakpoint the panel's top corners must be square/flush with the bottom of the stage area: one continuous, edge-to-edge junction with a single divider line and **no corner gaps**.\n- Wide-screen side-by-side layout unchanged.\n\n## Acceptance criteria\n\n- [ ] Anime Library → series detail on a mobile-width/touch viewport: resting cut cards match Image 3 — no oversized heart overlay covering the thumbnail.\n- [ ] Collections → collection detail on mobile: resting cut cards show neither an oversized heart nor an oversized selection checkbox (Image 1 → Image 3 state); artwork is unobstructed; two-button cards no longer dominate the thumbnail.\n- [ ] All other sections rendering the same cut card (Gallery, Home, Favourites, Recently added) checked on mobile — no section left with oversized always-visible card controls.\n- [ ] Mobile functionality preserved: a cut can still be favourited from the opened cut/viewer, and bulk selection (where the page uses it) is still reachable on mobile via an explicit affordance — hiding the resting overlay does not remove the feature.\n- [ ] Desktop/hover unchanged: favourite/selection controls still reveal on hover/focus, favourited/selected state still visible, keyboard focus still visible.\n- [ ] Opened cut on mobile: details panel stacked below the image with square top corners flush against the stage — continuous junction, no corner gaps/notches.\n- [ ] Opened cut on wide screen: side-by-side image + details sidebar unchanged, no visual regression.\n- [ ] Verified in a real browser at mobile and desktop widths (signed-in, since the controls are auth-gated), with no console errors.\n\n## Out of scope\n\n- No desktop redesign of the cut card or viewer.\n- No change to the mobile layouts themselves (two-column card grid and stacked viewer stay); this issue is only the oversized card controls and the viewer panel corners.\n- Anonymous/read-only behaviour unchanged (controls already hidden for signed-out visitors).\n",
           "reactions": {
             "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/117/reactions",
             "total_count": 0,
@@ -3225,7 +3812,7 @@
           },
           "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/117/timeline",
           "performed_via_github_app": null,
-          "state_reason": null,
+          "state_reason": "completed",
           "pinned_comment": null
         },
         "assignee": null,
@@ -3262,7 +3849,7 @@
           "id": 7225161859,
           "node_id": "I_kwDOUtx2Jc8AAAABrqc4gw",
           "number": 117,
-          "title": "ui fix up",
+          "title": "Fix oversized mobile cut-card controls and viewer panel corner gap",
           "user": {
             "login": "Aswanidev-vs",
             "id": 178192591,
@@ -3285,7 +3872,7 @@
             "site_admin": false
           },
           "labels": [],
-          "state": "open",
+          "state": "closed",
           "locked": false,
           "assignees": [
             {
@@ -3313,8 +3900,8 @@
           "milestone": null,
           "comments": 0,
           "created_at": "2026-12-23T18:52:53Z",
-          "updated_at": "2026-12-23T18:53:34Z",
-          "closed_at": null,
+          "updated_at": "2026-12-24T06:22:52Z",
+          "closed_at": "2026-12-24T06:22:52Z",
           "assignee": {
             "login": "agniveshtm",
             "id": 192241934,
@@ -3350,7 +3937,7 @@
             "blocking": 0,
             "total_blocking": 0
           },
-          "body": "<img width=\"315\" height=\"304\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8afbc599-ba72-4621-99f3-9c85b566b581\" />\n\n\n<img width=\"303\" height=\"407\" alt=\"image\" src=\"https://github.com/user-attachments/assets/2c7b6393-d292-41ca-af07-b891a52a9f8a\" />\n\n\n<img width=\"352\" height=\"420\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ea2c6197-25fa-45b6-a28f-1fa2ec9a4fc0\" />\n\n\nin the first 2 images are the issues where in the mobile ui remove the checkbox and heart button  in the 3rd image is how it should look like on the mobile ui there are similar issue in the in multiple sections ",
+          "body": "<img width=\"315\" height=\"304\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8afbc599-ba72-4621-99f3-9c85b566b581\" />\n\n\n<img width=\"303\" height=\"407\" alt=\"image\" src=\"https://github.com/user-attachments/assets/2c7b6393-d292-41ca-af07-b891a52a9f8a\" />\n\n\n<img width=\"352\" height=\"420\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ea2c6197-25fa-45b6-a28f-1fa2ec9a4fc0\" />\n\n## Summary\n\nTwo related mobile-responsiveness defects when the site is opened on a phone / narrow touch screen:\n\n1. **Cut cards** — the favourite (heart) button, and the selection checkbox where shown, become grossly oversized relative to the shrunken mobile card and cover the artwork.\n2. **Opened cut (viewer)** — the details panel moving below the image keeps its wide-screen rounded corners, so the junction between the image area and the details area is mismatched and shows corner gaps.\n\nDesktop / wide-screen layout is not the problem and should not change.\n\n## Screenshot guide (images above, in order)\n\n- **Image 1** — problem: cut cards where **both** overlay controls are rendered (favourite heart, top-right, plus selection checkbox, top-left). Each control is a large dark square occupying a big share of the small mobile thumbnail.\n- **Image 2** — problem: cut cards where only the **favourite heart** is rendered (Anime Library → a series), again far too large for the mobile card.\n- **Image 3** — expected mobile look for the same cards as Image 2: clean thumbnails with only the title overlay at the bottom, no oversized checkbox/heart squares on the card.\n\n## Bug 1 — Oversized overlay controls on cut cards (mobile)\n\n### Where it happens\n\n- **Anime Library → open a series → “Cuts in this series”** (`/anime/[id]`): each cut card shows the favourite heart. This view is selection-off, so only the heart appears — but at mobile width it is disproportionately huge.\n- **Collections → open a collection** (`/collections/[id]`): each cut shows **two** overlay buttons — the favourite heart and the selection checkbox (used to select cuts for bulk actions such as remove-from-shelf).\n- The same cut card is reused elsewhere (Gallery, Home recent cuts, Favourites, Recently added), so the same defect should be checked in every section that renders these cards — the original report notes similar issues in multiple sections.\n\n### Current behaviour\n\n- On touch devices the controls are always visible (no hover to reveal them) at a fixed large size (44×44 px; `GalleryImageCard.vue`, `.plate__fav` / `.plate__select` under `@media (hover: none)`).\n- On mobile the masonry grid drops to two columns, so each card/thumbnail shrinks — but the buttons do not shrink with it. The result (Images 1–2) is that a single button covers a large fraction of the thumbnail, and with two buttons they together dominate the card and obscure the artwork.\n\n### Expected behaviour\n\n- On mobile / small touch cards, the resting card should look like **Image 3**: thumbnail plus title overlay only, with no oversized checkbox or heart square covering the image.\n- Desktop behaviour stays as-is: controls reveal on hover/focus, and favourited/selected state remains visible.\n- Hiding the on-card overlays on mobile must not silently delete the underlying actions:\n  - Favouriting remains available by opening the cut (the viewer's own favourite button is properly sized).\n  - Where a page relies on the selection checkbox (Gallery bulk actions, Collections remove-from-shelf), selection must remain reachable on mobile through an explicit affordance (e.g. a selection mode) rather than the always-on corner boxes — the resting mobile card itself must match Image 3 either way.\n\n## Bug 2 — Viewer details-panel corner mismatch when stacked (mobile)\n\n### Where it happens\n\nOpen any cut to full view (`ImageViewer.vue`: image/stage plus the “Moment details” sidebar/panel) on a narrow/mobile screen.\n\n### Current behaviour\n\n- Wide screen: image/stage on the left, details panel as a right-hand sidebar — this layout is fine.\n- Mobile: the layout correctly stacks — cut on top, metadata/details panel below it. That stacking decision itself is good and should be kept.\n- The defect is purely the corners at the junction: the details panel retains its rounded-corner (card/sidebar) treatment on its top corners, while the bottom of the image/stage area above it is completely flat/square. The mismatched junction leaves small corner gaps/notches (background showing between the rounded panel corners and the square stage edge) and reads as unfinished.\n\nLikely cause to check: the viewer aside uses the global `.panel` class (`app/assets/css/base.css`, `border-radius: var(--radius-panel)`), and the stacked breakpoint in `ImageViewer.vue` (`@media (max-width: 1023px)`) moves the panel under the stage without resetting that radius.\n\n### Expected behaviour\n\n- Keep the stacked mobile layout (image top, details below).\n- At the stacked breakpoint the panel's top corners must be square/flush with the bottom of the stage area: one continuous, edge-to-edge junction with a single divider line and **no corner gaps**.\n- Wide-screen side-by-side layout unchanged.\n\n## Acceptance criteria\n\n- [ ] Anime Library → series detail on a mobile-width/touch viewport: resting cut cards match Image 3 — no oversized heart overlay covering the thumbnail.\n- [ ] Collections → collection detail on mobile: resting cut cards show neither an oversized heart nor an oversized selection checkbox (Image 1 → Image 3 state); artwork is unobstructed; two-button cards no longer dominate the thumbnail.\n- [ ] All other sections rendering the same cut card (Gallery, Home, Favourites, Recently added) checked on mobile — no section left with oversized always-visible card controls.\n- [ ] Mobile functionality preserved: a cut can still be favourited from the opened cut/viewer, and bulk selection (where the page uses it) is still reachable on mobile via an explicit affordance — hiding the resting overlay does not remove the feature.\n- [ ] Desktop/hover unchanged: favourite/selection controls still reveal on hover/focus, favourited/selected state still visible, keyboard focus still visible.\n- [ ] Opened cut on mobile: details panel stacked below the image with square top corners flush against the stage — continuous junction, no corner gaps/notches.\n- [ ] Opened cut on wide screen: side-by-side image + details sidebar unchanged, no visual regression.\n- [ ] Verified in a real browser at mobile and desktop widths (signed-in, since the controls are auth-gated), with no console errors.\n\n## Out of scope\n\n- No desktop redesign of the cut card or viewer.\n- No change to the mobile layouts themselves (two-column card grid and stacked viewer stay); this issue is only the oversized card controls and the viewer panel corners.\n- Anonymous/read-only behaviour unchanged (controls already hidden for signed-out visitors).\n",
           "reactions": {
             "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/117/reactions",
             "total_count": 0,
@@ -3365,7 +3952,7 @@
           },
           "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/117/timeline",
           "performed_via_github_app": null,
-          "state_reason": null,
+          "state_reason": "completed",
           "pinned_comment": null
         },
         "assignee": {
@@ -3444,7 +4031,7 @@
           "id": 7225161859,
           "node_id": "I_kwDOUtx2Jc8AAAABrqc4gw",
           "number": 117,
-          "title": "ui fix up",
+          "title": "Fix oversized mobile cut-card controls and viewer panel corner gap",
           "user": {
             "login": "Aswanidev-vs",
             "id": 178192591,
@@ -3467,7 +4054,7 @@
             "site_admin": false
           },
           "labels": [],
-          "state": "open",
+          "state": "closed",
           "locked": false,
           "assignees": [
             {
@@ -3495,8 +4082,8 @@
           "milestone": null,
           "comments": 0,
           "created_at": "2026-12-23T18:52:53Z",
-          "updated_at": "2026-12-23T18:53:34Z",
-          "closed_at": null,
+          "updated_at": "2026-12-24T06:22:52Z",
+          "closed_at": "2026-12-24T06:22:52Z",
           "assignee": {
             "login": "agniveshtm",
             "id": 192241934,
@@ -3532,7 +4119,7 @@
             "blocking": 0,
             "total_blocking": 0
           },
-          "body": "<img width=\"315\" height=\"304\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8afbc599-ba72-4621-99f3-9c85b566b581\" />\n\n\n<img width=\"303\" height=\"407\" alt=\"image\" src=\"https://github.com/user-attachments/assets/2c7b6393-d292-41ca-af07-b891a52a9f8a\" />\n\n\n<img width=\"352\" height=\"420\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ea2c6197-25fa-45b6-a28f-1fa2ec9a4fc0\" />\n\n\nin the first 2 images are the issues where in the mobile ui remove the checkbox and heart button  in the 3rd image is how it should look like on the mobile ui there are similar issue in the in multiple sections ",
+          "body": "<img width=\"315\" height=\"304\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8afbc599-ba72-4621-99f3-9c85b566b581\" />\n\n\n<img width=\"303\" height=\"407\" alt=\"image\" src=\"https://github.com/user-attachments/assets/2c7b6393-d292-41ca-af07-b891a52a9f8a\" />\n\n\n<img width=\"352\" height=\"420\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ea2c6197-25fa-45b6-a28f-1fa2ec9a4fc0\" />\n\n## Summary\n\nTwo related mobile-responsiveness defects when the site is opened on a phone / narrow touch screen:\n\n1. **Cut cards** — the favourite (heart) button, and the selection checkbox where shown, become grossly oversized relative to the shrunken mobile card and cover the artwork.\n2. **Opened cut (viewer)** — the details panel moving below the image keeps its wide-screen rounded corners, so the junction between the image area and the details area is mismatched and shows corner gaps.\n\nDesktop / wide-screen layout is not the problem and should not change.\n\n## Screenshot guide (images above, in order)\n\n- **Image 1** — problem: cut cards where **both** overlay controls are rendered (favourite heart, top-right, plus selection checkbox, top-left). Each control is a large dark square occupying a big share of the small mobile thumbnail.\n- **Image 2** — problem: cut cards where only the **favourite heart** is rendered (Anime Library → a series), again far too large for the mobile card.\n- **Image 3** — expected mobile look for the same cards as Image 2: clean thumbnails with only the title overlay at the bottom, no oversized checkbox/heart squares on the card.\n\n## Bug 1 — Oversized overlay controls on cut cards (mobile)\n\n### Where it happens\n\n- **Anime Library → open a series → “Cuts in this series”** (`/anime/[id]`): each cut card shows the favourite heart. This view is selection-off, so only the heart appears — but at mobile width it is disproportionately huge.\n- **Collections → open a collection** (`/collections/[id]`): each cut shows **two** overlay buttons — the favourite heart and the selection checkbox (used to select cuts for bulk actions such as remove-from-shelf).\n- The same cut card is reused elsewhere (Gallery, Home recent cuts, Favourites, Recently added), so the same defect should be checked in every section that renders these cards — the original report notes similar issues in multiple sections.\n\n### Current behaviour\n\n- On touch devices the controls are always visible (no hover to reveal them) at a fixed large size (44×44 px; `GalleryImageCard.vue`, `.plate__fav` / `.plate__select` under `@media (hover: none)`).\n- On mobile the masonry grid drops to two columns, so each card/thumbnail shrinks — but the buttons do not shrink with it. The result (Images 1–2) is that a single button covers a large fraction of the thumbnail, and with two buttons they together dominate the card and obscure the artwork.\n\n### Expected behaviour\n\n- On mobile / small touch cards, the resting card should look like **Image 3**: thumbnail plus title overlay only, with no oversized checkbox or heart square covering the image.\n- Desktop behaviour stays as-is: controls reveal on hover/focus, and favourited/selected state remains visible.\n- Hiding the on-card overlays on mobile must not silently delete the underlying actions:\n  - Favouriting remains available by opening the cut (the viewer's own favourite button is properly sized).\n  - Where a page relies on the selection checkbox (Gallery bulk actions, Collections remove-from-shelf), selection must remain reachable on mobile through an explicit affordance (e.g. a selection mode) rather than the always-on corner boxes — the resting mobile card itself must match Image 3 either way.\n\n## Bug 2 — Viewer details-panel corner mismatch when stacked (mobile)\n\n### Where it happens\n\nOpen any cut to full view (`ImageViewer.vue`: image/stage plus the “Moment details” sidebar/panel) on a narrow/mobile screen.\n\n### Current behaviour\n\n- Wide screen: image/stage on the left, details panel as a right-hand sidebar — this layout is fine.\n- Mobile: the layout correctly stacks — cut on top, metadata/details panel below it. That stacking decision itself is good and should be kept.\n- The defect is purely the corners at the junction: the details panel retains its rounded-corner (card/sidebar) treatment on its top corners, while the bottom of the image/stage area above it is completely flat/square. The mismatched junction leaves small corner gaps/notches (background showing between the rounded panel corners and the square stage edge) and reads as unfinished.\n\nLikely cause to check: the viewer aside uses the global `.panel` class (`app/assets/css/base.css`, `border-radius: var(--radius-panel)`), and the stacked breakpoint in `ImageViewer.vue` (`@media (max-width: 1023px)`) moves the panel under the stage without resetting that radius.\n\n### Expected behaviour\n\n- Keep the stacked mobile layout (image top, details below).\n- At the stacked breakpoint the panel's top corners must be square/flush with the bottom of the stage area: one continuous, edge-to-edge junction with a single divider line and **no corner gaps**.\n- Wide-screen side-by-side layout unchanged.\n\n## Acceptance criteria\n\n- [ ] Anime Library → series detail on a mobile-width/touch viewport: resting cut cards match Image 3 — no oversized heart overlay covering the thumbnail.\n- [ ] Collections → collection detail on mobile: resting cut cards show neither an oversized heart nor an oversized selection checkbox (Image 1 → Image 3 state); artwork is unobstructed; two-button cards no longer dominate the thumbnail.\n- [ ] All other sections rendering the same cut card (Gallery, Home, Favourites, Recently added) checked on mobile — no section left with oversized always-visible card controls.\n- [ ] Mobile functionality preserved: a cut can still be favourited from the opened cut/viewer, and bulk selection (where the page uses it) is still reachable on mobile via an explicit affordance — hiding the resting overlay does not remove the feature.\n- [ ] Desktop/hover unchanged: favourite/selection controls still reveal on hover/focus, favourited/selected state still visible, keyboard focus still visible.\n- [ ] Opened cut on mobile: details panel stacked below the image with square top corners flush against the stage — continuous junction, no corner gaps/notches.\n- [ ] Opened cut on wide screen: side-by-side image + details sidebar unchanged, no visual regression.\n- [ ] Verified in a real browser at mobile and desktop widths (signed-in, since the controls are auth-gated), with no console errors.\n\n## Out of scope\n\n- No desktop redesign of the cut card or viewer.\n- No change to the mobile layouts themselves (two-column card grid and stacked viewer stay); this issue is only the oversized card controls and the viewer panel corners.\n- Anonymous/read-only behaviour unchanged (controls already hidden for signed-out visitors).\n",
           "reactions": {
             "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/117/reactions",
             "total_count": 0,
@@ -3547,7 +4134,7 @@
           },
           "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/117/timeline",
           "performed_via_github_app": null,
-          "state_reason": null,
+          "state_reason": "completed",
           "pinned_comment": null
         }
       },
@@ -3605,7 +4192,7 @@
             "site_admin": false
           },
           "labels": [],
-          "state": "open",
+          "state": "closed",
           "locked": false,
           "assignees": [
             {
@@ -3633,8 +4220,8 @@
           "milestone": null,
           "comments": 0,
           "created_at": "2026-12-23T14:39:40Z",
-          "updated_at": "2026-12-23T18:46:09Z",
-          "closed_at": null,
+          "updated_at": "2026-12-24T04:06:06Z",
+          "closed_at": "2026-12-24T04:06:06Z",
           "assignee": {
             "login": "Aswanidev-vs",
             "id": 178192591,
@@ -3685,7 +4272,7 @@
           },
           "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/113/timeline",
           "performed_via_github_app": null,
-          "state_reason": null,
+          "state_reason": "completed",
           "pinned_comment": null
         },
         "assignee": {
@@ -4546,7 +5133,7 @@
             "site_admin": false
           },
           "labels": [],
-          "state": "open",
+          "state": "closed",
           "locked": false,
           "assignees": [
             {
@@ -4574,8 +5161,8 @@
           "milestone": null,
           "comments": 0,
           "created_at": "2026-12-23T14:39:40Z",
-          "updated_at": "2026-12-23T18:46:09Z",
-          "closed_at": null,
+          "updated_at": "2026-12-24T04:06:06Z",
+          "closed_at": "2026-12-24T04:06:06Z",
           "assignee": {
             "login": "Aswanidev-vs",
             "id": 178192591,
@@ -4626,7 +5213,7 @@
           },
           "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/113/timeline",
           "performed_via_github_app": null,
-          "state_reason": null,
+          "state_reason": "completed",
           "pinned_comment": null
         }
       },
@@ -7372,512 +7959,6 @@
       },
       "public": true,
       "created_at": "2026-12-21T20:55:51Z"
-    },
-    {
-      "id": "24307422390",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "merged",
-        "number": 91,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/91",
-          "id": 5960611739,
-          "number": 91,
-          "head": {
-            "ref": "feature",
-            "sha": "5d61a2c6444a887f24b1ff70176a1cd0fbcda400",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "47ca5ca14ba223ad0a15dff4124899b4ccd19be2",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-21T20:49:56Z"
-    },
-    {
-      "id": "24307254280",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "opened",
-        "number": 91,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/91",
-          "id": 5960611739,
-          "number": 91,
-          "head": {
-            "ref": "feature",
-            "sha": "5d61a2c6444a887f24b1ff70176a1cd0fbcda400",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "47ca5ca14ba223ad0a15dff4124899b4ccd19be2",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-21T20:48:22Z"
-    },
-    {
-      "id": "24303287421",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "merged",
-        "number": 89,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/89",
-          "id": 5959957626,
-          "number": 89,
-          "head": {
-            "ref": "feature",
-            "sha": "f205b77544d15af1abbb4c44ff5291cdf8d63887",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "1dfbf286a7e44e2ed75311b7892afc13e23a7089",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-21T20:11:45Z"
-    },
-    {
-      "id": "24303026218",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "opened",
-        "number": 89,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/89",
-          "id": 5959957626,
-          "number": 89,
-          "head": {
-            "ref": "feature",
-            "sha": "f205b77544d15af1abbb4c44ff5291cdf8d63887",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "1dfbf286a7e44e2ed75311b7892afc13e23a7089",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-21T20:09:20Z"
-    },
-    {
-      "id": "24301643670",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "merged",
-        "number": 88,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/88",
-          "id": 5959689235,
-          "number": 88,
-          "head": {
-            "ref": "feature",
-            "sha": "1066f96c7e31f8d648a25e074332d236406f94dd",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "b74efa3c94acb3f9152ec8d8e273215e68e56bd1",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-21T19:56:32Z"
-    },
-    {
-      "id": "24301315411",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "opened",
-        "number": 88,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/88",
-          "id": 5959689235,
-          "number": 88,
-          "head": {
-            "ref": "feature",
-            "sha": "1066f96c7e31f8d648a25e074332d236406f94dd",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "b74efa3c94acb3f9152ec8d8e273215e68e56bd1",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-21T19:53:34Z"
-    },
-    {
-      "id": "24299943407",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "merged",
-        "number": 87,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/87",
-          "id": 5959445905,
-          "number": 87,
-          "head": {
-            "ref": "feature",
-            "sha": "ff44a3a34b6af06a0f36dbb6cae97710ce09c1e5",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "23ca616c3df06dbb768c0e2745cb746c804a32db",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-21T19:40:42Z"
-    },
-    {
-      "id": "24299757946",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "opened",
-        "number": 87,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/87",
-          "id": 5959445905,
-          "number": 87,
-          "head": {
-            "ref": "feature",
-            "sha": "ff44a3a34b6af06a0f36dbb6cae97710ce09c1e5",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "23ca616c3df06dbb768c0e2745cb746c804a32db",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-21T19:38:55Z"
-    },
-    {
-      "id": "24293361583",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "merged",
-        "number": 86,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/86",
-          "id": 5958457048,
-          "number": 86,
-          "head": {
-            "ref": "feature",
-            "sha": "9b1526b63b22f741ee97381288a95eedcf36bcf0",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "7339a23bf42e063f2a33c1ece1b7e300c7908ace",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-21T18:39:01Z"
-    },
-    {
-      "id": "24293148921",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "opened",
-        "number": 86,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/86",
-          "id": 5958457048,
-          "number": 86,
-          "head": {
-            "ref": "feature",
-            "sha": "9b1526b63b22f741ee97381288a95eedcf36bcf0",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "7339a23bf42e063f2a33c1ece1b7e300c7908ace",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-21T18:37:11Z"
-    },
-    {
-      "id": "24292059443",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "merged",
-        "number": 85,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/85",
-          "id": 5958261535,
-          "number": 85,
-          "head": {
-            "ref": "feature",
-            "sha": "71885fa23bc31b4d9d6164104b4e85f3a24a6d64",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "0678a10639441f88e09b4ff8dc9b97b2142b8670",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-21T18:27:10Z"
     }
   ],
   "releases": [
@@ -7976,9 +8057,9 @@
     "Perl": 438,
     "PowerShell": 12947,
     "Procfile": 88,
-    "Python": 882478,
+    "Python": 945198,
     "Shell": 34404,
-    "TypeScript": 2569988,
-    "Vue": 2315137
+    "TypeScript": 2583738,
+    "Vue": 2323386
   }
 }
