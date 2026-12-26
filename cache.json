@@ -1,5 +1,5 @@
 {
-  "ts": 1798316289508,
+  "ts": 1798328795196,
   "user": {
     "login": "Aswanidev-vs",
     "name": "Aswanidev vs",
@@ -1073,7 +1073,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Portfolio",
       "homepage": "https://aswanidev-vs.github.io/Portfolio/",
-      "pushed_at": "2026-12-26T16:29:21Z",
+      "pushed_at": "2026-12-26T20:18:10Z",
       "created_at": "2025-09-03T16:31:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -2667,6 +2667,32 @@
     }
   ],
   "activity": [
+    {
+      "id": "31399670506",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "repository_id": 1390179877,
+        "push_id": 56576594484,
+        "ref": "refs/heads/main",
+        "head": "3df7a92749a290b1712c8a368c26e78a55d8161c",
+        "before": "0f650afb67fa42fe65c588a3dd969129d79f36f1"
+      },
+      "public": true,
+      "created_at": "2026-12-25T08:35:51Z"
+    },
     {
       "id": "31391210776",
       "type": "PushEvent",
@@ -6890,52 +6916,6 @@
       },
       "public": true,
       "created_at": "2026-12-23T17:51:24Z"
-    },
-    {
-      "id": "24615736622",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1456054748,
-        "name": "Aswanidev-vs/Gitakure",
-        "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure"
-      },
-      "payload": {
-        "action": "opened",
-        "number": 19,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/pulls/19",
-          "id": 6008583929,
-          "number": 19,
-          "head": {
-            "ref": "dev",
-            "sha": "48184853ea1c4f9a49df56800305580f13ce6921",
-            "repo": {
-              "id": 1456054748,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
-              "name": "Gitakure"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "0893bdc714e5d3447bb19bef2fa5bfe3d3ff3177",
-            "repo": {
-              "id": 1456054748,
-              "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
-              "name": "Gitakure"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-23T17:50:06Z"
     }
   ],
   "releases": [
