@@ -1,5 +1,5 @@
 {
-  "ts": 1798302560287,
+  "ts": 1798316289508,
   "user": {
     "login": "Aswanidev-vs",
     "name": "Aswanidev vs",
@@ -19,7 +19,7 @@
       "homepage": "https://aswanidev-vs.github.io/panda-editor/",
       "pushed_at": "2026-12-26T05:16:58Z",
       "created_at": "2026-05-09T18:17:35Z",
-      "stargazers_count": 1,
+      "stargazers_count": 2,
       "forks_count": 0,
       "fork": false,
       "language": "Go",
@@ -1056,7 +1056,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Aswanidev-vs",
       "homepage": null,
-      "pushed_at": "2026-12-26T04:25:36Z",
+      "pushed_at": "2026-12-26T17:16:00Z",
       "created_at": "2025-07-06T07:36:50Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -1073,7 +1073,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Portfolio",
       "homepage": "https://aswanidev-vs.github.io/Portfolio/",
-      "pushed_at": "2026-12-26T10:18:11Z",
+      "pushed_at": "2026-12-26T16:29:21Z",
       "created_at": "2025-09-03T16:31:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -2667,6 +2667,202 @@
     }
   ],
   "activity": [
+    {
+      "id": "31391210776",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1297710346,
+        "name": "Aswanidev-vs/Miku",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Miku"
+      },
+      "payload": {
+        "repository_id": 1297710346,
+        "push_id": 56719088181,
+        "ref": "refs/heads/dependabot/npm_and_yarn/frontend/vue-router-5.7.6",
+        "head": "74ede5578edbcde9568a33f5f1a0cfaf7f06abd2",
+        "before": "bb9b1d5061f6b22fd742d376300da656fb3a92eb"
+      },
+      "public": true,
+      "created_at": "2026-12-26T03:57:39Z"
+    },
+    {
+      "id": "24975163572",
+      "type": "IssuesEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1357931947,
+        "name": "Aswanidev-vs/Chest",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Chest"
+      },
+      "payload": {
+        "action": "opened",
+        "issue": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/Chest/issues/67",
+          "repository_url": "https://api.github.com/repos/Aswanidev-vs/Chest",
+          "labels_url": "https://api.github.com/repos/Aswanidev-vs/Chest/issues/67/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Aswanidev-vs/Chest/issues/67/comments",
+          "events_url": "https://api.github.com/repos/Aswanidev-vs/Chest/issues/67/events",
+          "html_url": "https://github.com/Aswanidev-vs/Chest/issues/67",
+          "id": 7294950744,
+          "node_id": "I_kwDOUPBlq88AAAABstAdWA",
+          "number": 67,
+          "title": "issue in the rendering",
+          "user": {
+            "login": "Aswanidev-vs",
+            "id": 178192591,
+            "node_id": "U_kgDOCp8Azw",
+            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Aswanidev-vs",
+            "html_url": "https://github.com/Aswanidev-vs",
+            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
+            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
+            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
+            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
+            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [],
+          "state": "open",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2026-12-26T17:43:05Z",
+          "updated_at": "2026-12-26T17:43:05Z",
+          "closed_at": null,
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "<img width=\"784\" height=\"427\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b132c40e-57a7-4424-adc6-30cf92da4c28\" />",
+          "reactions": {
+            "url": "https://api.github.com/repos/Aswanidev-vs/Chest/issues/67/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/Chest/issues/67/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null,
+          "pinned_comment": null
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-26T17:43:06Z"
+    },
+    {
+      "id": "31385601272",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1234082588,
+        "name": "Aswanidev-vs/panda-editor",
+        "url": "https://api.github.com/repos/Aswanidev-vs/panda-editor"
+      },
+      "payload": {
+        "repository_id": 1234082588,
+        "push_id": 56655645266,
+        "ref": "refs/heads/main",
+        "head": "fcef000ca57a3a406552d744d151d4ab855bec3a",
+        "before": "a801f010c7287f8902c5781155e7b664805d0ffd"
+      },
+      "public": true,
+      "created_at": "2026-12-25T18:55:22Z"
+    },
+    {
+      "id": "24971303152",
+      "type": "WatchEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1451288212,
+        "name": "dkaraush/tinyasr",
+        "url": "https://api.github.com/repos/dkaraush/tinyasr"
+      },
+      "payload": {
+        "action": "started"
+      },
+      "public": true,
+      "created_at": "2026-12-26T16:52:23Z"
+    },
+    {
+      "id": "31380884928",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1297710346,
+        "name": "Aswanidev-vs/Miku",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Miku"
+      },
+      "payload": {
+        "repository_id": 1297710346,
+        "push_id": 56719198629,
+        "ref": "refs/heads/main",
+        "head": "2a78988a072c8326accb667f7655f507a2156935",
+        "before": "5a64491a641892ae6533f17097d0fcd849137151"
+      },
+      "public": true,
+      "created_at": "2026-12-26T03:58:40Z"
+    },
     {
       "id": "31359466467",
       "type": "PushEvent",
@@ -6740,535 +6936,6 @@
       },
       "public": true,
       "created_at": "2026-12-23T17:50:06Z"
-    },
-    {
-      "id": "24614847446",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "opened",
-        "number": 115,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/115",
-          "id": 6008451493,
-          "number": 115,
-          "head": {
-            "ref": "feature",
-            "sha": "a1284ada5106f32c4cc37541aa083baa6fe2b18a",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "1330f1ceae3242af4d4054632b340d9c2221088d",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-23T17:43:17Z"
-    },
-    {
-      "id": "24610996817",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "assigned",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/114",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/114/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/114/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/114/events",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/114",
-          "id": 7222776639,
-          "node_id": "I_kwDOUtx2Jc8AAAABroLTPw",
-          "number": 114,
-          "title": "new feature",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [],
-          "state": "closed",
-          "locked": false,
-          "assignees": [
-            {
-              "login": "Aswanidev-vs",
-              "id": 178192591,
-              "node_id": "U_kgDOCp8Azw",
-              "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/Aswanidev-vs",
-              "html_url": "https://github.com/Aswanidev-vs",
-              "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-              "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-              "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-              "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-              "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-              "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-              "type": "User",
-              "user_view_type": "public",
-              "site_admin": false
-            }
-          ],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-23T17:12:06Z",
-          "updated_at": "2026-12-23T17:59:51Z",
-          "closed_at": "2026-12-23T17:59:51Z",
-          "assignee": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "Add a dynamic ambient mode that automatically extracts the dominant and accent colors from the current image and projects a soft, glowing backdrop behind it—creating an immersive, edge-to-edge atmosphere that shifts seamlessly whenever the image changes, without requiring GPU acceleration.\n\nLightweight color extraction: Downsample the image on the CPU to a tiny thumbnail (e.g., 8×8 or 16×16 pixels) to quickly pull the primary, secondary, and edge colors (ignoring near-black or washed-out pixels for balance). Run this once per image change and cache the result.\n\nCPU-friendly visual effect: Instead of live high-radius blur filters or shaders, render the backdrop using layered multi-stop radial or linear gradients built from the extracted palette—or upscale a pre-computed, tiny blurred thumbnail—with soft opacity and a subtle vignette so the subject stays crisp.\n\nSmooth, low-overhead transitions: Cross-fade the ambient backdrop over ~400–600 ms when switching images using simple opacity fading between two cached layers, avoiding continuous per-frame recomputation.\n\nEfficiency & control: Keep idle CPU usage near zero once the transition finishes, avoid forced hardware/GPU layers, maintain readable contrast for overlaid UI text, and include a toggle to turn ambient mode on or off.",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/114/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/114/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "assignee": {
-          "login": "Aswanidev-vs",
-          "id": 178192591,
-          "node_id": "U_kgDOCp8Azw",
-          "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-          "gravatar_id": "",
-          "url": "https://api.github.com/users/Aswanidev-vs",
-          "html_url": "https://github.com/Aswanidev-vs",
-          "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-          "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-          "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-          "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-          "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-          "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-          "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-          "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-          "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-          "type": "User",
-          "user_view_type": "public",
-          "site_admin": false
-        },
-        "assignees": [
-          {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          }
-        ]
-      },
-      "public": true,
-      "created_at": "2026-12-23T17:13:37Z"
-    },
-    {
-      "id": "24610801243",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/114",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/114/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/114/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/114/events",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/114",
-          "id": 7222776639,
-          "node_id": "I_kwDOUtx2Jc8AAAABroLTPw",
-          "number": 114,
-          "title": "new feature",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [],
-          "state": "closed",
-          "locked": false,
-          "assignees": [
-            {
-              "login": "Aswanidev-vs",
-              "id": 178192591,
-              "node_id": "U_kgDOCp8Azw",
-              "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/Aswanidev-vs",
-              "html_url": "https://github.com/Aswanidev-vs",
-              "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-              "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-              "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-              "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-              "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-              "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-              "type": "User",
-              "user_view_type": "public",
-              "site_admin": false
-            }
-          ],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-23T17:12:06Z",
-          "updated_at": "2026-12-23T17:59:51Z",
-          "closed_at": "2026-12-23T17:59:51Z",
-          "assignee": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "Add a dynamic ambient mode that automatically extracts the dominant and accent colors from the current image and projects a soft, glowing backdrop behind it—creating an immersive, edge-to-edge atmosphere that shifts seamlessly whenever the image changes, without requiring GPU acceleration.\n\nLightweight color extraction: Downsample the image on the CPU to a tiny thumbnail (e.g., 8×8 or 16×16 pixels) to quickly pull the primary, secondary, and edge colors (ignoring near-black or washed-out pixels for balance). Run this once per image change and cache the result.\n\nCPU-friendly visual effect: Instead of live high-radius blur filters or shaders, render the backdrop using layered multi-stop radial or linear gradients built from the extracted palette—or upscale a pre-computed, tiny blurred thumbnail—with soft opacity and a subtle vignette so the subject stays crisp.\n\nSmooth, low-overhead transitions: Cross-fade the ambient backdrop over ~400–600 ms when switching images using simple opacity fading between two cached layers, avoiding continuous per-frame recomputation.\n\nEfficiency & control: Keep idle CPU usage near zero once the transition finishes, avoid forced hardware/GPU layers, maintain readable contrast for overlaid UI text, and include a toggle to turn ambient mode on or off.",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/114/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/114/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-23T17:12:06Z"
-    },
-    {
-      "id": "31067151675",
-      "type": "DeleteEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1326406301,
-        "name": "Aswanidev-vs/light",
-        "url": "https://api.github.com/repos/Aswanidev-vs/light"
-      },
-      "payload": {
-        "ref": "v1.0.0",
-        "ref_type": "tag",
-        "full_ref": "refs/tags/v1.0.0",
-        "pusher_type": "user"
-      },
-      "public": true,
-      "created_at": "2026-12-22T18:41:44Z"
-    },
-    {
-      "id": "24590397419",
-      "type": "IssuesEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/113",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/113/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/113/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/113/events",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/issues/113",
-          "id": 7218977143,
-          "node_id": "I_kwDOUtx2Jc8AAAABrkjZdw",
-          "number": 113,
-          "title": "Add full-archive export (images + metadata) with re-import to a new Gmail/Drive",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [],
-          "state": "closed",
-          "locked": false,
-          "assignees": [
-            {
-              "login": "Aswanidev-vs",
-              "id": 178192591,
-              "node_id": "U_kgDOCp8Azw",
-              "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/Aswanidev-vs",
-              "html_url": "https://github.com/Aswanidev-vs",
-              "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-              "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-              "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-              "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-              "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-              "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-              "type": "User",
-              "user_view_type": "public",
-              "site_admin": false
-            }
-          ],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-23T14:39:40Z",
-          "updated_at": "2026-12-24T04:06:06Z",
-          "closed_at": "2026-12-24T04:06:06Z",
-          "assignee": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Summary\n\nAdd a second export mode — a **full archive bundle** containing the uploaded images plus all metadata — so a member who connects a **new Gmail account** can import the bundle and get their archive back as it was (images re-uploaded into the new Drive, series/episodes/collections/tags restored), instead of today's metadata-only snapshot with broken/blank images.\n\n## Context (current behavior)\n\n- `GET /api/export/` streams a metadata-only JSON document (`exportedAt` + `anime`, `episodes`, `tags`, `collections`, `images` sections). No bytes, no provider credentials; ids are internal snapshots.\n- `POST /api/import/` (`backend/archive/importer.py`) is metadata-only and idempotent: creates/updates rows by natural keys, commits or rolls back as one DB transaction, and **intentionally ignores image bytes and source URLs** (`thumbUrl`/`originalUrl` can be instance-local or expiring signed Drive URLs, so imported cuts render placeholders).\n- Settings → Data management exposes a single **Export archive** (JSON download) and **Import archive** (JSON file) action.\n- Images normally live in the uploader's own Google Drive `ScreenshotLibrary/<series>` (or local disk when no Drive is connected), with local thumbnails + preview cache on the server volume.\n\nConsequence today: switching Gmail accounts loses access to every Drive-backed image even if the member has a metadata export.\n\n## Proposed export modes (Settings → Data management)\n\n1. **Metadata only (.json)** — current behavior, unchanged and still the default.\n2. **Full archive (.zip)** — everything needed to rebuild the archive elsewhere:\n   - `manifest.json` — same sections as the JSON export, plus per-image file reference (`path`, `checksum_sha256`, mime type, size) and collection-cover references.\n   - `files/` — the original image bytes for every cut (and collection-cover bytes where readable).\n   - Related info already in the metadata sections: series, episodes (incl. titles), tags, collections + membership, favourites, notes/timecodes/descriptions, uploaders mapped by username.\n   - Thumbnails: either bundled or regenerated on import (see open questions — prefer regenerate via the existing ingest path unless bundle size argues otherwise).\n\n### Explicitly excluded from the bundle\n\n- Google Drive access/refresh tokens, OAuth states/verifiers, session cookies/data\n- API token raw values (hashes are not portable), app secrets/encryption keys, `.env` content\n- Signed/expiring URLs (regenerated on import for the new environment)\n\nExport stays staff-only (`STAFF_PERMISSIONS`, like today) and the UI should warn that the ZIP contains all private images and treat it like a backup (confirm before download, show estimated file count/size).\n\n## Proposed import behavior\n\n- Accept both `.json` (existing path, unchanged) and `.zip` (new) in the same Import picker (auto-detect by extension/content).\n- For ZIP imports:\n  - Validate manifest structure and per-file checksums before ingest; reject zip-slip paths; decode-check images with Pillow like normal uploads (never trust extensions).\n  - Restore metadata with today's idempotent natural-key logic.\n  - For each image not already present (dedupe by `checksum_sha256` + series/season/episode/title), upload the bytes to the **importing user's own** connected Drive `ScreenshotLibrary/<series>` (never anyone else's; if no Drive is connected, fall back to local storage or clearly block image restore while still allowing metadata-only import — decide in implementation and surface it in the UI).\n  - Recreate locations, seed the preview cache, and generate local thumbnails through the existing ingest helpers (`ingest_image`, `covers.apply_cover` for covers) so imported cuts behave exactly like fresh uploads.\n  - Re-importing the same bundle is a no-op for already-present images (no duplicates).\n- Failure semantics need care: Drive uploads are external side effects, so a single all-or-nothing DB transaction (today's metadata model) does not directly apply. Import per-file with per-file warning reporting (include failed files in the result summary), and delete any Drive file whose DB write rolls back (same compensation pattern as upload ingest).\n- Large bundles may exceed single-request time limits on hosted/WASIX deployments — either cap/document supported sizes for the synchronous path or defer to an async job with status polling (see open questions).\n\n## Acceptance criteria\n\n- [ ] Settings offers both export modes; metadata JSON export is byte-for-byte the current behavior.\n- [ ] Full ZIP export contains manifest + all original images (+ related metadata) and **no** tokens, secrets, signed URLs, or session data.\n- [ ] Importing the ZIP with a newly connected Gmail restores series/episodes/tags/collections and re-uploads images into the new account's Drive, browsable in gallery/viewer without placeholders.\n- [ ] Re-importing the same ZIP creates no duplicate series, episodes, cuts, or Drive files.\n- [ ] Corrupt/mismatched-checksum files, zip-slip entries, and non-image files are skipped with warnings; valid files still import.\n- [ ] Import without a connected Drive (for ZIP) gives a clear, non-destructive outcome (metadata restored, image step skipped or local — per implementation decision noted in PR).\n- [ ] Tests cover: ZIP export structure and secret absence, ZIP import into a fresh archive with fake Drive (files land in `ScreenshotLibrary/<series>`, locations/thumbnails created), dedupe on re-import, checksum/path-traversal rejection, and JSON back-compat.\n\n## Open questions\n\n- Bundle thumbnails, or regenerate on import via existing ingest (preferred default)?\n- Synchronous import with a documented size cap, or async job + polling for large archives?\n- Include profile avatars / member profiles (roles), or content data only?\n- Uploader attribution when the importing account set differs from the export's (map by username, else importing user)?\n\n",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/113/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/113/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-23T14:39:42Z"
     }
   ],
   "releases": [
