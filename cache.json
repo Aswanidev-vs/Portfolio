@@ -1,5 +1,5 @@
 {
-  "ts": 1798839940518,
+  "ts": 1798856146972,
   "user": {
     "login": "Aswanidev-vs",
     "name": "Aswanidev vs",
@@ -1067,7 +1067,7 @@
       "description": "Peaceful low-poly 3D countryside in the browser — explore a village, sit by a river, watch the rain. Japanese + Kerala influences. Three.js, Vue 3, Pinia, Dexie. No backend, no CDNs.",
       "html_url": "https://github.com/Aswanidev-vs/Gitakure",
       "homepage": "https://aswanidev-vs.github.io/Gitakure/",
-      "pushed_at": "2027-01-01T17:23:24Z",
+      "pushed_at": "2027-01-02T02:11:52Z",
       "created_at": "2026-11-13T02:17:07Z",
       "stargazers_count": 2,
       "forks_count": 0,
@@ -1175,7 +1175,7 @@
       "description": null,
       "html_url": "https://github.com/Aswanidev-vs/Portfolio",
       "homepage": "https://aswanidev-vs.github.io/Portfolio/",
-      "pushed_at": "2027-01-01T15:24:24Z",
+      "pushed_at": "2027-01-01T21:45:41Z",
       "created_at": "2025-09-03T16:31:24Z",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -2674,6 +2674,176 @@
     }
   ],
   "activity": [
+    {
+      "id": "25730489795",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1456054748,
+        "name": "Aswanidev-vs/Gitakure",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 27,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/pulls/27",
+          "id": 6188767078,
+          "number": 27,
+          "head": {
+            "ref": "dev",
+            "sha": "63e1f1a70c3f5a5be70f0fa151db0b70f2ad9e57",
+            "repo": {
+              "id": 1456054748,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
+              "name": "Gitakure"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "a83a6614a195181e2b5803ba59b03cfc3824f13e",
+            "repo": {
+              "id": 1456054748,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
+              "name": "Gitakure"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2027-01-02T02:11:52Z"
+    },
+    {
+      "id": "25730463746",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1456054748,
+        "name": "Aswanidev-vs/Gitakure",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 27,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure/pulls/27",
+          "id": 6188767078,
+          "number": 27,
+          "head": {
+            "ref": "dev",
+            "sha": "63e1f1a70c3f5a5be70f0fa151db0b70f2ad9e57",
+            "repo": {
+              "id": 1456054748,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
+              "name": "Gitakure"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "a83a6614a195181e2b5803ba59b03cfc3824f13e",
+            "repo": {
+              "id": 1456054748,
+              "url": "https://api.github.com/repos/Aswanidev-vs/Gitakure",
+              "name": "Gitakure"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2027-01-02T02:11:28Z"
+    },
+    {
+      "id": "32111722653",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1192982305,
+        "name": "Aswanidev-vs/Gotunnel",
+        "url": "https://api.github.com/repos/Aswanidev-vs/Gotunnel"
+      },
+      "payload": {
+        "repository_id": 1192982305,
+        "push_id": 57949903946,
+        "ref": "refs/heads/main",
+        "head": "7f6ecbf18458735f9884bcede9636278591c823f",
+        "before": "c555cd07c882681aebfb724adda09fc065c22b0f"
+      },
+      "public": true,
+      "created_at": "2027-01-01T16:59:18Z"
+    },
+    {
+      "id": "32107424660",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "repository_id": 1390179877,
+        "push_id": 57792373388,
+        "ref": "refs/heads/feature",
+        "head": "57a9677313738b9a65b3e423c4ef6a7c8801caaa",
+        "before": "ad8e5b16bf3beb4060a67e85c808aa3e207b8dae"
+      },
+      "public": true,
+      "created_at": "2026-12-31T17:33:27Z"
+    },
+    {
+      "id": "32107068529",
+      "type": "PushEvent",
+      "actor": {
+        "id": 178192591,
+        "login": "Aswanidev-vs",
+        "display_login": "Aswanidev-vs",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aswanidev-vs",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
+      },
+      "repo": {
+        "id": 1390179877,
+        "name": "Aswanidev-vs/AnimeArchive",
+        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
+      },
+      "payload": {
+        "repository_id": 1390179877,
+        "push_id": 57798522842,
+        "ref": "refs/heads/feature",
+        "head": "c8ca2392b1d125e449230766f7046bd2fe020a6d",
+        "before": "36f0f24634d2a554fe987101512ce3948b43f5cf"
+      },
+      "public": true,
+      "created_at": "2026-12-31T18:19:07Z"
+    },
     {
       "id": "32089860828",
       "type": "PushEvent",
@@ -6926,442 +7096,6 @@
       },
       "public": true,
       "created_at": "2026-12-31T18:20:42Z"
-    },
-    {
-      "id": "25602866580",
-      "type": "IssueCommentEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "created",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/151",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/151/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/151/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/151/events",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/pull/151",
-          "id": 7415858760,
-          "node_id": "PR_kwDOUtx2Jc8AAAABb6LlOg",
-          "number": 151,
-          "title": "fix(ui): centered header nav, Episode clips/audio segments, audio cover player skin",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13450002347,
-              "node_id": "LA_kwDOUtx2Jc8AAAADIa6_qw",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/size:L",
-              "name": "size:L",
-              "color": "bfd4f2",
-              "default": false,
-              "description": "This PR changes 100-499 lines, ignoring generated files",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 5,
-          "created_at": "2026-12-31T18:12:59Z",
-          "updated_at": "2026-12-31T18:20:52Z",
-          "closed_at": "2026-12-31T18:20:42Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "draft": false,
-          "pull_request": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/151",
-            "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/pull/151",
-            "diff_url": "https://github.com/Aswanidev-vs/AnimeArchive/pull/151.diff",
-            "patch_url": "https://github.com/Aswanidev-vs/AnimeArchive/pull/151.patch",
-            "merged_at": "2026-12-31T18:20:42Z"
-          },
-          "body": "## **User description**\n## Summary\n\nFollow-up polish from live use of the Multimedia tab + media upload:\n\n- **Header symmetry:** the Gallery/Multimedia switcher sat right of center (auto margins split free space against the wider left block). The header now uses equal flex sides (`appheader__left` wrapper + right group `flex: 1; justify-content: flex-end`), so the switcher is centered in the viewport at every desktop width. Verified locally: offset −5px at 1280 and 1440 widths; mobile header unchanged (`display: none` < 900px).\n- **Upload kinds renamed/extended:** “Episode screenshots” → **Episode clips**, plus a third segment **Episode audio**. Clips accepts images + video; audio accepts only audio (wrong-type drops get a “switch to…” hint). Both map to the backend `screenshot` kind (media items are forced to it server-side too); Artwork unchanged.\n- **Audio type dropdown:** audio items get an optional type selector (OP / ED / Theme / OST) stored as a tag (`op`, `ed`, `theme`, `ost`) so it's searchable/filterable with existing tag machinery — no schema change.\n- **“Upload screenshots” → “Upload”** everywhere user-facing (sidebar, gallery empty CTA, anime index, home hero).\n- **Series cover as audio artwork:** audio uploads without a poster now derive their thumbnail from the series cover (fetched server-side, placeholder fallback on any failure) — so audio cards/viewer show real artwork instead of the dark placeholder.\n- **Audio player skin:** audio items no longer show a black video rectangle. The viewer renders a cover-art panel over the (hidden) video area with the themed Video.js control bar below: clicking the cover toggles play, a play/pause affordance sits center (fades out while playing, reappears on hover), an equalizer animation runs over the cover while playing, and the cover slowly pulses. All animations respect `prefers-reduced-motion`.\n\n## Testing\n\n- Backend: new `test_audio_upload_uses_series_cover_when_no_poster` (mocked cover fetch; placeholder path still covered). Targeted suites OK.\n- Frontend: vue-tsc typecheck clean, production build OK.\n- Local preview measured with Playwright: topnav center offset −5px at 1280/1440 (scrollbar rounding); header hidden at 375px as before.\n- Live pass after merge: header symmetry in prod, upload an audio track (cover artwork + type dropdown + tag), play it and check cover animations.\n\n\n___\n\n## **CodeAnt-AI Description**\nCenter header navigation and polish audio uploads and playback\n\n### What Changed\n- Gallery/Multimedia switcher in the header is now centered at desktop widths\n- Upload renames \"Episode screenshots\" to \"Episode clips\" for images and video, and adds a separate \"Episode audio\" segment that only accepts audio, with a hint to switch segments on mismatched drops\n- Audio uploads can select an optional type — OP, ED, Theme, or OST — saved as a searchable tag\n- Audio uploads without a poster use the series cover as thumbnail and artwork, falling back to a placeholder when no cover is available\n- Audio playback shows cover art with click-to-play/pause, a center play/pause indicator, and playing animations instead of a black video rectangle\n- \"Upload screenshots\" buttons and links are shortened to \"Upload\" in the sidebar, gallery, series index, and home page\n\n### Impact\n`✅ Centered Gallery/Multimedia header switcher`\n`✅ Separate Episode audio uploads with OP/ED/Theme/OST labels`\n`✅ Series cover artwork on audio tracks without a poster`\n`✅ Cover-art audio player with click-to-play controls`\n<details><summary><strong>💡 Usage Guide</strong></summary>\n\n### Checking Your Pull Request\nEvery time you make a pull request, our system automatically looks through it. We check for security issues, mistakes in how you're setting up your infrastructure, and common code problems. We do this to make sure your changes are solid and won't cause any trouble later.\n\n### Talking to CodeAnt AI\nGot a question or need a hand with something in your pull request? You can easily get in touch with CodeAnt AI right here. Just type the following in a comment on your pull request, and replace \"Your question here\" with whatever you want to ask:\n<pre>\n<code>@codeant-ai ask: Your question here</code>\n</pre>\nThis lets you have a chat with CodeAnt AI about your pull request, making it easier to understand and improve your code.\n\n#### Example\n<pre>\n<code>@codeant-ai ask: Can you suggest a safer alternative to storing this secret?</code>\n</pre>\n\n### Preserve Org Learnings with CodeAnt\nYou can record team preferences so CodeAnt AI applies them in future reviews. Reply directly to the specific CodeAnt AI suggestion (in the same thread) and replace \"Your feedback here\" with your input:\n<pre>\n<code>@codeant-ai: Your feedback here</code>\n</pre>\nThis helps CodeAnt AI learn and adapt to your team's coding style and standards.\n\n#### Example\n<pre>\n<code>@codeant-ai: Do not flag unused imports.</code>\n</pre>\n\n### Retrigger review\nAsk CodeAnt AI to review the PR again, by typing:\n<pre>\n<code>@codeant-ai: review</code>\n</pre>\n\n### Check Your Repository Health\nTo analyze the health of your code repository, visit our dashboard at [https://app.codeant.ai](https://app.codeant.ai). This tool helps you identify potential issues and areas for improvement in your codebase, ensuring your repository maintains high standards of code health.\n\n</details>\n",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/151/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/151/timeline",
-          "performed_via_github_app": null,
-          "state_reason": null
-        },
-        "comment": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/comments/8262062752",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/pull/151#issuecomment-8262062752",
-          "issue_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/151",
-          "id": 8262062752,
-          "node_id": "IC_kwDOUtx2Jc8AAAAB7HUSoA",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "created_at": "2026-12-31T18:19:13Z",
-          "updated_at": "2026-12-31T18:19:13Z",
-          "body": "All review findings validated and fixed in c8ca239. Threads: (1) cover stacking - cover now z-index 2 above the Video.js container, whose background is transparent in audio mode so artwork, equalizer and clicks work; (2) gate tokens - play control and EQ bars use gate-bg/gate-accent/gate-line, legible on imagery in both themes; (3) SSRF cover fetch - _validate_cover_url rejects non-http(s), nonstandard ports, localhost and any non-globally-routable resolved address, re-validated on every redirect hop via a custom handler, with a 5MB read cap and image content-type check (also covers nitpick 1). Nitpicks: stale header comment removed; clearAll now resets audioOnly; rejection order fixed so unsupported files say so instead of looping the user between segments; Video.js big play button hidden in audio skin; cover background uses the booth token. Thread replies/resolution: threads resolved via API. Verified: MediaUploadTests 5 OK (incl. private-host rejection), typecheck + build clean.",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/comments/8262062752/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "performed_via_github_app": null,
-          "minimized": null
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-31T18:19:13Z"
-    },
-    {
-      "id": "25602344330",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "opened",
-        "number": 151,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/151",
-          "id": 6167913786,
-          "number": 151,
-          "head": {
-            "ref": "feature",
-            "sha": "c8ca2392b1d125e449230766f7046bd2fe020a6d",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "d61d5ddd6e30c47894b90bd4799d3c39982027f5",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-31T18:12:59Z"
-    },
-    {
-      "id": "25599269298",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "merged",
-        "number": 150,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/150",
-          "id": 6167060210,
-          "number": 150,
-          "head": {
-            "ref": "feat/multimedia-upload",
-            "sha": "57a9677313738b9a65b3e423c4ef6a7c8801caaa",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "1f811bcb10f7435fc8053913b379c0568d2ca2c2",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-31T17:36:19Z"
-    },
-    {
-      "id": "25599267386",
-      "type": "PullRequestEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "merged",
-        "number": 148,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/148",
-          "id": 6166858250,
-          "number": 148,
-          "head": {
-            "ref": "feature",
-            "sha": "57a9677313738b9a65b3e423c4ef6a7c8801caaa",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "1f811bcb10f7435fc8053913b379c0568d2ca2c2",
-            "repo": {
-              "id": 1390179877,
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-              "name": "AnimeArchive"
-            }
-          }
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-31T17:36:17Z"
-    },
-    {
-      "id": "25597779338",
-      "type": "IssueCommentEvent",
-      "actor": {
-        "id": 178192591,
-        "login": "Aswanidev-vs",
-        "display_login": "Aswanidev-vs",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Aswanidev-vs",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178192591?"
-      },
-      "repo": {
-        "id": 1390179877,
-        "name": "Aswanidev-vs/AnimeArchive",
-        "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive"
-      },
-      "payload": {
-        "action": "created",
-        "issue": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/150",
-          "repository_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive",
-          "labels_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/150/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/150/comments",
-          "events_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/150/events",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/pull/150",
-          "id": 7414837747,
-          "node_id": "PR_kwDOUtx2Jc8AAAABb5Xe8g",
-          "number": 150,
-          "title": "feat(upload): browser-transcoded video/audio upload + Video.js viewer (#147 phase 1)",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13468581573,
-              "node_id": "LA_kwDOUtx2Jc8AAAADIso-xQ",
-              "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/labels/size:XL",
-              "name": "size:XL",
-              "color": "d4c5f9",
-              "default": false,
-              "description": "This PR changes 500-999 lines, ignoring generated files",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 5,
-          "created_at": "2026-12-31T17:12:16Z",
-          "updated_at": "2026-12-31T17:36:24Z",
-          "closed_at": "2026-12-31T17:36:19Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "draft": false,
-          "pull_request": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/pulls/150",
-            "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/pull/150",
-            "diff_url": "https://github.com/Aswanidev-vs/AnimeArchive/pull/150.diff",
-            "patch_url": "https://github.com/Aswanidev-vs/AnimeArchive/pull/150.patch",
-            "merged_at": "2026-12-31T17:36:19Z"
-          },
-          "body": "## **User description**\n## Summary\n\nImplements **phase 1 of #147**: end-to-end multi-media upload — videos and audio are transcoded in the browser with Mediabunny, stored in the uploader's own Drive (or locally) like images, poster-thumbnailed, and played in the viewer with a customized Video.js player and Drive-fetch progress. Stacked on #148 (merge that first; this diff then reduces to the media work).\n\n## Upload (browser transcode, `app/services/media/transcode.ts`)\n\n- **Video:** encode-time ladder resolved per device with `getFirstEncodableVideoCodec(['av1','vp9'])` → WebM (+Opus audio), else `avc` → MP4 (+AAC audio). No usable encoder → friendly error, never a silent fallback.\n- **Audio:** Opus/WebM preferred, AAC/MP4 fallback. Lossless sources (FLAC/WAV) pass through untouched — transcoding lossy→FLAC only enlarges files.\n- **Poster:** frame extracted client-side via Mediabunny `CanvasSink` (640px JPEG) and uploaded with the file; server derives 1200px/640px thumbs from it (placeholder if absent).\n- Caps: video ≤ 180s, audio ≤ 3600s (checked client + server); existing 50 MB server upload cap applies.\n- Upload page: accepts `video/*,audio/*`, media previews (video element / music icon), encode progress reuses the item bar with a “Transcoding…” label, then normal upload progress.\n\n## Backend\n\n- `ingest_image` branches on mime: media path stores the rendition as-is (no server transcoding — WASIX can't decode media), enforces mime whitelist + duration caps, derives thumbnails from the client poster (or a solid placeholder).\n- New optional upload fields: `poster`, `durationSeconds`, `width`, `height`; new `Image.duration_seconds` (migration 0010) exposed as `durationSeconds` in the serializer.\n- Invariants preserved: bytes land only in the uploader's own Drive (reauth still errors, never cross-account fallback); Drive compensation on failure unchanged.\n\n## Playback (viewer)\n\n- `MediaViewer`: streams the signed Drive original through a reader with a **determinate progress bar** (bytes vs known `fileSize`; indeterminate shimmer when unknown), then plays the blob in **Video.js** (v8 classic API, classic `video-js` CSS skin customized with app tokens: accent progress/volume, themed control bar, big-play — same player for audio via poster + controls).\n- Retry on fetch failure; blob URL + player disposed on navigation/unmount.\n- Gallery cards show a duration badge (`m:ss`) when `durationSeconds` is present; poster thumbs render through the existing grid.\n\n## Deliberate phase-1 limits (remaining #147 items)\n\n- Single rendition chosen at encode time — the AV1+H.264 fallback-rendition decision and browser playback matrix are still open in #147.\n- Playback uses a fetched blob (size-capped by the 50 MB upload limit) instead of Range-streaming; the Drive preview Range spike remains open.\n- AAC encoding relies on browser WebCodecs (no `@mediabunny/aac-encoder` polyfill yet); FLAC is passthrough-only.\n\n## Testing\n\n- Backend: 3 new `MediaUploadTests` (video+poster+duration, audio placeholder, overlong/unsupported rejection). Full suite **448 tests OK**.\n- Frontend: vue-tsc typecheck clean, production build OK (mediabunny 1.66 `BufferTarget` API; video.js pinned to v8 classic API).\n- Live verification after merge: Playwright upload of a short clip (encode → Drive → gallery poster → viewer playback) + audio clip, desktop + mobile widths.\n\n\n___\n\n## **CodeAnt-AI Description**\n**Upload and play video and audio clips in the archive**\n\n### What Changed\n- Upload now accepts video and audio alongside images, with video previews, a music icon for audio, and a “Transcoding…” progress label before upload\n- Videos are limited to 3 minutes and audio to 60 minutes; files are converted in the browser to a playable format, lossless audio is kept unchanged, and unsupported or overlong files show a clear error\n- Clips are stored in the uploader’s Drive or locally like images, with a thumbnail from a video frame or a placeholder, and duration shown on gallery cards\n- New Multimedia page linked from the header, sidebar, and mobile navigation, with separate Videos and Audio tabs; opening a clip plays it in the viewer with controls, playback speeds, Drive fetch progress, and retry on load failure\n\n### Impact\n`✅ Video and audio uploads accepted alongside images`\n`✅ Clips playable in the viewer without leaving the archive`\n`✅ Videos and audio browsable in their own Multimedia section`\n<details><summary><strong>💡 Usage Guide</strong></summary>\n\n### Checking Your Pull Request\nEvery time you make a pull request, our system automatically looks through it. We check for security issues, mistakes in how you're setting up your infrastructure, and common code problems. We do this to make sure your changes are solid and won't cause any trouble later.\n\n### Talking to CodeAnt AI\nGot a question or need a hand with something in your pull request? You can easily get in touch with CodeAnt AI right here. Just type the following in a comment on your pull request, and replace \"Your question here\" with whatever you want to ask:\n<pre>\n<code>@codeant-ai ask: Your question here</code>\n</pre>\nThis lets you have a chat with CodeAnt AI about your pull request, making it easier to understand and improve your code.\n\n#### Example\n<pre>\n<code>@codeant-ai ask: Can you suggest a safer alternative to storing this secret?</code>\n</pre>\n\n### Preserve Org Learnings with CodeAnt\nYou can record team preferences so CodeAnt AI applies them in future reviews. Reply directly to the specific CodeAnt AI suggestion (in the same thread) and replace \"Your feedback here\" with your input:\n<pre>\n<code>@codeant-ai: Your feedback here</code>\n</pre>\nThis helps CodeAnt AI learn and adapt to your team's coding style and standards.\n\n#### Example\n<pre>\n<code>@codeant-ai: Do not flag unused imports.</code>\n</pre>\n\n### Retrigger review\nAsk CodeAnt AI to review the PR again, by typing:\n<pre>\n<code>@codeant-ai: review</code>\n</pre>\n\n### Check Your Repository Health\nTo analyze the health of your code repository, visit our dashboard at [https://app.codeant.ai](https://app.codeant.ai). This tool helps you identify potential issues and areas for improvement in your codebase, ensuring your repository maintains high standards of code health.\n\n</details>\n",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/150/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/150/timeline",
-          "performed_via_github_app": null,
-          "state_reason": null
-        },
-        "comment": {
-          "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/comments/8260737887",
-          "html_url": "https://github.com/Aswanidev-vs/AnimeArchive/pull/150#issuecomment-8260737887",
-          "issue_url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/150",
-          "id": 8260737887,
-          "node_id": "IC_kwDOUtx2Jc8AAAAB7GDbXw",
-          "user": {
-            "login": "Aswanidev-vs",
-            "id": 178192591,
-            "node_id": "U_kgDOCp8Azw",
-            "avatar_url": "https://avatars.githubusercontent.com/u/178192591?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Aswanidev-vs",
-            "html_url": "https://github.com/Aswanidev-vs",
-            "followers_url": "https://api.github.com/users/Aswanidev-vs/followers",
-            "following_url": "https://api.github.com/users/Aswanidev-vs/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Aswanidev-vs/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Aswanidev-vs/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Aswanidev-vs/subscriptions",
-            "organizations_url": "https://api.github.com/users/Aswanidev-vs/orgs",
-            "repos_url": "https://api.github.com/users/Aswanidev-vs/repos",
-            "events_url": "https://api.github.com/users/Aswanidev-vs/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Aswanidev-vs/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "created_at": "2026-12-31T17:19:03Z",
-          "updated_at": "2026-12-31T17:19:03Z",
-          "body": "Nitpicks addressed in ad8e5b1: (1) empty originalUrl fetch guarded - MediaViewer enters failed state instead of fetching the page; (2) min_value=0 on durationSeconds/width/height in the upload serializer; (3) topnav 44px targets (via stacked #148 fix fe73378, merged in); (4) duration badge now uses gate-bg/gate-text/gate-line tokens; (5) removed role=status from the live percentage label (progressbar value only, no per-percent SR stream); (6) Video.js + stylesheet now lazy-loaded via dynamic import only when media plays; (7) reduced-motion rule specificity raised with !important, static partial fill remains; (8) tab pattern fixed via stacked #148; (9) empty-state copy updated now that media upload exists, signed-in users get an Upload media CTA.",
-          "reactions": {
-            "url": "https://api.github.com/repos/Aswanidev-vs/AnimeArchive/issues/comments/8260737887/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "performed_via_github_app": null,
-          "minimized": null
-        }
-      },
-      "public": true,
-      "created_at": "2026-12-31T17:19:03Z"
     }
   ],
   "releases": [
